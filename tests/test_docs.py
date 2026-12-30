@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).parent.parent
-PAGES = [p for p in ROOT.rglob("*.md") if not {".venv", "cache", "node_modules"} & set(p.parts)]
+PAGES = [p for p in ROOT.rglob("*.md") if not {".venv", "cache", ".pytest_cache"} & set(p.parts)]
 
 
 @pytest.mark.parametrize("page", PAGES, ids=lambda p: str(p.relative_to(ROOT)))

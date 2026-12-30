@@ -64,7 +64,7 @@ If Langfuse is down, questions are still answered.
 
 ## What was tested
 
-- **70 automated checks** of the service, in `tests/test_service*.py`. They use a stand-in for the AI model, so they are free. The whole project has 210: 193 in `tests/` and 17 in `analysis/tests/`.
+- **70 automated checks** of the service, in `tests/test_service*.py`. They use a stand-in for the AI model, so they are free. The whole project has 209: 192 in `tests/` and 17 in `analysis/tests/`.
 - **The Docker setup** started from its own file, and the demo page reached the service inside it. On the test machine the containers had no direct internet, so the downloads were done beforehand, and the live questions ran on the same image outside that private network.
 - **Live questions, with the real models, on `agent3`:** the first 8 answerable practice questions gave 7 right and 1 wrong. This only shows that the service works. The accuracy to quote is in [FINAL_TEST.md](FINAL_TEST.md).
 - **A made-up company** and **a question telling it to ignore its rules** were both passed to a person.
