@@ -47,4 +47,4 @@ The full product document, with metrics and stop rules, is the [PRD](PRD.md).
 - One run per version. No users were involved.
 - After the test, a bug was found: from a loss to a profit, the percentage change could get the wrong sign. The service has the fix; the result above is for the version before it.
 
-More: [final test](FINAL_TEST.md), [errors, risk and cost](../analysis/ANALYSIS.md), [decisions, failures and fixes](DECISIONS.md).
+More: [live demo](https://evidence-verifying-agentic-rag.streamlit.app/), [final test](FINAL_TEST.md), [errors, risk and cost](../analysis/ANALYSIS.md), [decisions, failures and fixes](DECISIONS.md).
