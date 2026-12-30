@@ -1,5 +1,11 @@
 [theme]
-base = "light"
-primaryColor = "#257de0"
+base = "dark"
+primaryColor = "#52e0b5"
+backgroundColor = "#111110"
+secondaryBackgroundColor = "#1b1b19"
+textColor = "#f4f2ec"
+borderColor = "#33332f"
+baseRadius = "8px"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap, sans-serif"
 [browser]
 gatherUsageStats = false

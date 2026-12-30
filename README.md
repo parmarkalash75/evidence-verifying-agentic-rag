@@ -2,7 +2,9 @@
 
 **An AI system that answers questions from company annual reports, checks its own evidence, and passes weak answers to a person instead of guessing.**
 
-**[Open the live demo](https://evidence-verifying-agentic-rag.streamlit.app/)**: the dashboard, and all 981 saved test answers, including the wrong ones. It replays saved answers and runs no AI. After a quiet spell it may need a click to wake up.
+**[Open the live demo](https://evidence-verifying-agentic-rag.streamlit.app/)**: guess which real AI answers to trust, watch the agent check itself, and look through all 981 saved test answers, including the wrong ones. It replays saved answers and runs no AI. After a quiet spell it may need a click to wake up.
+
+[![The live demo: a wall of 981 squares, one for each test question, showing 724 right, 34 wrong and 223 passed to a person](docs/images/demo.png)](https://evidence-verifying-agentic-rag.streamlit.app/)
 
 A normal RAG system (one that searches documents and lets an AI answer from what it finds) can sound just as sure when it used the wrong page. The question behind this project: which AI answers can a company trust, and which should a person check?
 
