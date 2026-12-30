@@ -1,7 +1,7 @@
 [project]
 name = "ragsearch"
 version = "0.1.0"
-description = "Search over financial report pages, and AI answers from what it finds"
+description = "Evidence-Verifying Agentic RAG: answers from financial reports, checked against their sources"
 requires-python = ">=3.12"
 dependencies = [
   "fastembed==0.10.0",
