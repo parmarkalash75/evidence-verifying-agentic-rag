@@ -1,0 +1,24 @@
+scenario,error cost,check minutes,break-even risk,cheapest,its cost,agent3: share checked,agent3: check nothing,agent3: check risky answers,agent3: check every answer,agent3: risk score against checking every answer,two_way: share checked,two_way: check nothing,two_way: check risky answers,two_way: check every answer,two_way: risk score against checking every answer,no AI
+main grid,25.0,1.5,0.0958,agent3: check risky answers,3.195,0.1069,3.2634,3.195,3.7769,-0.1541,0.143,3.5213,3.3457,3.7873,-0.1166,10.5
+main grid,50.0,1.5,0.0356,two_way: check risky answers,3.9775,0.3799,4.2435,4.0036,3.9928,0.0027,0.7075,5.0238,3.9775,4.0536,-0.0188,11.0
+main grid,100.0,1.5,0.0158,agent3: check every answer,4.4246,0.9472,6.2037,4.5365,4.4246,0.0253,1.0,8.0289,4.5872,4.5863,0.0002,12.0
+main grid,250.0,1.5,0.0059,agent3: check every answer,5.72,1.0,12.0845,5.7214,5.72,0.0002,1.0,17.0442,6.1851,6.1841,0.0002,15.0
+main grid,500.0,1.5,0.0029,agent3: check every answer,7.8791,1.0,21.8857,7.8804,7.8791,0.0002,1.0,32.0697,8.8482,8.8472,0.0001,20.0
+main grid,1000.0,1.5,0.0014,agent3: check every answer,12.1971,1.0,41.4881,12.1985,12.1971,0.0001,1.0,62.1207,14.1744,14.1734,0.0001,30.0
+main grid,25.0,3.0,0.1916,agent3: check risky answers,3.2517,0.0277,3.2634,3.2517,4.7428,-0.3144,0.0268,3.5213,3.4693,4.785,-0.275,10.5
+main grid,50.0,3.0,0.0712,agent3: check risky answers,3.9758,0.1201,4.2435,3.9758,4.9587,-0.1982,0.2184,5.0238,4.3872,5.0513,-0.1315,11.0
+main grid,100.0,3.0,0.0316,agent3: check every answer,5.3905,0.3799,6.2037,5.5666,5.3905,0.0327,1.0,8.0289,5.5849,5.584,0.0002,12.0
+main grid,250.0,3.0,0.0118,agent3: check every answer,6.6859,0.9551,12.0845,7.0318,6.6859,0.0517,1.0,17.0442,7.1828,7.1818,0.0001,15.0
+main grid,500.0,3.0,0.0058,agent3: check every answer,8.8449,1.0,21.8857,8.8463,8.8449,0.0002,1.0,32.0697,9.8459,9.8449,0.0001,20.0
+main grid,1000.0,3.0,0.0029,agent3: check every answer,13.163,1.0,41.4881,13.1643,13.163,0.0001,1.0,62.1207,15.1721,15.1711,0.0001,30.0
+main grid,25.0,6.0,0.3831,agent3: check nothing,3.2634,0.0158,3.2634,3.2727,6.6745,-0.5097,0.0077,3.5213,3.5129,6.7804,-0.4819,10.5
+main grid,50.0,6.0,0.1425,agent3: check risky answers,4.1832,0.0303,4.2435,4.1832,6.8904,-0.3929,0.06,5.0238,4.7634,7.0468,-0.324,11.0
+main grid,100.0,6.0,0.0631,agent3: check risky answers,5.6253,0.1425,6.2037,5.6253,7.3222,-0.2317,0.2184,8.0289,6.4794,7.5794,-0.1451,12.0
+main grid,250.0,6.0,0.0236,agent3: check every answer,8.6176,0.7929,12.0845,9.1123,8.6176,0.0574,1.0,17.0442,9.1782,9.1772,0.0001,15.0
+main grid,500.0,6.0,0.0116,agent3: check every answer,10.7766,0.9551,21.8857,11.4854,10.7766,0.0658,1.0,32.0697,11.8413,11.8403,0.0001,20.0
+main grid,1000.0,6.0,0.0057,agent3: check every answer,15.0947,1.0,41.4881,15.096,15.0947,0.0001,1.0,62.1207,17.1675,17.1665,0.0001,30.0
+a person catches 70%,100.0,3.0,0.0406,agent3: check risky answers,5.6302,0.19,6.2037,5.6302,6.0005,-0.0617,0.7075,8.0289,6.3649,6.5707,-0.0313,12.0
+a person catches all,100.0,3.0,0.0284,agent3: check every answer,5.0855,0.3865,6.2037,5.4268,5.0855,0.0671,1.0,8.0289,5.0916,5.0906,0.0002,12.0
+a person is wrong 5% of the time,100.0,3.0,0.0327,agent3: check every answer,6.166,0.3799,6.8857,6.2953,6.166,0.021,1.0,8.6344,6.3418,6.3408,0.0002,15.0
+finding by hand takes 6 minutes,100.0,3.0,0.0299,agent3: check every answer,4.0979,0.3799,5.0671,4.352,4.0979,0.062,1.0,7.0197,4.3235,4.3225,0.0002,7.0
+finding by hand takes 30 minutes,100.0,3.0,0.0381,two_way: check risky answers,9.1876,0.3799,9.6135,9.2103,9.2682,-0.0062,0.7075,11.0564,9.1876,9.3684,-0.0193,27.0

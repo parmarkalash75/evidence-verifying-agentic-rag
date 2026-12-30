@@ -1,0 +1,16 @@
+version,top1,top3,top3_low,top3_high
+plain | meaning,38.1,60.1,58.3,61.7
+plain | keyword,58.8,80.9,79.6,82.1
+plain | two_way,48.8,72.4,70.9,73.9
+plain | keyword (stock words),59.3,80.2,78.9,81.5
+plain | two_way (stock words),49.6,73.5,72.0,74.9
+labelled | meaning,60.7,84.9,83.8,86.1
+labelled | keyword,72.6,91.8,91.0,92.7
+labelled | two_way,69.1,91.6,90.7,92.4
+labelled | keyword (stock words),76.0,94.0,93.3,94.7
+labelled | two_way (stock words),71.0,92.2,91.3,93.0
+"labelled, tables whole | meaning",65.4,88.7,87.7,89.7
+"labelled, tables whole | keyword",75.4,92.7,91.9,93.5
+"labelled, tables whole | two_way",73.8,93.4,92.6,94.1
+"labelled, tables whole | keyword (stock words)",78.5,94.3,93.6,95.0
+"labelled, tables whole | two_way (stock words)",76.0,93.9,93.2,94.7

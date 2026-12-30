@@ -1,0 +1,51 @@
+# `docker compose up -d` starts only the search database, for the experiments.
+# `docker compose --profile service up -d` starts the answering service and the demo page as well.
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.21.0
+    ports: ["127.0.0.1:6333:6333"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+
+  index: # stores the pages in Qdrant once, then stops
+    profiles: [service]
+    build: {context: ., target: service}
+    image: ragsearch-service
+    command: ["python", "scripts/build_index.py"]
+    environment: {QDRANT_URL: "http://qdrant:6333"}
+    volumes: ["service_cache:/app/cache"]
+    restart: on-failure:3 # Qdrant may need a few seconds
+    depends_on: [qdrant]
+
+  api:
+    profiles: [service]
+    image: ragsearch-service
+    environment: # only what it needs from .env; it never sees the demo page's plain key
+      QDRANT_URL: http://qdrant:6333
+      HF_HUB_OFFLINE: "1" # `index` has downloaded everything
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      API_KEY_HASHES: ${API_KEY_HASHES:-}
+      QUESTIONS_PER_MINUTE: ${QUESTIONS_PER_MINUTE:-}
+      QUESTIONS_PER_DAY: ${QUESTIONS_PER_DAY:-}
+      QUESTIONS_AT_ONCE: ${QUESTIONS_AT_ONCE:-}
+      BUDGET_LIMIT_USD: ${BUDGET_LIMIT_USD:-}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_BASE_URL: ${LANGFUSE_BASE_URL:-}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["service_cache:/app/cache", "./results:/app/results"] # results holds the spending ledger
+    restart: unless-stopped
+    depends_on:
+      index: {condition: service_completed_successfully}
+
+  demo:
+    profiles: [service]
+    build: {context: ., target: demo}
+    image: ragsearch-demo
+    environment: {API_URL: "http://api:8000", DEMO_API_KEY: "${DEMO_API_KEY:-}"}
+    ports: ["127.0.0.1:8501:8501"]
+    restart: unless-stopped
+    depends_on:
+      api: {condition: service_healthy}
+volumes:
+  qdrant_data:
+  service_cache:

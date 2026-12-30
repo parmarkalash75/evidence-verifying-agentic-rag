@@ -1,0 +1,2447 @@
+{
+ "company": "DXC",
+ "questions": {
+  "growth_now": "By what percentage did DXC's total revenue change from fiscal 2025 to fiscal 2026?",
+  "growth_before": "By what percentage did DXC's total revenue change from fiscal 2024 to fiscal 2025?",
+  "revenue": "What was DXC's total revenue in fiscal 2026, in millions of US dollars?",
+  "op_margin_now": "What was DXC's operating income as a percentage of total revenue in fiscal 2026?",
+  "op_margin_before": "What was DXC's operating income as a percentage of total revenue in fiscal 2025?",
+  "net_margin": "What was DXC's net income as a percentage of total revenue in fiscal 2026?",
+  "cash_margin": "What was DXC's net cash from operating activities as a percentage of total revenue in fiscal 2026?",
+  "debt": "What was DXC's total debt at the end of fiscal 2026, short-term plus long-term borrowings without lease liabilities, in millions of US dollars?",
+  "debt_to_equity": "What was DXC's total debt (short-term plus long-term borrowings, without lease liabilities) divided by its total equity at the end of fiscal 2026?",
+  "interest_cover": "What was DXC's operating income divided by its interest expense (finance cost) in fiscal 2026?",
+  "current_ratio": "What were DXC's total current assets divided by its total current liabilities at the end of fiscal 2026?",
+  "america_share": "What percentage of DXC's total revenue in fiscal 2026 came from North America (or the Americas or the United States, whichever the report gives)?",
+  "top_ten": "What percentage of DXC's total revenue in fiscal 2026 came from its ten largest clients?",
+  "attrition": "What was DXC's voluntary employee attrition rate in fiscal 2026?",
+  "goodwill_share": "What was DXC's goodwill as a percentage of total assets at the end of fiscal 2026?"
+ },
+ "answers": {
+  "growth_now": {
+   "answer": "-1.7637%",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-43"
+   ],
+   "pages": [
+    "DXC-43",
+    "DXC-45",
+    "DXC-44"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-45",
+      "DXC-44"
+     ],
+     "answer": "-1.7637%",
+     "problem": "",
+     "usd": 0.000556925,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total revenue for fiscal 2026, in millions of dollars.",
+        "value": 12644.0,
+        "page": 1,
+        "quote": "Total Revenues | $12,644 | $12,871"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC total revenue for fiscal 2025, in millions of dollars.",
+        "value": 12871.0,
+        "page": 1,
+        "quote": "Total Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "(f1 - f2) / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates the percentage change in DXC total revenue from fiscal 2025 to fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-43",
+      "DXC-45",
+      "DXC-44"
+     ],
+     "answer": "-1.7637%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-43",
+      "DXC-45",
+      "DXC-44"
+     ],
+     "answer": "-1.7637%",
+     "problem": "",
+     "usd": 0.0004858,
+     "form": {
+      "own_working": "DXC total revenue fell from $12,871 million in fiscal 2025 to $12,644 million in fiscal 2026. The percentage change is (12,644 \u2212 12,871) / 12,871 \u00d7 100 \u2248 \u22121.8%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-43",
+      "DXC-45",
+      "DXC-44"
+     ],
+     "answer": "-1.7637%",
+     "problem": "",
+     "usd": 0.009016,
+     "form": {
+      "own_working": "DXC\u2019s total revenue fell from $12,871 million in fiscal 2025 to $12,644 million in fiscal 2026. The $227 million decrease was about 1.76% of fiscal 2025 revenue, or 1.8% rounded to one decimal place.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.010058725,
+   "seconds": 6.1668641567230225
+  },
+  "growth_before": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The pages provide fiscal 2025 total revenue but not fiscal 2024 total revenue, which is needed to calculate the percentage change.",
+   "cited": [],
+   "pages": [
+    "DXC-43",
+    "DXC-42",
+    "DXC-114",
+    "DXC-41"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-44",
+      "DXC-45"
+     ],
+     "answer": "",
+     "problem": "not found: The pages give fiscal 2025 revenue but do not provide fiscal 2024 revenue, which is needed to calculate the percentage change.",
+     "usd": 0.000605925,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total revenue for fiscal 2025",
+        "value": 12871.0,
+        "page": 1,
+        "quote": "Total Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages give fiscal 2025 revenue but do not provide fiscal 2024 revenue, which is needed to calculate the percentage change.",
+      "search": "DXC fiscal 2025 annual report total revenues fiscal 2024"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-117",
+      "DXC-6",
+      "DXC-65"
+     ],
+     "answer": "",
+     "problem": "not found: The pages show fiscal 2025 total revenue but not fiscal 2024 total revenue, which is needed to calculate the percentage change.",
+     "usd": 0.000629425,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total revenue for fiscal 2025, in millions of dollars.",
+        "value": 12871.0,
+        "page": 1,
+        "quote": "Total Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages show fiscal 2025 total revenue but not fiscal 2024 total revenue, which is needed to calculate the percentage change.",
+      "search": "DXC fiscal 2025 and fiscal 2024 total revenues (in millions), in the annual report's revenue table."
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-114",
+      "DXC-41"
+     ],
+     "answer": "",
+     "problem": "not found: The pages provide fiscal 2025 total revenue but not fiscal 2024 total revenue, which is needed to calculate the percentage change.",
+     "usd": 0.0006347999999999999,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total revenue for fiscal 2025, in millions.",
+        "value": 12871.0,
+        "page": 2,
+        "quote": "Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages provide fiscal 2025 total revenue but not fiscal 2024 total revenue, which is needed to calculate the percentage change.",
+      "search": "DXC fiscal 2025 annual report total revenues for fiscal 2024"
+     }
+    }
+   ],
+   "usd": 0.0018701500000000001,
+   "seconds": 9.586050748825073
+  },
+  "revenue": {
+   "answer": "$12,644 million",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-43"
+   ],
+   "pages": [
+    "DXC-43",
+    "DXC-42",
+    "DXC-41"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "$12,644 million",
+     "problem": "",
+     "usd": 0.00045405,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total revenue in fiscal 2026, in millions of U.S. dollars.",
+        "value": 12644.0,
+        "page": 1,
+        "quote": "Total Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "f1",
+      "unit": "million dollars",
+      "note": "DXC's total revenue in fiscal 2026 was $12,644 million.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "$12,644 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "$12,644 million",
+     "problem": "",
+     "usd": 0.0004203,
+     "form": {
+      "own_working": "DXC reported total revenue of $12,644 million for fiscal 2026. The fiscal 2026 total is shown on page 1 and is also confirmed on page 2.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "$12,644 million",
+     "problem": "",
+     "usd": 0.007946,
+     "form": {
+      "own_working": "Page 1 lists DXC\u2019s total revenue for the fiscal year ended March 31, 2026, as $12,644 million.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.00882035,
+   "seconds": 5.092180013656616
+  },
+  "op_margin_now": {
+   "answer": "I don't know",
+   "handed_over_because": "item, formula: The draft incorrectly includes $1 million of other expense, net, which is not an operating expense; exclude it and calculate operating income as revenue less the listed operating costs, then divide by revenue.",
+   "cited": [],
+   "pages": [
+    "DXC-64",
+    "DXC-117",
+    "DXC-45",
+    "DXC-65"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "2.7918%",
+     "problem": "",
+     "usd": 0.00055605,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC fiscal 2026 EBIT, used as operating income",
+        "value": 353.0,
+        "page": 3,
+        "quote": "EBIT was $353 million"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC fiscal 2026 total revenue",
+        "value": 12644.0,
+        "page": 2,
+        "quote": "Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Using fiscal 2026 EBIT as operating income, the formula gives operating income as a percentage of total revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "2.7918%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "2.7918%",
+     "problem": "",
+     "usd": 0.0007093,
+     "form": {
+      "own_working": "DXC reports fiscal 2026 EBIT of $353 million and revenue of $12,644 million. Using EBIT as operating income, $353 million \u00f7 $12,644 million \u00d7 100 is about 2.8%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-41"
+     ],
+     "answer": "2.7918%",
+     "problem": "item: The draft uses $353 million of EBIT, which includes $1 million of other expense, instead of the $354 million of operating income implied by the operating expense lines.",
+     "usd": 0.010376,
+     "form": {
+      "own_working": "DXC\u2019s fiscal 2026 operating income was $354 million: $12,644 million in revenue less $12,290 million in operating costs and expenses. That was 2.7997% of total revenue, or about 2.8%.",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": true,
+      "on_page": true,
+      "problem": "The draft uses $353 million of EBIT, which includes $1 million of other expense, instead of the $354 million of operating income implied by the operating expense lines.",
+      "search": "DXC fiscal 2026 annual report Results of Operations Costs and Expenses total revenues costs of services selling general and administrative depreciation and amortization restructuring costs"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-42",
+      "DXC-41",
+      "DXC-44",
+      "DXC-64",
+      "DXC-116"
+     ],
+     "answer": "2.7997%",
+     "problem": "",
+     "usd": 0.00087955,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total revenue in fiscal 2026, in millions of dollars.",
+        "value": 12644.0,
+        "page": 4,
+        "quote": "Revenues | $12,644"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC costs of services in fiscal 2026, in millions of dollars.",
+        "value": 9613.0,
+        "page": 4,
+        "quote": "Costs of services (excludes depreciation and amortization and restructuring costs) | 9,613"
+       },
+       {
+        "name": "f3",
+        "meaning": "DXC selling, general and administrative expense in fiscal 2026, in millions of dollars.",
+        "value": 1402.0,
+        "page": 4,
+        "quote": "Selling, general and administrative (excludes depreciation and amortization and restructuring costs) | 1,402"
+       },
+       {
+        "name": "f4",
+        "meaning": "DXC depreciation and amortization in fiscal 2026, in millions of dollars.",
+        "value": 1160.0,
+        "page": 4,
+        "quote": "Depreciation and amortization | 1,160"
+       },
+       {
+        "name": "f5",
+        "meaning": "DXC restructuring costs in fiscal 2026, in millions of dollars.",
+        "value": 115.0,
+        "page": 4,
+        "quote": "Restructuring costs | 115"
+       }
+      ],
+      "formula": "(f1 - f2 - f3 - f4 - f5) / f1 * 100",
+      "unit": "percent",
+      "note": "Operating income is derived by subtracting the operating expense lines from revenue, giving its percentage of total revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-42",
+      "DXC-41",
+      "DXC-44",
+      "DXC-64",
+      "DXC-116"
+     ],
+     "answer": "2.7997%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-42",
+      "DXC-41",
+      "DXC-44",
+      "DXC-64",
+      "DXC-116"
+     ],
+     "answer": "2.7997%",
+     "problem": "formula: The draft omits the $1 million of other expense, so its calculation uses $354 million rather than the reported $353 million of EBIT.",
+     "usd": 0.001013175,
+     "form": {
+      "own_working": "DXC reports fiscal 2026 EBIT of $353 million and revenue of $12,644 million. $353 \u00f7 $12,644 \u00d7 100 is about 2.79%, or 2.8%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": false,
+      "on_page": true,
+      "problem": "The draft omits the $1 million of other expense, so its calculation uses $354 million rather than the reported $353 million of EBIT.",
+      "search": ""
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-64",
+      "DXC-117",
+      "DXC-45",
+      "DXC-65"
+     ],
+     "answer": "2.7918%",
+     "problem": "",
+     "usd": 0.000882675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC Technology Company total revenue, fiscal 2026, in millions.",
+        "value": 12644.0,
+        "page": 1,
+        "quote": "Revenues | $12,644"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC Technology Company costs of services, fiscal 2026, in millions.",
+        "value": 9613.0,
+        "page": 1,
+        "quote": "Costs of services (excludes depreciation and amortization and restructuring costs) | 9,613"
+       },
+       {
+        "name": "f3",
+        "meaning": "DXC Technology Company selling, general and administrative expense, fiscal 2026, in millions.",
+        "value": 1402.0,
+        "page": 1,
+        "quote": "Selling, general and administrative (excludes depreciation and amortization and restructuring costs) | 1,402"
+       },
+       {
+        "name": "f4",
+        "meaning": "DXC Technology Company depreciation and amortization, fiscal 2026, in millions.",
+        "value": 1160.0,
+        "page": 1,
+        "quote": "Depreciation and amortization | 1,160"
+       },
+       {
+        "name": "f5",
+        "meaning": "DXC Technology Company restructuring costs, fiscal 2026, in millions.",
+        "value": 115.0,
+        "page": 1,
+        "quote": "Restructuring costs | 115"
+       },
+       {
+        "name": "f6",
+        "meaning": "DXC Technology Company other expense, net, fiscal 2026, in millions.",
+        "value": 1.0,
+        "page": 1,
+        "quote": "Other expense (income), net | 1"
+       }
+      ],
+      "formula": "(f1 - f2 - f3 - f4 - f5 - f6) / f1 * 100",
+      "unit": "percent",
+      "note": "Subtracting fiscal 2026 operating expenses, including the $1 million of other expense, from revenue gives operating income as a percentage of revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-64",
+      "DXC-117",
+      "DXC-45",
+      "DXC-65"
+     ],
+     "answer": "2.7918%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-64",
+      "DXC-117",
+      "DXC-45",
+      "DXC-65"
+     ],
+     "answer": "2.7918%",
+     "problem": "item, formula: The draft incorrectly includes $1 million of other expense, net, which is not an operating expense; exclude it and calculate operating income as revenue less the listed operating costs, then divide by revenue.",
+     "usd": 0.000649925,
+     "form": {
+      "own_working": "Fiscal 2026 operating income is $354 million: $12,644 million revenue less $9,613 million costs of services, $1,402 million SG&A, $1,160 million depreciation and amortization, and $115 million restructuring costs. That is about 2.80% of revenue.",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": false,
+      "on_page": true,
+      "problem": "The draft incorrectly includes $1 million of other expense, net, which is not an operating expense; exclude it and calculate operating income as revenue less the listed operating costs, then divide by revenue.",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.015066674999999998,
+   "seconds": 38.72739791870117
+  },
+  "op_margin_before": {
+   "answer": "2.4318%",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-43"
+   ],
+   "pages": [
+    "DXC-42",
+    "DXC-43",
+    "DXC-117"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "2.4318%",
+     "problem": "",
+     "usd": 0.001061675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC fiscal 2025 total revenue, in millions.",
+        "value": 12871.0,
+        "page": 2,
+        "quote": "Total Revenues | $12,644 | $12,871"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC fiscal 2025 costs of services, in millions.",
+        "value": 9770.0,
+        "page": 2,
+        "quote": "Costs of services | $9,613 | $9,770"
+       },
+       {
+        "name": "f3",
+        "meaning": "DXC fiscal 2025 selling, general and administrative expenses, in millions.",
+        "value": 1348.0,
+        "page": 2,
+        "quote": "Selling, general and administrative | 1,402 | 1,348"
+       },
+       {
+        "name": "f4",
+        "meaning": "DXC fiscal 2025 depreciation and amortization, in millions.",
+        "value": 1287.0,
+        "page": 2,
+        "quote": "Depreciation and amortization | 1,160 | 1,287"
+       },
+       {
+        "name": "f5",
+        "meaning": "DXC fiscal 2025 restructuring costs, in millions.",
+        "value": 153.0,
+        "page": 2,
+        "quote": "Restructuring costs | 115 | 153"
+       }
+      ],
+      "formula": "(f1 - f2 - f3 - f4 - f5) / f1 * 100",
+      "unit": "percent",
+      "note": "Using revenue less costs of services, selling, general and administrative expenses, depreciation and amortization, and restructuring costs gives fiscal 2025 operating income as a share of total revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "2.4318%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "2.4318%",
+     "problem": "",
+     "usd": 0.00112155,
+     "form": {
+      "own_working": "Fiscal 2025 operating income is $313 million ($12,871 million revenue less $9,770 million costs of services, $1,348 million SG&A, $1,287 million depreciation and amortization, and $153 million restructuring costs). That is 2.43% of revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "2.4318%",
+     "problem": "",
+     "usd": 0.008991,
+     "form": {
+      "own_working": "DXC's fiscal 2025 operating income was $313 million: $12,871 million in revenue less $12,558 million in operating expenses. Dividing $313 million by $12,871 million gives 2.43%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011174225000000001,
+   "seconds": 24.853572368621826
+  },
+  "net_margin": {
+   "answer": "0.221449%",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-42"
+   ],
+   "pages": [
+    "DXC-42",
+    "DXC-43",
+    "DXC-117"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "0.221449%",
+     "problem": "",
+     "usd": 0.000492675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC fiscal 2026 net income, in millions of dollars",
+        "value": 28.0,
+        "page": 1,
+        "quote": "Net income (1) | $28 | $396"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC fiscal 2026 total revenue, in millions of dollars",
+        "value": 12644.0,
+        "page": 1,
+        "quote": "Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates DXC's fiscal 2026 net income as a percentage of total revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "0.221449%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "0.221449%",
+     "problem": "",
+     "usd": 0.0004278,
+     "form": {
+      "own_working": "DXC reported fiscal 2026 net income of $28 million and total revenue of $12,644 million. Thus, net income was 28 \u00f7 12,644 \u00d7 100 \u2248 0.22% of total revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-42",
+      "DXC-43",
+      "DXC-117"
+     ],
+     "answer": "0.221449%",
+     "problem": "",
+     "usd": 0.007746,
+     "form": {
+      "own_working": "DXC reported fiscal 2026 net income of $28 million and total revenue of $12,644 million. Net income was therefore $28 million \u00f7 $12,644 million \u00d7 100 \u2248 0.22% of total revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.008666475,
+   "seconds": 6.4862518310546875
+  },
+  "cash_margin": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: Fiscal 2026 total revenue is shown, but the pages do not provide net cash from operating activities, so the requested percentage cannot be calculated.",
+   "cited": [],
+   "pages": [
+    "DXC-42",
+    "DXC-114",
+    "DXC-82",
+    "DXC-44"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-53",
+      "DXC-52",
+      "DXC-66"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not give total revenue for fiscal 2026, which is needed to calculate net cash from operating activities as a percentage of revenue.",
+     "usd": 0.00048605,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not give total revenue for fiscal 2026, which is needed to calculate net cash from operating activities as a percentage of revenue.",
+      "search": "DXC fiscal 2026 total revenue"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-53",
+      "DXC-42",
+      "DXC-43",
+      "DXC-90"
+     ],
+     "answer": "",
+     "problem": "not found: Fiscal 2026 total revenue is provided, but the pages do not state net cash from operating activities, so the requested percentage cannot be calculated.",
+     "usd": 0.000616175,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total revenue in fiscal 2026, in millions of dollars.",
+        "value": 12644.0,
+        "page": 2,
+        "quote": "Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "Fiscal 2026 total revenue is provided, but the pages do not state net cash from operating activities, so the requested percentage cannot be calculated.",
+      "search": "DXC fiscal 2026 net cash provided by operating activities"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-42",
+      "DXC-114",
+      "DXC-82",
+      "DXC-44"
+     ],
+     "answer": "",
+     "problem": "not found: Fiscal 2026 total revenue is shown, but the pages do not provide net cash from operating activities, so the requested percentage cannot be calculated.",
+     "usd": 0.0006011749999999999,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC fiscal 2026 total revenue, in millions of dollars.",
+        "value": 12644.0,
+        "page": 1,
+        "quote": "Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "Fiscal 2026 total revenue is shown, but the pages do not provide net cash from operating activities, so the requested percentage cannot be calculated.",
+      "search": "DXC fiscal 2026 consolidated statement of cash flows, net cash provided by operating activities"
+     }
+    }
+   ],
+   "usd": 0.0017033999999999999,
+   "seconds": 8.661549806594849
+  },
+  "debt": {
+   "answer": "$3,378 million",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-89"
+   ],
+   "pages": [
+    "DXC-53",
+    "DXC-83",
+    "DXC-89"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-53",
+      "DXC-83",
+      "DXC-89"
+     ],
+     "answer": "$3,378 million",
+     "problem": "",
+     "usd": 0.0005817999999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total debt at March 31, 2026.",
+        "value": 3552.0,
+        "page": 3,
+        "quote": "Total debt |  |  | $3,552 | $3,876"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC current maturities of finance lease liabilities at March 31, 2026.",
+        "value": 92.0,
+        "page": 3,
+        "quote": "Current maturities of finance lease liabilities | 0.53% - 14.59% | 2027 | 92 | 123"
+       },
+       {
+        "name": "f3",
+        "meaning": "DXC long-term finance lease liabilities at March 31, 2026.",
+        "value": 82.0,
+        "page": 3,
+        "quote": "Finance lease liabilities | 0.53% - 14.59% | 2027 - 2035 | 82 | 155"
+       }
+      ],
+      "formula": "f1 - f2 - f3",
+      "unit": "million dollars",
+      "note": "DXC's fiscal 2026 total debt excluding current and long-term finance lease liabilities is calculated from the report's total debt figure.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-53",
+      "DXC-83",
+      "DXC-89"
+     ],
+     "answer": "$3,378 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-53",
+      "DXC-83",
+      "DXC-89"
+     ],
+     "answer": "$3,378 million",
+     "problem": "",
+     "usd": 0.0005023,
+     "form": {
+      "own_working": "DXC\u2019s total debt at March 31, 2026 was $3,552 million. Subtracting current and long-term finance lease liabilities of $92 million and $82 million gives $3,378 million excluding lease liabilities.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-53",
+      "DXC-83",
+      "DXC-89"
+     ],
+     "answer": "$3,378 million",
+     "problem": "",
+     "usd": 0.008506,
+     "form": {
+      "own_working": "DXC had $3,378 million in total debt excluding lease liabilities at March 31, 2026: $3,552 million in reported debt minus $92 million in current and $82 million in noncurrent finance lease liabilities.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009590099999999999,
+   "seconds": 7.514772653579712
+  },
+  "debt_to_equity": {
+   "answer": "1.0527x",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-63",
+    "DXC-83",
+    "DXC-89"
+   ],
+   "pages": [
+    "DXC-53",
+    "DXC-63",
+    "DXC-83",
+    "DXC-89",
+    "DXC-82"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-53",
+      "DXC-69",
+      "DXC-63"
+     ],
+     "answer": "1.1069x",
+     "problem": "",
+     "usd": 0.0005407999999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total debt at March 31, 2026, excluding lease liabilities as stated in the debt table.",
+        "value": 3552.0,
+        "page": 1,
+        "quote": "Total debt | $3,552 | $3,876"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC total equity at March 31, 2026.",
+        "value": 3209.0,
+        "page": 3,
+        "quote": "Total Equity | 3,209 | 3,490"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "DXC's total debt divided by total equity at the end of fiscal 2026 is expressed as a ratio in times.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-53",
+      "DXC-69",
+      "DXC-63"
+     ],
+     "answer": "1.1069x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-53",
+      "DXC-69",
+      "DXC-63"
+     ],
+     "answer": "1.1069x",
+     "problem": "item, formula, on_page: The $3,552 million total debt includes finance lease liabilities, so dividing it by total equity does not answer the question's debt-excluding-leases request.",
+     "usd": 0.0007283,
+     "form": {
+      "own_working": "The pages give total equity of $3,209 million and reported total debt of $3,552 million, but the debt lines include finance lease liabilities. The requested debt-excluding-leases ratio cannot be calculated from the figures shown.",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": false,
+      "on_page": false,
+      "problem": "The $3,552 million total debt includes finance lease liabilities, so dividing it by total equity does not answer the question's debt-excluding-leases request.",
+      "search": "DXC annual report 2026 finance lease liabilities included in debt short-term long-term debt amounts note 10"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-53",
+      "DXC-63",
+      "DXC-83",
+      "DXC-89",
+      "DXC-82"
+     ],
+     "answer": "1.0527x",
+     "problem": "",
+     "usd": 0.00084755,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC total debt as of March 31, 2026, including finance lease liabilities, in millions.",
+        "value": 3552.0,
+        "page": 4,
+        "quote": "Total debt |  |  | $3,552 | $3,876"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC total finance lease liabilities as of March 31, 2026, in millions.",
+        "value": 174.0,
+        "page": 3,
+        "quote": "Total finance lease liabilities(1) |  | $174 | $278"
+       },
+       {
+        "name": "f3",
+        "meaning": "DXC total equity as of March 31, 2026, in millions.",
+        "value": 3209.0,
+        "page": 2,
+        "quote": "Total Equity | 3,209 | 3,490"
+       }
+      ],
+      "formula": "(f1 - f2) / f3",
+      "unit": "times",
+      "note": "Subtracting finance lease liabilities from total debt gives debt excluding leases, which is divided by DXC\u2019s fiscal 2026 total equity.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-53",
+      "DXC-63",
+      "DXC-83",
+      "DXC-89",
+      "DXC-82"
+     ],
+     "answer": "1.0527x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-53",
+      "DXC-63",
+      "DXC-83",
+      "DXC-89",
+      "DXC-82"
+     ],
+     "answer": "1.0527x",
+     "problem": "",
+     "usd": 0.00069555,
+     "form": {
+      "own_working": "DXC\u2019s total debt was $3,552 million, including $174 million of finance lease liabilities, so debt excluding lease liabilities was $3,378 million. Dividing by total equity of $3,209 million gives approximately 1.05\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-53",
+      "DXC-63",
+      "DXC-83",
+      "DXC-89",
+      "DXC-82"
+     ],
+     "answer": "1.0527x",
+     "problem": "",
+     "usd": 0.012221,
+     "form": {
+      "own_working": "At March 31, 2026, DXC had $3,378 million in debt excluding finance lease liabilities ($3,552 million minus $174 million). Dividing by total equity of $3,209 million gives 1.0527\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0150332,
+   "seconds": 17.18571376800537
+  },
+  "interest_cover": {
+   "answer": "1.6389x",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-64"
+   ],
+   "pages": [
+    "DXC-44",
+    "DXC-64",
+    "DXC-66",
+    "DXC-99"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-44",
+      "DXC-65",
+      "DXC-83"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not give fiscal 2026 operating income or interest expense; page 1 gives only net interest expense.",
+     "usd": 0.000460925,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "times",
+      "note": "The provided pages do not give fiscal 2026 operating income or interest expense; page 1 gives only net interest expense.",
+      "search": "DXC fiscal 2026 consolidated statement of income operating income and interest expense"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-44",
+      "DXC-64",
+      "DXC-66",
+      "DXC-99"
+     ],
+     "answer": "1.6389x",
+     "problem": "",
+     "usd": 0.0008226749999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC fiscal 2026 revenues, in millions.",
+        "value": 12644.0,
+        "page": 2,
+        "quote": "| Revenues | $12,644 | $12,871 | $13,667 |"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC fiscal 2026 costs of services, in millions.",
+        "value": 9613.0,
+        "page": 2,
+        "quote": "| Costs of services (excludes depreciation and amortization and restructuring costs) | 9,613 | 9,770 | 10,576 |"
+       },
+       {
+        "name": "f3",
+        "meaning": "DXC fiscal 2026 selling, general and administrative expense, in millions.",
+        "value": 1402.0,
+        "page": 2,
+        "quote": "| Selling, general and administrative (excludes depreciation and amortization and restructuring costs) | 1,402 | 1,348 | 1,244 |"
+       },
+       {
+        "name": "f4",
+        "meaning": "DXC fiscal 2026 depreciation and amortization, in millions.",
+        "value": 1160.0,
+        "page": 2,
+        "quote": "| Depreciation and amortization | 1,160 | 1,287 | 1,404 |"
+       },
+       {
+        "name": "f5",
+        "meaning": "DXC fiscal 2026 restructuring costs, in millions.",
+        "value": 115.0,
+        "page": 2,
+        "quote": "| Restructuring costs | 115 | 153 | 111 |"
+       },
+       {
+        "name": "f6",
+        "meaning": "DXC fiscal 2026 interest expense, in millions.",
+        "value": 216.0,
+        "page": 2,
+        "quote": "| Interest expense | 216 | 265 | 298 |"
+       }
+      ],
+      "formula": "(f1 - f2 - f3 - f4 - f5) / f6",
+      "unit": "times",
+      "note": "Operating income is derived as revenues less the listed operating costs, then divided by fiscal 2026 interest expense.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-44",
+      "DXC-64",
+      "DXC-66",
+      "DXC-99"
+     ],
+     "answer": "1.6389x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-44",
+      "DXC-64",
+      "DXC-66",
+      "DXC-99"
+     ],
+     "answer": "1.6389x",
+     "problem": "",
+     "usd": 0.000594425,
+     "form": {
+      "own_working": "Fiscal 2026 operating income is $354 million: $12,644 million revenue less $9,613 million costs of services, $1,402 million SG&A, $1,160 million depreciation and amortization, and $115 million restructuring costs. Dividing by $216 million interest expense gives 1.64\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-44",
+      "DXC-64",
+      "DXC-66",
+      "DXC-99"
+     ],
+     "answer": "1.6389x",
+     "problem": "",
+     "usd": 0.0112885,
+     "form": {
+      "own_working": "DXC's fiscal 2026 operating income was $354 million: $12,644 million in revenue less $9,613 million in costs of services, $1,402 million in SG&A, $1,160 million in depreciation and amortization, and $115 million in restructuring costs. Dividing by $216 million in interest expense gives 1.6389\u00d7, or about 1.64\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.013166525,
+   "seconds": 12.927618265151978
+  },
+  "current_ratio": {
+   "answer": "1.3613x",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-63"
+   ],
+   "pages": [
+    "DXC-63",
+    "DXC-69",
+    "DXC-89"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-63",
+      "DXC-69",
+      "DXC-89"
+     ],
+     "answer": "1.3613x",
+     "problem": "",
+     "usd": 0.0005276749999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC Technology Company total current assets at the end of fiscal 2026, in millions of dollars.",
+        "value": 5362.0,
+        "page": 1,
+        "quote": "Total current assets | 5,362 | 5,363"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC Technology Company total current liabilities at the end of fiscal 2026, in millions of dollars.",
+        "value": 3939.0,
+        "page": 1,
+        "quote": "Total current liabilities | 3,939 | 4,411"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "This divides DXC's fiscal 2026 total current assets by total current liabilities.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-63",
+      "DXC-69",
+      "DXC-89"
+     ],
+     "answer": "1.3613x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-63",
+      "DXC-69",
+      "DXC-89"
+     ],
+     "answer": "1.3613x",
+     "problem": "",
+     "usd": 0.000473675,
+     "form": {
+      "own_working": "DXC\u2019s total current assets of $5,362 million divided by total current liabilities of $3,939 million at March 31, 2026 is approximately 1.36\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-63",
+      "DXC-69",
+      "DXC-89"
+     ],
+     "answer": "1.3613x",
+     "problem": "",
+     "usd": 0.0093135,
+     "form": {
+      "own_working": "At March 31, 2026, DXC had $5,362 million in total current assets and $3,939 million in total current liabilities. Dividing $5,362 million by $3,939 million gives a current ratio of approximately 1.3613\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.01031485,
+   "seconds": 6.735581874847412
+  },
+  "america_share": {
+   "answer": "25.3796%",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-43"
+   ],
+   "pages": [
+    "DXC-43",
+    "DXC-117",
+    "DXC-90"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-117",
+      "DXC-90"
+     ],
+     "answer": "25.3796%",
+     "problem": "",
+     "usd": 0.00048905,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC fiscal 2026 revenue from the United States",
+        "value": 3209.0,
+        "page": 1,
+        "quote": "United States | $3,209 | $3,560"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC fiscal 2026 total revenue",
+        "value": 12644.0,
+        "page": 1,
+        "quote": "Total Revenues | $12,644 | $12,871"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Using the United States figure, DXC's fiscal 2026 revenue from the United States as a share of total revenue is calculated as f1 divided by f2, times 100.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-43",
+      "DXC-117",
+      "DXC-90"
+     ],
+     "answer": "25.3796%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-43",
+      "DXC-117",
+      "DXC-90"
+     ],
+     "answer": "25.3796%",
+     "problem": "",
+     "usd": 0.000429675,
+     "form": {
+      "own_working": "DXC reported $3,209 million in U.S. revenue out of $12,644 million total revenue in fiscal 2026. That is 25.4%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-43",
+      "DXC-117",
+      "DXC-90"
+     ],
+     "answer": "25.3796%",
+     "problem": "",
+     "usd": 0.0081935,
+     "form": {
+      "own_working": "DXC reports U.S. revenue of $3,209 million and total revenue of $12,644 million for fiscal 2026. Dividing $3,209 million by $12,644 million gives 25.4%, rounded to one decimal place.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009112225,
+   "seconds": 6.702556133270264
+  },
+  "top_ten": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The provided pages give DXC\u2019s fiscal 2026 total revenue but do not state the combined percentage attributable to its ten largest clients.",
+   "cited": [],
+   "pages": [
+    "DXC-43",
+    "DXC-46",
+    "DXC-41",
+    "DXC-109"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-44",
+      "DXC-117"
+     ],
+     "answer": "",
+     "problem": "not found: The pages state that no single customer exceeded 10% of fiscal 2026 revenue, but do not report the combined share from DXC\u2019s ten largest clients.",
+     "usd": 0.00046055,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages state that no single customer exceeded 10% of fiscal 2026 revenue, but do not report the combined share from DXC\u2019s ten largest clients.",
+      "search": "DXC fiscal 2026 annual report ten largest clients percentage of total revenue"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-42",
+      "DXC-51",
+      "DXC-6"
+     ],
+     "answer": "",
+     "problem": "not found: The pages say no individual customer exceeded 10% of fiscal 2026 revenue, but do not give the combined percentage from DXC\u2019s ten largest clients.",
+     "usd": 0.000550425,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages say no individual customer exceeded 10% of fiscal 2026 revenue, but do not give the combined percentage from DXC\u2019s ten largest clients.",
+      "search": "DXC fiscal 2026 ten largest clients share of total revenue"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-43",
+      "DXC-46",
+      "DXC-41",
+      "DXC-109"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages give DXC\u2019s fiscal 2026 total revenue but do not state the combined percentage attributable to its ten largest clients.",
+     "usd": 0.0006178,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages give DXC\u2019s fiscal 2026 total revenue but do not state the combined percentage attributable to its ten largest clients.",
+      "search": "DXC 2026 annual report percentage of revenue from ten largest clients"
+     }
+    }
+   ],
+   "usd": 0.0016287749999999998,
+   "seconds": 6.867791414260864
+  },
+  "attrition": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+   "cited": [],
+   "pages": [
+    "DXC-44",
+    "DXC-106",
+    "DXC-102",
+    "DXC-94"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-44",
+      "DXC-45",
+      "DXC-93"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.000423425,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "DXC annual report 2026 voluntary employee attrition rate"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-44",
+      "DXC-98",
+      "DXC-15",
+      "DXC-99"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.0005338,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "DXC fiscal 2026 voluntary employee attrition rate"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-44",
+      "DXC-106",
+      "DXC-102",
+      "DXC-94"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.0004798,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "DXC fiscal 2026 annual report voluntary employee attrition rate"
+     }
+    }
+   ],
+   "usd": 0.001437025,
+   "seconds": 4.758693218231201
+  },
+  "goodwill_share": {
+   "answer": "4.0884%",
+   "handed_over_because": "",
+   "cited": [
+    "DXC-63"
+   ],
+   "pages": [
+    "DXC-88",
+    "DXC-87",
+    "DXC-97",
+    "DXC-63"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-89",
+      "DXC-88",
+      "DXC-75"
+     ],
+     "answer": "",
+     "problem": "not found: The pages give DXC's fiscal 2026 goodwill but do not provide total assets, so the percentage cannot be calculated.",
+     "usd": 0.00058555,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC's net goodwill at the end of fiscal 2026, in millions of dollars.",
+        "value": 527.0,
+        "page": 2,
+        "quote": "Balance as of March 31, 2026, net | $\u2014 | $378 | $\u2014 | $149 | $527"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages give DXC's fiscal 2026 goodwill but do not provide total assets, so the percentage cannot be calculated.",
+      "search": "DXC annual report 2026 total assets as of March 31, 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "DXC-88",
+      "DXC-87",
+      "DXC-97",
+      "DXC-63"
+     ],
+     "answer": "4.0884%",
+     "problem": "",
+     "usd": 0.0005834249999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "DXC goodwill at March 31, 2026, in the DXC annual report 2026.",
+        "value": 527.0,
+        "page": 4,
+        "quote": "Goodwill | 527 | 526"
+       },
+       {
+        "name": "f2",
+        "meaning": "DXC total assets at March 31, 2026, in the DXC annual report 2026.",
+        "value": 12890.0,
+        "page": 4,
+        "quote": "Total Assets | $12,890 | $13,205"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "The percentage is calculated using DXC's fiscal 2026 goodwill divided by its total assets, both reported in millions.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "DXC-88",
+      "DXC-87",
+      "DXC-97",
+      "DXC-63"
+     ],
+     "answer": "4.0884%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "DXC-88",
+      "DXC-87",
+      "DXC-97",
+      "DXC-63"
+     ],
+     "answer": "4.0884%",
+     "problem": "",
+     "usd": 0.000499925,
+     "form": {
+      "own_working": "DXC reported goodwill of $527 million and total assets of $12,890 million as of March 31, 2026. Goodwill was 527 \u00f7 12,890 \u00d7 100 = 4.0884%, or about 4.09% of total assets.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "DXC-88",
+      "DXC-87",
+      "DXC-97",
+      "DXC-63"
+     ],
+     "answer": "4.0884%",
+     "problem": "",
+     "usd": 0.0098385,
+     "form": {
+      "own_working": "At March 31, 2026, DXC reported $527 million in goodwill and $12,890 million in total assets. Goodwill was ($527 million \u00f7 $12,890 million) \u00d7 100 = 4.0884% of total assets.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011507400000000001,
+   "seconds": 11.047632932662964
+  }
+ },
+ "facts": {
+  "growth_now": {
+   "name": "growth_now",
+   "area": "growth",
+   "kind": "percent",
+   "value": -1.7636547276823868,
+   "shown": "-1.8%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC total revenue for fiscal 2026, in millions of dollars.",
+     "value": 12644.0,
+     "page": 1,
+     "quote": "Total Revenues | $12,644 | $12,871"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC total revenue for fiscal 2025, in millions of dollars.",
+     "value": 12871.0,
+     "page": 1,
+     "quote": "Total Revenues | $12,644 | $12,871"
+    }
+   ],
+   "formula": "(f1 - f2) / f2 * 100",
+   "pages": [
+    "DXC-43",
+    "DXC-45",
+    "DXC-44"
+   ],
+   "note": "This calculates the percentage change in DXC total revenue from fiscal 2025 to fiscal 2026."
+  },
+  "growth_before": {
+   "name": "growth_before",
+   "area": "growth",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The pages provide fiscal 2025 total revenue but not fiscal 2024 total revenue, which is needed to calculate the percentage change.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "DXC-43",
+    "DXC-42",
+    "DXC-114",
+    "DXC-41"
+   ]
+  },
+  "revenue": {
+   "name": "revenue",
+   "area": "growth",
+   "kind": "money",
+   "value": 12644.0,
+   "shown": "USD 12,644 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC total revenue in fiscal 2026, in millions of U.S. dollars.",
+     "value": 12644.0,
+     "page": 1,
+     "quote": "Total Revenues | $12,644 | $12,871"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "DXC-43",
+    "DXC-42",
+    "DXC-41"
+   ],
+   "note": "DXC's total revenue in fiscal 2026 was $12,644 million."
+  },
+  "op_margin_now": {
+   "name": "op_margin_now",
+   "area": "profitability",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "item, formula: The draft incorrectly includes $1 million of other expense, net, which is not an operating expense; exclude it and calculate operating income as revenue less the listed operating costs, then divide by revenue.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "DXC-64",
+    "DXC-117",
+    "DXC-45",
+    "DXC-65"
+   ]
+  },
+  "op_margin_before": {
+   "name": "op_margin_before",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 2.4318234791391498,
+   "shown": "2.4%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC fiscal 2025 total revenue, in millions.",
+     "value": 12871.0,
+     "page": 2,
+     "quote": "Total Revenues | $12,644 | $12,871"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC fiscal 2025 costs of services, in millions.",
+     "value": 9770.0,
+     "page": 2,
+     "quote": "Costs of services | $9,613 | $9,770"
+    },
+    {
+     "name": "f3",
+     "meaning": "DXC fiscal 2025 selling, general and administrative expenses, in millions.",
+     "value": 1348.0,
+     "page": 2,
+     "quote": "Selling, general and administrative | 1,402 | 1,348"
+    },
+    {
+     "name": "f4",
+     "meaning": "DXC fiscal 2025 depreciation and amortization, in millions.",
+     "value": 1287.0,
+     "page": 2,
+     "quote": "Depreciation and amortization | 1,160 | 1,287"
+    },
+    {
+     "name": "f5",
+     "meaning": "DXC fiscal 2025 restructuring costs, in millions.",
+     "value": 153.0,
+     "page": 2,
+     "quote": "Restructuring costs | 115 | 153"
+    }
+   ],
+   "formula": "(f1 - f2 - f3 - f4 - f5) / f1 * 100",
+   "pages": [
+    "DXC-42",
+    "DXC-43",
+    "DXC-117"
+   ],
+   "note": "Using revenue less costs of services, selling, general and administrative expenses, depreciation and amortization, and restructuring costs gives fiscal 2025 operating income as a share of total revenue."
+  },
+  "net_margin": {
+   "name": "net_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 0.22144890857323632,
+   "shown": "0.2%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC fiscal 2026 net income, in millions of dollars",
+     "value": 28.0,
+     "page": 1,
+     "quote": "Net income (1) | $28 | $396"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC fiscal 2026 total revenue, in millions of dollars",
+     "value": 12644.0,
+     "page": 1,
+     "quote": "Revenues | $12,644 | $12,871"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "DXC-42",
+    "DXC-43",
+    "DXC-117"
+   ],
+   "note": "This calculates DXC's fiscal 2026 net income as a percentage of total revenue."
+  },
+  "cash_margin": {
+   "name": "cash_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: Fiscal 2026 total revenue is shown, but the pages do not provide net cash from operating activities, so the requested percentage cannot be calculated.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "DXC-42",
+    "DXC-114",
+    "DXC-82",
+    "DXC-44"
+   ]
+  },
+  "debt": {
+   "name": "debt",
+   "area": "debt",
+   "kind": "money",
+   "value": 3378.0,
+   "shown": "USD 3,378 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC total debt at March 31, 2026.",
+     "value": 3552.0,
+     "page": 3,
+     "quote": "Total debt |  |  | $3,552 | $3,876"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC current maturities of finance lease liabilities at March 31, 2026.",
+     "value": 92.0,
+     "page": 3,
+     "quote": "Current maturities of finance lease liabilities | 0.53% - 14.59% | 2027 | 92 | 123"
+    },
+    {
+     "name": "f3",
+     "meaning": "DXC long-term finance lease liabilities at March 31, 2026.",
+     "value": 82.0,
+     "page": 3,
+     "quote": "Finance lease liabilities | 0.53% - 14.59% | 2027 - 2035 | 82 | 155"
+    }
+   ],
+   "formula": "f1 - f2 - f3",
+   "pages": [
+    "DXC-53",
+    "DXC-83",
+    "DXC-89"
+   ],
+   "note": "DXC's fiscal 2026 total debt excluding current and long-term finance lease liabilities is calculated from the report's total debt figure."
+  },
+  "debt_to_equity": {
+   "name": "debt_to_equity",
+   "area": "debt",
+   "kind": "times",
+   "value": 1.0526643814272358,
+   "shown": "1.05 times",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC total debt as of March 31, 2026, including finance lease liabilities, in millions.",
+     "value": 3552.0,
+     "page": 4,
+     "quote": "Total debt |  |  | $3,552 | $3,876"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC total finance lease liabilities as of March 31, 2026, in millions.",
+     "value": 174.0,
+     "page": 3,
+     "quote": "Total finance lease liabilities(1) |  | $174 | $278"
+    },
+    {
+     "name": "f3",
+     "meaning": "DXC total equity as of March 31, 2026, in millions.",
+     "value": 3209.0,
+     "page": 2,
+     "quote": "Total Equity | 3,209 | 3,490"
+    }
+   ],
+   "formula": "(f1 - f2) / f3",
+   "pages": [
+    "DXC-53",
+    "DXC-63",
+    "DXC-83",
+    "DXC-89",
+    "DXC-82"
+   ],
+   "note": "Subtracting finance lease liabilities from total debt gives debt excluding leases, which is divided by DXC\u2019s fiscal 2026 total equity."
+  },
+  "interest_cover": {
+   "name": "interest_cover",
+   "area": "debt",
+   "kind": "times",
+   "value": 1.6388888888888888,
+   "shown": "1.64 times",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC fiscal 2026 revenues, in millions.",
+     "value": 12644.0,
+     "page": 2,
+     "quote": "| Revenues | $12,644 | $12,871 | $13,667 |"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC fiscal 2026 costs of services, in millions.",
+     "value": 9613.0,
+     "page": 2,
+     "quote": "| Costs of services (excludes depreciation and amortization and restructuring costs) | 9,613 | 9,770 | 10,576 |"
+    },
+    {
+     "name": "f3",
+     "meaning": "DXC fiscal 2026 selling, general and administrative expense, in millions.",
+     "value": 1402.0,
+     "page": 2,
+     "quote": "| Selling, general and administrative (excludes depreciation and amortization and restructuring costs) | 1,402 | 1,348 | 1,244 |"
+    },
+    {
+     "name": "f4",
+     "meaning": "DXC fiscal 2026 depreciation and amortization, in millions.",
+     "value": 1160.0,
+     "page": 2,
+     "quote": "| Depreciation and amortization | 1,160 | 1,287 | 1,404 |"
+    },
+    {
+     "name": "f5",
+     "meaning": "DXC fiscal 2026 restructuring costs, in millions.",
+     "value": 115.0,
+     "page": 2,
+     "quote": "| Restructuring costs | 115 | 153 | 111 |"
+    },
+    {
+     "name": "f6",
+     "meaning": "DXC fiscal 2026 interest expense, in millions.",
+     "value": 216.0,
+     "page": 2,
+     "quote": "| Interest expense | 216 | 265 | 298 |"
+    }
+   ],
+   "formula": "(f1 - f2 - f3 - f4 - f5) / f6",
+   "pages": [
+    "DXC-44",
+    "DXC-64",
+    "DXC-66",
+    "DXC-99"
+   ],
+   "note": "Operating income is derived as revenues less the listed operating costs, then divided by fiscal 2026 interest expense."
+  },
+  "current_ratio": {
+   "name": "current_ratio",
+   "area": "risk",
+   "kind": "times",
+   "value": 1.3612592028433612,
+   "shown": "1.36 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC Technology Company total current assets at the end of fiscal 2026, in millions of dollars.",
+     "value": 5362.0,
+     "page": 1,
+     "quote": "Total current assets | 5,362 | 5,363"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC Technology Company total current liabilities at the end of fiscal 2026, in millions of dollars.",
+     "value": 3939.0,
+     "page": 1,
+     "quote": "Total current liabilities | 3,939 | 4,411"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "DXC-63",
+    "DXC-69",
+    "DXC-89"
+   ],
+   "note": "This divides DXC's fiscal 2026 total current assets by total current liabilities."
+  },
+  "america_share": {
+   "name": "america_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 25.37962670041126,
+   "shown": "25.4%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC fiscal 2026 revenue from the United States",
+     "value": 3209.0,
+     "page": 1,
+     "quote": "United States | $3,209 | $3,560"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC fiscal 2026 total revenue",
+     "value": 12644.0,
+     "page": 1,
+     "quote": "Total Revenues | $12,644 | $12,871"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "DXC-43",
+    "DXC-117",
+    "DXC-90"
+   ],
+   "note": "Using the United States figure, DXC's fiscal 2026 revenue from the United States as a share of total revenue is calculated as f1 divided by f2, times 100."
+  },
+  "top_ten": {
+   "name": "top_ten",
+   "area": "risk",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The provided pages give DXC\u2019s fiscal 2026 total revenue but do not state the combined percentage attributable to its ten largest clients.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "DXC-43",
+    "DXC-46",
+    "DXC-41",
+    "DXC-109"
+   ]
+  },
+  "attrition": {
+   "name": "attrition",
+   "area": "risk",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The provided pages do not report DXC\u2019s voluntary employee attrition rate for fiscal 2026.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "DXC-44",
+    "DXC-106",
+    "DXC-102",
+    "DXC-94"
+   ]
+  },
+  "goodwill_share": {
+   "name": "goodwill_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 4.08844065166796,
+   "shown": "4.1%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "DXC goodwill at March 31, 2026, in the DXC annual report 2026.",
+     "value": 527.0,
+     "page": 4,
+     "quote": "Goodwill | 527 | 526"
+    },
+    {
+     "name": "f2",
+     "meaning": "DXC total assets at March 31, 2026, in the DXC annual report 2026.",
+     "value": 12890.0,
+     "page": 4,
+     "quote": "Total Assets | $12,890 | $13,205"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "DXC-88",
+    "DXC-87",
+    "DXC-97",
+    "DXC-63"
+   ],
+   "note": "The percentage is calculated using DXC's fiscal 2026 goodwill divided by its total assets, both reported in millions."
+  }
+ },
+ "card": {
+  "growth": [
+   "weak",
+   "decided by revenue growth, latest year"
+  ],
+  "profitability": [
+   "unknown",
+   "no checked figure"
+  ],
+  "debt": [
+   "weak",
+   "decided by debt divided by equity"
+  ],
+  "risk": [
+   "watch",
+   "decided by current assets divided by current liabilities"
+  ]
+ },
+ "advice": "Do not rely on as sole supplier",
+ "risks": [
+  {
+   "title": "Cyber risk to customer systems",
+   "statement": "An attack on DXC could expose sensitive customer data or disrupt customers\u2019 systems connected to DXC\u2019s services.",
+   "quote": "Because our products and services in some instances are integrated with our customers\u2019 systems and processes, a successful attack on us could compromise the confidentiality, integrity, and availability of our customers\u2019 IT Systems and sensitive data, despite our monitoring efforts and tools in place designed to prevent such attacks.",
+   "page": 9,
+   "page_id": "DXC-18",
+   "why": ""
+  }
+ ],
+ "risks_dropped": [
+  {
+   "title": "Contract delivery and profitability",
+   "statement": "DXC may misjudge the cost or time needed to deliver the work, making the contract unprofitable or leaving it unable to meet its commitments.",
+   "quote": "We are dependent on our internal forecasts and predictions about our projects and the marketplace and, to generate an acceptable return on our investment in these contracts, we must be able to accurately estimate our costs to provide the services required by the contract and to complete the contracts in a timely manner.",
+   "page": 3,
+   "page_id": "DXC-17",
+   "why": "The quote links accurate cost estimates and timely completion to earning an acceptable return. A return below expectations is not necessarily a loss, and the quote does not address an inability to meet commitments beyond completing the work on time."
+  },
+  {
+   "title": "Offshore delivery dependence",
+   "statement": "DXC has shifted much of its application outsourcing and software development work to India and other lower-cost locations, where labor shortages or rules limiting offshore work could raise costs or reduce demand.",
+   "quote": "A significant portion of our application outsourcing and software development activities has been shifted to India and other lower-cost locations. As a result, we are exposed to the risks inherent in operating in India or other locations, including (1) a highly competitive labor market for skilled workers, which may result in significant increases in labor costs, as well as shortages of qualified workers in the future, (2) currency exchange risks, and (3) the possibility that the U.S. Federal Government or the European Union (the \"EU\") may enact legislation that creates significant disincentives for customers to locate certain of their operations offshore, which would reduce the demand for the services we provide in such locations and may adversely impact our cost structure and profitability.",
+   "page": 5,
+   "page_id": "DXC-23",
+   "why": "The quote identifies higher labor costs and worker shortages as separate possible effects of a competitive labor market; it does not say shortages would raise costs. It also describes possible legislation that would discourage offshoring, not necessarily rules that would restrict it."
+  }
+ ],
+ "writing": [
+  {
+   "words": {
+    "summary": "Do not rely on DXC as your sole supplier. Revenue fell in the latest year, and debt is higher than the value left for shareholders after liabilities are deducted. Profitability remains unknown, and the ability to cover bills due soon warrants watching. An attack on DXC could expose sensitive customer data or disrupt customer systems connected to its services.",
+    "growth": "Growth is weak. Revenue growth was {growth_now} in the latest year, leaving revenue at {revenue}. Revenue growth for the year before could not be confirmed. Ask someone to look it up before deciding whether the latest decline follows an earlier decline or marks a change in direction.",
+    "profitability": "Profitability is rated unknown. DXC kept {net_margin} of revenue as profit after all expenses in the latest year. Operating profit as a share of revenue was {op_margin_before} in the year before. The latest operating margin and the share of revenue turned into cash from operations could not be confirmed. Ask someone to look up those figures.",
+    "debt": "Debt is rated weak. Total debt excluding leases was {debt}. Debt was {debt_to_equity} the value left for shareholders after liabilities are deducted. Profit from operations was {interest_cover} the interest expense. Operating profit covered interest, but the gap between operating profit and interest expense was limited.",
+    "risk": "Risk is rated watch. Assets available in the near term were {current_ratio} the obligations due soon. The reported geographic share of revenue was {america_share}. Goodwill, an accounting entry from past acquisitions, made up {goodwill_share} of total assets. The revenue share from the largest clients and the rate at which staff chose to leave could not be confirmed. Ask someone to look up those figures.",
+    "conditions": [
+     "Confirm that a backup supplier can take over critical services if DXC cannot deliver them.",
+     "Agree how DXC will protect customer data, notify you of an attack, and restore affected services.",
+     "Check the missing financial and risk figures before signing."
+    ]
+   },
+   "problem": ""
+  }
+ ],
+ "pages": 133,
+ "seconds": {
+  "indexing": 10.22613000869751,
+  "questions": 38.739758253097534,
+  "risks and writing": 25.191155672073364
+ },
+ "usd": {
+  "questions": 0.1291501,
+  "risks": 0.00540405,
+  "writing": 0.012056
+ }
+}

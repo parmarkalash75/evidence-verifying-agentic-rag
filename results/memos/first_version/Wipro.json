@@ -1,0 +1,2197 @@
+{
+ "company": "Wipro",
+ "questions": {
+  "growth_now": "By what percentage did Wipro's total revenue change from fiscal 2025 to fiscal 2026?",
+  "growth_before": "By what percentage did Wipro's total revenue change from fiscal 2024 to fiscal 2025?",
+  "revenue": "What was Wipro's total revenue in fiscal 2026, in millions of Indian rupees?",
+  "op_margin_now": "What was Wipro's operating income as a percentage of total revenue in fiscal 2026?",
+  "op_margin_before": "What was Wipro's operating income as a percentage of total revenue in fiscal 2025?",
+  "net_margin": "What was Wipro's net income as a percentage of total revenue in fiscal 2026?",
+  "cash_margin": "What was Wipro's net cash from operating activities as a percentage of total revenue in fiscal 2026?",
+  "debt": "What was Wipro's total debt at the end of fiscal 2026, short-term plus long-term borrowings without lease liabilities, in millions of Indian rupees?",
+  "debt_to_equity": "What was Wipro's total debt (short-term plus long-term borrowings, without lease liabilities) divided by its total equity at the end of fiscal 2026?",
+  "interest_cover": "What was Wipro's operating income divided by its interest expense (finance cost) in fiscal 2026?",
+  "current_ratio": "What were Wipro's total current assets divided by its total current liabilities at the end of fiscal 2026?",
+  "america_share": "What percentage of Wipro's total revenue in fiscal 2026 came from North America (or the Americas or the United States, whichever the report gives)?",
+  "top_ten": "What percentage of Wipro's total revenue in fiscal 2026 came from its ten largest clients?",
+  "attrition": "What was Wipro's voluntary employee attrition rate in fiscal 2026?",
+  "goodwill_share": "What was Wipro's goodwill as a percentage of total assets at the end of fiscal 2026?"
+ },
+ "answers": {
+  "growth_now": {
+   "answer": "4.1729%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-52"
+   ],
+   "pages": [
+    "Wipro-52",
+    "Wipro-56",
+    "Wipro-49"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-52",
+      "Wipro-56",
+      "Wipro-49"
+     ],
+     "answer": "4.1729%",
+     "problem": "",
+     "usd": 0.000538675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's total revenue for fiscal 2025, in \u20b9 millions.",
+        "value": 890916.0,
+        "page": 1,
+        "quote": "|  | 890,916 | 928,093 | 4.17% |"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro's total revenue for fiscal 2026, in \u20b9 millions.",
+        "value": 928093.0,
+        "page": 1,
+        "quote": "|  | 890,916 | 928,093 | 4.17% |"
+       }
+      ],
+      "formula": "(f2 - f1) / f1 * 100",
+      "unit": "percent",
+      "note": "Wipro's total revenue increased from \u20b9890,916 million in fiscal 2025 to \u20b9928,093 million in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-52",
+      "Wipro-56",
+      "Wipro-49"
+     ],
+     "answer": "4.1729%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-52",
+      "Wipro-56",
+      "Wipro-49"
+     ],
+     "answer": "4.1729%",
+     "problem": "",
+     "usd": 0.0004883,
+     "form": {
+      "own_working": "Wipro\u2019s total revenue increased from \u20b9890,916 million in fiscal 2025 to \u20b9928,093 million in fiscal 2026. The percentage change is (928,093 \u2212 890,916) \u00f7 890,916 \u00d7 100 = approximately 4.17%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-52",
+      "Wipro-56",
+      "Wipro-49"
+     ],
+     "answer": "4.1729%",
+     "problem": "",
+     "usd": 0.009006,
+     "form": {
+      "own_working": "Wipro\u2019s total revenue increased by 4.17%, from \u20b9890,916 million in fiscal 2025 to \u20b9928,093 million in fiscal 2026: (928,093 \u2212 890,916) \u00f7 890,916 \u00d7 100 \u2248 4.17%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.010032975,
+   "seconds": 7.786007404327393
+  },
+  "growth_before": {
+   "answer": "-0.782566%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-81"
+   ],
+   "pages": [
+    "Wipro-52",
+    "Wipro-81",
+    "Wipro-55",
+    "Wipro-59"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-52",
+      "Wipro-56",
+      "Wipro-49"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages show Wipro\u2019s total revenue for fiscal 2025 and 2026, but not fiscal 2024, so the change from fiscal 2024 to 2025 cannot be calculated.",
+     "usd": 0.0005196749999999999,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages show Wipro\u2019s total revenue for fiscal 2025 and 2026, but not fiscal 2024, so the change from fiscal 2024 to 2025 cannot be calculated.",
+      "search": "Wipro annual report 2025 total revenue for fiscal 2024 and fiscal 2025"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-52",
+      "Wipro-81",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "-0.782566%",
+     "problem": "",
+     "usd": 0.000668675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro total segment revenue for fiscal 2024, in \u20b9 millions.",
+        "value": 897943.0,
+        "page": 2,
+        "quote": "against our total segment revenues of \u20b9 897,943 million"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro total segment revenue for fiscal 2025, in \u20b9 millions.",
+        "value": 890916.0,
+        "page": 2,
+        "quote": "against our total segment revenues of \u20b9 890,916 million"
+       }
+      ],
+      "formula": "(f2 - f1) / f1 * 100",
+      "unit": "percent",
+      "note": "This calculates the percentage change in Wipro\u2019s total revenue from fiscal 2024 to fiscal 2025 using the reported total segment revenues.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-52",
+      "Wipro-81",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "-0.782566%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-52",
+      "Wipro-81",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "-0.782566%",
+     "problem": "",
+     "usd": 0.0008274249999999999,
+     "form": {
+      "own_working": "Wipro\u2019s total revenue was \u20b9897,943 million in fiscal 2024 and \u20b9890,916 million in fiscal 2025. The change was (\u20b9890,916 \u2212 \u20b9897,943) \u00f7 \u20b9897,943 \u00d7 100, or a decrease of approximately 0.78%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-52",
+      "Wipro-81",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "-0.782566%",
+     "problem": "",
+     "usd": 0.0124685,
+     "form": {
+      "own_working": "Wipro\u2019s reported total segment revenue fell from \u20b9897,943 million in fiscal 2024 to \u20b9890,916 million in fiscal 2025. The percentage change was (890,916 \u2212 897,943) / 897,943 \u00d7 100 \u2248 \u22120.783%, a decrease.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.014484275000000001,
+   "seconds": 13.635250091552734
+  },
+  "revenue": {
+   "answer": "928,093 million",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-52"
+   ],
+   "pages": [
+    "Wipro-52",
+    "Wipro-55",
+    "Wipro-59"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-52",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "928,093 million",
+     "problem": "",
+     "usd": 0.0004953000000000001,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's total revenue for fiscal 2026, in millions of Indian rupees.",
+        "value": 928093.0,
+        "page": 1,
+        "quote": "928,093"
+       }
+      ],
+      "formula": "f1",
+      "unit": "million",
+      "note": "Wipro's total fiscal 2026 revenue was \u20b9928,093 million.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-52",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "928,093 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-52",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "928,093 million",
+     "problem": "",
+     "usd": 0.000455675,
+     "form": {
+      "own_working": "Wipro reported total revenue of \u20b9928,093 million for the year ended March 31, 2026. The figure is shown in the total revenue row on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-52",
+      "Wipro-55",
+      "Wipro-59"
+     ],
+     "answer": "928,093 million",
+     "problem": "",
+     "usd": 0.0086835,
+     "form": {
+      "own_working": "Page 1 lists Wipro\u2019s total revenue for the fiscal year ended March 31, 2026, as \u20b9928,093 million.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009634475,
+   "seconds": 5.655052661895752
+  },
+  "op_margin_now": {
+   "answer": "16.3000%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-54"
+   ],
+   "pages": [
+    "Wipro-49",
+    "Wipro-54",
+    "Wipro-52"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.3000%",
+     "problem": "",
+     "usd": 0.0005220499999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's operating income as a percentage of revenue (operating margin) for fiscal 2026.",
+        "value": 16.3,
+        "page": 2,
+        "quote": "operating margin) decreased by 68 bps from 16.98% to 16.30%."
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Wipro's operating income as a percentage of total revenue in fiscal 2026 was 16.30%.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.3000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.3000%",
+     "problem": "",
+     "usd": 0.00048455,
+     "form": {
+      "own_working": "Wipro's operating margin was 16.30% in fiscal 2026. Page 2 reports results from operating activities as a percentage of revenue, decreasing to 16.30%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.3000%",
+     "problem": "",
+     "usd": 0.008601,
+     "form": {
+      "own_working": "Wipro\u2019s fiscal 2026 operating income was \u20b9151,251 million on total revenue of \u20b9928,093 million, yielding an operating margin of 16.30%, as reported on page 2.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009607599999999999,
+   "seconds": 6.351761817932129
+  },
+  "op_margin_before": {
+   "answer": "16.9800%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-54"
+   ],
+   "pages": [
+    "Wipro-49",
+    "Wipro-54",
+    "Wipro-52"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.9800%",
+     "problem": "",
+     "usd": 0.0005260499999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's operating income as a percentage of revenue (operating margin) in fiscal 2025",
+        "value": 16.98,
+        "page": 2,
+        "quote": "operating margin) decreased by 68 bps from 16.98% to 16.30%."
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Wipro's operating income as a percentage of total revenue in fiscal 2025 was 16.98%.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.9800%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.9800%",
+     "problem": "",
+     "usd": 0.00045805,
+     "form": {
+      "own_working": "Wipro\u2019s operating income as a percentage of revenue in fiscal 2025 was 16.98%, as stated on page 2.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-49",
+      "Wipro-54",
+      "Wipro-52"
+     ],
+     "answer": "16.9800%",
+     "problem": "",
+     "usd": 0.008781,
+     "form": {
+      "own_working": "Wipro's fiscal 2025 operating income was \u20b9151,271 million on total revenue of \u20b9890,916 million, giving an operating margin of 16.98%, as reported on page 2.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0097651,
+   "seconds": 6.817646026611328
+  },
+  "net_margin": {
+   "answer": "14.2933%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-120",
+    "Wipro-52"
+   ],
+   "pages": [
+    "Wipro-52",
+    "Wipro-120",
+    "Wipro-124",
+    "Wipro-54"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-52",
+      "Wipro-49",
+      "Wipro-55"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages report Wipro's total revenue but do not provide net income for fiscal 2026, so the requested percentage cannot be calculated.",
+     "usd": 0.000458675,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages report Wipro's total revenue but do not provide net income for fiscal 2026, so the requested percentage cannot be calculated.",
+      "search": "Wipro annual report 2026 consolidated statement of profit and loss net income (profit for the year) and total revenue"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-52",
+      "Wipro-120",
+      "Wipro-124",
+      "Wipro-54"
+     ],
+     "answer": "14.2933%",
+     "problem": "",
+     "usd": 0.0007488,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's profit for the year (net income), fiscal 2026.",
+        "value": 132655.0,
+        "page": 2,
+        "quote": "Profit for the year |  | 111,121 | 132,180 | 132,655 | 1,414"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro's total revenue, fiscal 2026, in \u20b9 millions.",
+        "value": 928093.0,
+        "page": 1,
+        "quote": "928,093"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Fiscal 2026 net income as a percentage of total revenue is calculated using profit for the year divided by total revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-52",
+      "Wipro-120",
+      "Wipro-124",
+      "Wipro-54"
+     ],
+     "answer": "14.2933%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-52",
+      "Wipro-120",
+      "Wipro-124",
+      "Wipro-54"
+     ],
+     "answer": "14.2933%",
+     "problem": "",
+     "usd": 0.0007298,
+     "form": {
+      "own_working": "Wipro\u2019s fiscal 2026 profit for the year was \u20b9132,655 million and total revenue was \u20b9928,093 million. Net income as a percentage of revenue is \u20b9132,655 \u00f7 \u20b9928,093 \u00d7 100 = 14.29%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-52",
+      "Wipro-120",
+      "Wipro-124",
+      "Wipro-54"
+     ],
+     "answer": "14.2933%",
+     "problem": "",
+     "usd": 0.013686,
+     "form": {
+      "own_working": "Wipro\u2019s fiscal 2026 profit for the year was \u20b9132,655 million, and total revenue was \u20b9928,093 million. Dividing profit by revenue and multiplying by 100 gives 14.2933%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.015623275,
+   "seconds": 10.212932825088501
+  },
+  "cash_margin": {
+   "answer": "16.0885%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-52",
+    "Wipro-63"
+   ],
+   "pages": [
+    "Wipro-63",
+    "Wipro-49",
+    "Wipro-52"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-63",
+      "Wipro-49",
+      "Wipro-52"
+     ],
+     "answer": "16.0885%",
+     "problem": "",
+     "usd": 0.0005147999999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro net cash generated from operating activities in fiscal 2026, \u20b9 millions.",
+        "value": 149316.0,
+        "page": 1,
+        "quote": "Operating activities | 169,426 | 149,316 | (20,110)"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro total revenue in fiscal 2026, \u20b9 millions.",
+        "value": 928093.0,
+        "page": 3,
+        "quote": "|  | 890,916 | 928,093 | 4.17% |"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "This divides Wipro\u2019s fiscal 2026 net cash from operating activities by total revenue and expresses the result as a percentage.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-63",
+      "Wipro-49",
+      "Wipro-52"
+     ],
+     "answer": "16.0885%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-63",
+      "Wipro-49",
+      "Wipro-52"
+     ],
+     "answer": "16.0885%",
+     "problem": "",
+     "usd": 0.00044817500000000004,
+     "form": {
+      "own_working": "Wipro reported \u20b9149,316 million of net cash generated from operating activities and \u20b9928,093 million of total revenue for fiscal 2026. The ratio is 149,316 \u00f7 928,093 \u00d7 100 = 16.09%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-63",
+      "Wipro-49",
+      "Wipro-52"
+     ],
+     "answer": "16.0885%",
+     "problem": "",
+     "usd": 0.0089635,
+     "form": {
+      "own_working": "Wipro's fiscal 2026 net cash from operating activities was \u20b9149,316 million and total revenue was \u20b9928,093 million. Dividing net operating cash by total revenue and multiplying by 100 gives 16.0885%, or about 16.09%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009926474999999999,
+   "seconds": 7.318084001541138
+  },
+  "debt": {
+   "answer": "167,874 million",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-170"
+   ],
+   "pages": [
+    "Wipro-152",
+    "Wipro-157",
+    "Wipro-170"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-152",
+      "Wipro-157",
+      "Wipro-170"
+     ],
+     "answer": "167,874 million",
+     "problem": "",
+     "usd": 0.00067105,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro current loans, borrowings and bank overdrafts at March 31, 2026",
+        "value": 165912.0,
+        "page": 3,
+        "quote": "Current loans, borrowings and bank overdrafts |  | 97,863 |  | 165,912"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro non-current loans and borrowings at March 31, 2026",
+        "value": 1962.0,
+        "page": 3,
+        "quote": "Non-current loans and borrowings |  | 63,954 |  | 1,962"
+       }
+      ],
+      "formula": "f1 + f2",
+      "unit": "million",
+      "note": "Adds Wipro\u2019s current and non-current borrowings at fiscal 2026 year-end, excluding lease liabilities.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-152",
+      "Wipro-157",
+      "Wipro-170"
+     ],
+     "answer": "167,874 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-152",
+      "Wipro-157",
+      "Wipro-170"
+     ],
+     "answer": "167,874 million",
+     "problem": "",
+     "usd": 0.00067355,
+     "form": {
+      "own_working": "Wipro\u2019s current loans, borrowings and bank overdrafts were \u20b9165,912 million, and non-current loans and borrowings were \u20b91,962 million at March 31, 2026. Adding them gives total debt of \u20b9167,874 million, excluding lease liabilities.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-152",
+      "Wipro-157",
+      "Wipro-170"
+     ],
+     "answer": "167,874 million",
+     "problem": "",
+     "usd": 0.010831,
+     "form": {
+      "own_working": "At March 31, 2026, Wipro\u2019s total debt excluding lease liabilities was \u20b9167,874 million: \u20b9165,912 million in current loans, borrowings and bank overdrafts plus \u20b91,962 million in non-current loans and borrowings.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0121756,
+   "seconds": 9.163367986679077
+  },
+  "debt_to_equity": {
+   "answer": "0.189073x",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-118"
+   ],
+   "pages": [
+    "Wipro-170",
+    "Wipro-127",
+    "Wipro-118",
+    "Wipro-121"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-157",
+      "Wipro-170",
+      "Wipro-65"
+     ],
+     "answer": "0.189609x",
+     "problem": "",
+     "usd": 0.0006513,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro current loans, borrowings and bank overdrafts at March 31, 2026",
+        "value": 165912.0,
+        "page": 2,
+        "quote": "Current loans, borrowings and bank overdrafts |  | 97,863 |  | 165,912"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro non-current loans and borrowings at March 31, 2026",
+        "value": 1962.0,
+        "page": 2,
+        "quote": "Non-current loans and borrowings |  | 63,954 |  | 1,962"
+       },
+       {
+        "name": "f3",
+        "meaning": "Wipro equity attributable to the equity shareholders of the Company at March 31, 2026",
+        "value": 885368.0,
+        "page": 2,
+        "quote": "Equity attributable to the equity shareholders of the Company | \u20b9 | 828,309 | \u20b9 | 885,368 | 7%"
+       }
+      ],
+      "formula": "(f1 + f2) / f3",
+      "unit": "times",
+      "note": "The ratio uses current and non-current borrowings, excluding lease liabilities, divided by total equity at the end of fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-157",
+      "Wipro-170",
+      "Wipro-65"
+     ],
+     "answer": "0.189609x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-157",
+      "Wipro-170",
+      "Wipro-65"
+     ],
+     "answer": "0.189609x",
+     "problem": "",
+     "usd": 0.0008372999999999999,
+     "form": {
+      "own_working": "At March 31, 2026, debt excluding lease liabilities is \u20b9165,912 million current plus \u20b91,962 million non-current, or \u20b9167,874 million. Dividing by equity attributable to shareholders of \u20b9885,368 million gives 0.1896\u00d7 (about 19%).",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-157",
+      "Wipro-170",
+      "Wipro-65"
+     ],
+     "answer": "0.189609x",
+     "problem": "item: The draft divides by equity attributable to Wipro's shareholders rather than consolidated total equity, which also includes non-controlling interests.",
+     "usd": 0.012306,
+     "form": {
+      "own_working": "At March 31, 2026, Wipro's current and non-current borrowings totaled \u20b9167,874 million, excluding lease liabilities. The requested ratio is \u20b9167,874 million divided by consolidated total equity, which the supplied pages do not show.",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": true,
+      "on_page": true,
+      "problem": "The draft divides by equity attributable to Wipro's shareholders rather than consolidated total equity, which also includes non-controlling interests.",
+      "search": "Wipro 2026 annual report consolidated statement of financial position March 31 2026 total equity non-controlling interests"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-170",
+      "Wipro-127",
+      "Wipro-118",
+      "Wipro-121"
+     ],
+     "answer": "0.189073x",
+     "problem": "",
+     "usd": 0.0008608,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's current loans, borrowings and bank overdrafts at March 31, 2026, in millions of rupees.",
+        "value": 165912.0,
+        "page": 3,
+        "quote": "Loans, borrowings and bank overdrafts | 14 | 97,863 | 165,912 | 1,768"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro's non-current loans and borrowings at March 31, 2026, in millions of rupees.",
+        "value": 1962.0,
+        "page": 3,
+        "quote": "Loans and borrowings | 14 | 63,954 | 1,962 | 21"
+       },
+       {
+        "name": "f3",
+        "meaning": "Wipro's consolidated total equity at March 31, 2026, in millions of rupees.",
+        "value": 887877.0,
+        "page": 3,
+        "quote": "TOTAL EQUITY | 830,447 | 887,877 | 9,464"
+       }
+      ],
+      "formula": "(f1 + f2) / f3",
+      "unit": "times",
+      "note": "This divides short- and long-term borrowings excluding lease liabilities by consolidated total equity, including non-controlling interests, at fiscal 2026 year-end.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-170",
+      "Wipro-127",
+      "Wipro-118",
+      "Wipro-121"
+     ],
+     "answer": "0.189073x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-170",
+      "Wipro-127",
+      "Wipro-118",
+      "Wipro-121"
+     ],
+     "answer": "0.189073x",
+     "problem": "",
+     "usd": 0.00078205,
+     "form": {
+      "own_working": "Wipro\u2019s short- and long-term borrowings, excluding lease liabilities, total \u20b9167,874 million (\u20b9165,912 million + \u20b91,962 million). Dividing by total equity of \u20b9887,877 million gives 0.1891, or about 18.9%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-170",
+      "Wipro-127",
+      "Wipro-118",
+      "Wipro-121"
+     ],
+     "answer": "0.189073x",
+     "problem": "",
+     "usd": 0.014791,
+     "form": {
+      "own_working": "At March 31, 2026, Wipro\u2019s borrowings excluding lease liabilities totaled \u20b9167,874 million (\u20b9165,912 million current plus \u20b91,962 million non-current). Dividing by consolidated total equity of \u20b9887,877 million gives 0.189073\u00d7, or about 18.91%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.030228449999999997,
+   "seconds": 21.88636064529419
+  },
+  "interest_cover": {
+   "answer": "10.3760x",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-54"
+   ],
+   "pages": [
+    "Wipro-54",
+    "Wipro-49",
+    "Wipro-139"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-54",
+      "Wipro-49",
+      "Wipro-139"
+     ],
+     "answer": "10.3760x",
+     "problem": "",
+     "usd": 0.00058205,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's operating income for fiscal 2026, in \u20b9 millions.",
+        "value": 151251.0,
+        "page": 1,
+        "quote": "our operating income ... for the year ended March 31, 2026"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro's finance expenses (interest expense/finance cost) for fiscal 2026, in \u20b9 millions.",
+        "value": 14577.0,
+        "page": 1,
+        "quote": "Our finance expenses decreased from \u20b9 14,770 million for the year ended March 31, 2025 to \u20b9 14,577 million for the year ended March 31, 2026."
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "This divides Wipro's fiscal 2026 operating income by its fiscal 2026 finance expenses.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-54",
+      "Wipro-49",
+      "Wipro-139"
+     ],
+     "answer": "10.3760x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-54",
+      "Wipro-49",
+      "Wipro-139"
+     ],
+     "answer": "10.3760x",
+     "problem": "",
+     "usd": 0.000657425,
+     "form": {
+      "own_working": "Wipro\u2019s fiscal 2026 operating income was \u20b9151,251 million and finance expenses were \u20b914,577 million. Dividing operating income by finance expenses gives approximately 10.38\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-54",
+      "Wipro-49",
+      "Wipro-139"
+     ],
+     "answer": "10.3760x",
+     "problem": "",
+     "usd": 0.0100885,
+     "form": {
+      "own_working": "Wipro\u2019s fiscal 2026 operating income was \u20b9151,251 million and its finance expenses were \u20b914,577 million. Dividing operating income by finance expenses gives 10.3760\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011327975,
+   "seconds": 9.337836027145386
+  },
+  "current_ratio": {
+   "answer": "2.0493x",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-118"
+   ],
+   "pages": [
+    "Wipro-170",
+    "Wipro-125",
+    "Wipro-118"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-170",
+      "Wipro-125",
+      "Wipro-118"
+     ],
+     "answer": "2.0493x",
+     "problem": "",
+     "usd": 0.00062555,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro total current assets at March 31, 2026",
+        "value": 826354.0,
+        "page": 3,
+        "quote": "Total current assets |  | 777,775 | 826,354 | 8,807"
+       },
+       {
+        "name": "f2",
+        "meaning": "Wipro total current liabilities at March 31, 2026",
+        "value": 403232.0,
+        "page": 3,
+        "quote": "Total current liabilities |  | 286,253 | 403,232 | 4,296"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "Dividing Wipro\u2019s total current assets by its total current liabilities at the end of fiscal 2026 gives the requested ratio.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-170",
+      "Wipro-125",
+      "Wipro-118"
+     ],
+     "answer": "2.0493x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-170",
+      "Wipro-125",
+      "Wipro-118"
+     ],
+     "answer": "2.0493x",
+     "problem": "",
+     "usd": 0.0006036749999999999,
+     "form": {
+      "own_working": "Wipro\u2019s consolidated statement reports total current assets of \u20b9826,354 million and total current liabilities of \u20b9403,232 million as at March 31, 2026. Dividing assets by liabilities gives approximately 2.0493\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-170",
+      "Wipro-125",
+      "Wipro-118"
+     ],
+     "answer": "2.0493x",
+     "problem": "",
+     "usd": 0.0109135,
+     "form": {
+      "own_working": "At March 31, 2026, Wipro\u2019s total current assets of \u20b9826,354 million divided by total current liabilities of \u20b9403,232 million gave a current ratio of approximately 2.0493\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.012142725,
+   "seconds": 8.081559419631958
+  },
+  "america_share": {
+   "answer": "60%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-52"
+   ],
+   "pages": [
+    "Wipro-52",
+    "Wipro-193",
+    "Wipro-51"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-52",
+      "Wipro-193",
+      "Wipro-51"
+     ],
+     "answer": "60%",
+     "problem": "",
+     "usd": 0.0005853,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro's United States of America share of revenue in fiscal 2026.",
+        "value": 60.0,
+        "page": 1,
+        "quote": "United States of America | 59% | 60%"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Wipro reported that the United States of America contributed 60% of revenues in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-52",
+      "Wipro-193",
+      "Wipro-51"
+     ],
+     "answer": "60%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-52",
+      "Wipro-193",
+      "Wipro-51"
+     ],
+     "answer": "60%",
+     "problem": "",
+     "usd": 0.000476175,
+     "form": {
+      "own_working": "Wipro\u2019s fiscal 2026 table reports the United States of America at 60% of revenues. This matches the report\u2019s United States measure requested in the question.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-52",
+      "Wipro-193",
+      "Wipro-51"
+     ],
+     "answer": "60%",
+     "problem": "",
+     "usd": 0.0087135,
+     "form": {
+      "own_working": "Wipro\u2019s fiscal 2026 country revenue table on page 1 reports that 60% of total revenue came from the United States.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009774975000000002,
+   "seconds": 7.561107397079468
+  },
+  "top_ten": {
+   "answer": "23.7000%",
+   "handed_over_because": "",
+   "cited": [
+    "Wipro-9"
+   ],
+   "pages": [
+    "Wipro-42",
+    "Wipro-52",
+    "Wipro-9"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-42",
+      "Wipro-52",
+      "Wipro-9"
+     ],
+     "answer": "23.7000%",
+     "problem": "",
+     "usd": 0.000492925,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Percentage of Wipro's total revenue in fiscal 2026 from its ten largest clients.",
+        "value": 23.7,
+        "page": 3,
+        "quote": "our ten largest clients accounted for approximately 23.7% of our total revenues"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Wipro's ten largest clients accounted for approximately 23.7% of its total revenue in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Wipro-42",
+      "Wipro-52",
+      "Wipro-9"
+     ],
+     "answer": "23.7000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Wipro-42",
+      "Wipro-52",
+      "Wipro-9"
+     ],
+     "answer": "23.7000%",
+     "problem": "",
+     "usd": 0.00045805,
+     "form": {
+      "own_working": "Wipro\u2019s ten largest clients accounted for approximately 23.7% of total revenue in fiscal 2026, as stated on page 3.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Wipro-42",
+      "Wipro-52",
+      "Wipro-9"
+     ],
+     "answer": "23.7000%",
+     "problem": "",
+     "usd": 0.008641,
+     "form": {
+      "own_working": "Page 3 states that Wipro\u2019s ten largest clients accounted for approximately 23.7% of its total revenue in fiscal 2026.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009591974999999999,
+   "seconds": 6.379215478897095
+  },
+  "attrition": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The provided pages do not state Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+   "cited": [],
+   "pages": [
+    "Wipro-56",
+    "Wipro-176",
+    "Wipro-52",
+    "Wipro-79"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-56",
+      "Wipro-49",
+      "Wipro-53"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.0005048,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not state Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "Wipro annual report 2026 voluntary employee attrition rate fiscal 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-56",
+      "Wipro-54",
+      "Wipro-3",
+      "Wipro-180"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages mention an attrition rate only as an actuarial assumption and do not give Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.000684925,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages mention an attrition rate only as an actuarial assumption and do not give Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "Wipro annual report 2026 voluntary employee attrition rate fiscal 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-56",
+      "Wipro-176",
+      "Wipro-52",
+      "Wipro-79"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.000625175,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not state Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "Wipro annual report 2026 voluntary employee attrition rate fiscal year 2026"
+     }
+    }
+   ],
+   "usd": 0.0018149,
+   "seconds": 5.164013385772705
+  },
+  "goodwill_share": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The pages provide Wipro\u2019s goodwill but do not provide total assets at the end of fiscal 2026, so the percentage cannot be calculated.",
+   "cited": [],
+   "pages": [
+    "Wipro-144",
+    "Wipro-170",
+    "Wipro-125",
+    "Wipro-143"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-146",
+      "Wipro-147",
+      "Wipro-133"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not report Wipro\u2019s total assets or its goodwill balance at the end of fiscal 2026.",
+     "usd": 0.000510175,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not report Wipro\u2019s total assets or its goodwill balance at the end of fiscal 2026.",
+      "search": "Wipro annual report 2026 consolidated balance sheet total assets and goodwill carrying amount at March 31, 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-146",
+      "Wipro-144",
+      "Wipro-159",
+      "Wipro-167"
+     ],
+     "answer": "",
+     "problem": "not found: The pages give goodwill of \u20b9387,399 but do not provide total assets at the end of fiscal 2026, so the percentage cannot be calculated.",
+     "usd": 0.00074055,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro goodwill at the end of fiscal 2026 (March 31, 2026).",
+        "value": 387399.0,
+        "page": 2,
+        "quote": "Balance at the end of the year | \u20b9 | 387,399"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages give goodwill of \u20b9387,399 but do not provide total assets at the end of fiscal 2026, so the percentage cannot be calculated.",
+      "search": "Wipro consolidated total assets as at March 31, 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Wipro-144",
+      "Wipro-170",
+      "Wipro-125",
+      "Wipro-143"
+     ],
+     "answer": "",
+     "problem": "not found: The pages provide Wipro\u2019s goodwill but do not provide total assets at the end of fiscal 2026, so the percentage cannot be calculated.",
+     "usd": 0.000816675,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Wipro goodwill at March 31, 2026.",
+        "value": 387399.0,
+        "page": 1,
+        "quote": "Balance at the end of the year \u20b9 387,399"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages provide Wipro\u2019s goodwill but do not provide total assets at the end of fiscal 2026, so the percentage cannot be calculated.",
+      "search": "Wipro annual report 2026 consolidated statement of financial position total assets as at March 31, 2026"
+     }
+    }
+   ],
+   "usd": 0.0020673999999999996,
+   "seconds": 9.430541515350342
+  }
+ },
+ "facts": {
+  "growth_now": {
+   "name": "growth_now",
+   "area": "growth",
+   "kind": "percent",
+   "value": 4.172896210192656,
+   "shown": "4.2%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's total revenue for fiscal 2025, in \u20b9 millions.",
+     "value": 890916.0,
+     "page": 1,
+     "quote": "|  | 890,916 | 928,093 | 4.17% |"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro's total revenue for fiscal 2026, in \u20b9 millions.",
+     "value": 928093.0,
+     "page": 1,
+     "quote": "|  | 890,916 | 928,093 | 4.17% |"
+    }
+   ],
+   "formula": "(f2 - f1) / f1 * 100",
+   "pages": [
+    "Wipro-52",
+    "Wipro-56",
+    "Wipro-49"
+   ],
+   "note": "Wipro's total revenue increased from \u20b9890,916 million in fiscal 2025 to \u20b9928,093 million in fiscal 2026."
+  },
+  "growth_before": {
+   "name": "growth_before",
+   "area": "growth",
+   "kind": "percent",
+   "value": -0.7825663767076529,
+   "shown": "-0.8%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro total segment revenue for fiscal 2024, in \u20b9 millions.",
+     "value": 897943.0,
+     "page": 2,
+     "quote": "against our total segment revenues of \u20b9 897,943 million"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro total segment revenue for fiscal 2025, in \u20b9 millions.",
+     "value": 890916.0,
+     "page": 2,
+     "quote": "against our total segment revenues of \u20b9 890,916 million"
+    }
+   ],
+   "formula": "(f2 - f1) / f1 * 100",
+   "pages": [
+    "Wipro-52",
+    "Wipro-81",
+    "Wipro-55",
+    "Wipro-59"
+   ],
+   "note": "This calculates the percentage change in Wipro\u2019s total revenue from fiscal 2024 to fiscal 2025 using the reported total segment revenues."
+  },
+  "revenue": {
+   "name": "revenue",
+   "area": "growth",
+   "kind": "money",
+   "value": 928093.0,
+   "shown": "INR 928,093 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's total revenue for fiscal 2026, in millions of Indian rupees.",
+     "value": 928093.0,
+     "page": 1,
+     "quote": "928,093"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Wipro-52",
+    "Wipro-55",
+    "Wipro-59"
+   ],
+   "note": "Wipro's total fiscal 2026 revenue was \u20b9928,093 million."
+  },
+  "op_margin_now": {
+   "name": "op_margin_now",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 16.3,
+   "shown": "16.3%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's operating income as a percentage of revenue (operating margin) for fiscal 2026.",
+     "value": 16.3,
+     "page": 2,
+     "quote": "operating margin) decreased by 68 bps from 16.98% to 16.30%."
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Wipro-49",
+    "Wipro-54",
+    "Wipro-52"
+   ],
+   "note": "Wipro's operating income as a percentage of total revenue in fiscal 2026 was 16.30%."
+  },
+  "op_margin_before": {
+   "name": "op_margin_before",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 16.98,
+   "shown": "17.0%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's operating income as a percentage of revenue (operating margin) in fiscal 2025",
+     "value": 16.98,
+     "page": 2,
+     "quote": "operating margin) decreased by 68 bps from 16.98% to 16.30%."
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Wipro-49",
+    "Wipro-54",
+    "Wipro-52"
+   ],
+   "note": "Wipro's operating income as a percentage of total revenue in fiscal 2025 was 16.98%."
+  },
+  "net_margin": {
+   "name": "net_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 14.293287418394494,
+   "shown": "14.3%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's profit for the year (net income), fiscal 2026.",
+     "value": 132655.0,
+     "page": 2,
+     "quote": "Profit for the year |  | 111,121 | 132,180 | 132,655 | 1,414"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro's total revenue, fiscal 2026, in \u20b9 millions.",
+     "value": 928093.0,
+     "page": 1,
+     "quote": "928,093"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Wipro-52",
+    "Wipro-120",
+    "Wipro-124",
+    "Wipro-54"
+   ],
+   "note": "Fiscal 2026 net income as a percentage of total revenue is calculated using profit for the year divided by total revenue."
+  },
+  "cash_margin": {
+   "name": "cash_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 16.088473892163822,
+   "shown": "16.1%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro net cash generated from operating activities in fiscal 2026, \u20b9 millions.",
+     "value": 149316.0,
+     "page": 1,
+     "quote": "Operating activities | 169,426 | 149,316 | (20,110)"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro total revenue in fiscal 2026, \u20b9 millions.",
+     "value": 928093.0,
+     "page": 3,
+     "quote": "|  | 890,916 | 928,093 | 4.17% |"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Wipro-63",
+    "Wipro-49",
+    "Wipro-52"
+   ],
+   "note": "This divides Wipro\u2019s fiscal 2026 net cash from operating activities by total revenue and expresses the result as a percentage."
+  },
+  "debt": {
+   "name": "debt",
+   "area": "debt",
+   "kind": "money",
+   "value": 167874.0,
+   "shown": "INR 167,874 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro current loans, borrowings and bank overdrafts at March 31, 2026",
+     "value": 165912.0,
+     "page": 3,
+     "quote": "Current loans, borrowings and bank overdrafts |  | 97,863 |  | 165,912"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro non-current loans and borrowings at March 31, 2026",
+     "value": 1962.0,
+     "page": 3,
+     "quote": "Non-current loans and borrowings |  | 63,954 |  | 1,962"
+    }
+   ],
+   "formula": "f1 + f2",
+   "pages": [
+    "Wipro-152",
+    "Wipro-157",
+    "Wipro-170"
+   ],
+   "note": "Adds Wipro\u2019s current and non-current borrowings at fiscal 2026 year-end, excluding lease liabilities."
+  },
+  "debt_to_equity": {
+   "name": "debt_to_equity",
+   "area": "debt",
+   "kind": "times",
+   "value": 0.18907348653022885,
+   "shown": "0.19 times",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's current loans, borrowings and bank overdrafts at March 31, 2026, in millions of rupees.",
+     "value": 165912.0,
+     "page": 3,
+     "quote": "Loans, borrowings and bank overdrafts | 14 | 97,863 | 165,912 | 1,768"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro's non-current loans and borrowings at March 31, 2026, in millions of rupees.",
+     "value": 1962.0,
+     "page": 3,
+     "quote": "Loans and borrowings | 14 | 63,954 | 1,962 | 21"
+    },
+    {
+     "name": "f3",
+     "meaning": "Wipro's consolidated total equity at March 31, 2026, in millions of rupees.",
+     "value": 887877.0,
+     "page": 3,
+     "quote": "TOTAL EQUITY | 830,447 | 887,877 | 9,464"
+    }
+   ],
+   "formula": "(f1 + f2) / f3",
+   "pages": [
+    "Wipro-170",
+    "Wipro-127",
+    "Wipro-118",
+    "Wipro-121"
+   ],
+   "note": "This divides short- and long-term borrowings excluding lease liabilities by consolidated total equity, including non-controlling interests, at fiscal 2026 year-end."
+  },
+  "interest_cover": {
+   "name": "interest_cover",
+   "area": "debt",
+   "kind": "times",
+   "value": 10.376003292858613,
+   "shown": "10.38 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's operating income for fiscal 2026, in \u20b9 millions.",
+     "value": 151251.0,
+     "page": 1,
+     "quote": "our operating income ... for the year ended March 31, 2026"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro's finance expenses (interest expense/finance cost) for fiscal 2026, in \u20b9 millions.",
+     "value": 14577.0,
+     "page": 1,
+     "quote": "Our finance expenses decreased from \u20b9 14,770 million for the year ended March 31, 2025 to \u20b9 14,577 million for the year ended March 31, 2026."
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Wipro-54",
+    "Wipro-49",
+    "Wipro-139"
+   ],
+   "note": "This divides Wipro's fiscal 2026 operating income by its fiscal 2026 finance expenses."
+  },
+  "current_ratio": {
+   "name": "current_ratio",
+   "area": "risk",
+   "kind": "times",
+   "value": 2.0493264423458455,
+   "shown": "2.05 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro total current assets at March 31, 2026",
+     "value": 826354.0,
+     "page": 3,
+     "quote": "Total current assets |  | 777,775 | 826,354 | 8,807"
+    },
+    {
+     "name": "f2",
+     "meaning": "Wipro total current liabilities at March 31, 2026",
+     "value": 403232.0,
+     "page": 3,
+     "quote": "Total current liabilities |  | 286,253 | 403,232 | 4,296"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Wipro-170",
+    "Wipro-125",
+    "Wipro-118"
+   ],
+   "note": "Dividing Wipro\u2019s total current assets by its total current liabilities at the end of fiscal 2026 gives the requested ratio."
+  },
+  "america_share": {
+   "name": "america_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 60.0,
+   "shown": "60.0%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Wipro's United States of America share of revenue in fiscal 2026.",
+     "value": 60.0,
+     "page": 1,
+     "quote": "United States of America | 59% | 60%"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Wipro-52",
+    "Wipro-193",
+    "Wipro-51"
+   ],
+   "note": "Wipro reported that the United States of America contributed 60% of revenues in fiscal 2026."
+  },
+  "top_ten": {
+   "name": "top_ten",
+   "area": "risk",
+   "kind": "percent",
+   "value": 23.7,
+   "shown": "23.7%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Percentage of Wipro's total revenue in fiscal 2026 from its ten largest clients.",
+     "value": 23.7,
+     "page": 3,
+     "quote": "our ten largest clients accounted for approximately 23.7% of our total revenues"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Wipro-42",
+    "Wipro-52",
+    "Wipro-9"
+   ],
+   "note": "Wipro's ten largest clients accounted for approximately 23.7% of its total revenue in fiscal 2026."
+  },
+  "attrition": {
+   "name": "attrition",
+   "area": "risk",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The provided pages do not state Wipro\u2019s voluntary employee attrition rate for fiscal 2026.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Wipro-56",
+    "Wipro-176",
+    "Wipro-52",
+    "Wipro-79"
+   ]
+  },
+  "goodwill_share": {
+   "name": "goodwill_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The pages provide Wipro\u2019s goodwill but do not provide total assets at the end of fiscal 2026, so the percentage cannot be calculated.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Wipro-144",
+    "Wipro-170",
+    "Wipro-125",
+    "Wipro-143"
+   ]
+  }
+ },
+ "card": {
+  "growth": [
+   "watch",
+   "decided by revenue growth, latest year"
+  ],
+  "profitability": [
+   "strong",
+   "decided by operating margin, latest year"
+  ],
+  "debt": [
+   "strong",
+   "decided by debt divided by equity"
+  ],
+  "risk": [
+   "strong",
+   "decided by current assets divided by current liabilities"
+  ]
+ },
+ "advice": "Go ahead",
+ "risks": [
+  {
+   "title": "Performance-linked payment risk",
+   "statement": "If Wipro misses agreed service targets, especially when the contract does not clearly spell out client dependencies, it may not get paid for work already done and could face penalties.",
+   "quote": "Our failure to meet these milestones or a client\u2019s expectations in such performance-based contracts especially due to dependencies on the client not clearly articulated in the contract, may result in us not being able to raise invoice on the client for expended effort, which may lead not only to a less profitable or an unprofitable engagement but also penalties or fines impacting our revenues, operating profits and cash flows.",
+   "page": 1,
+   "page_id": "Wipro-12",
+   "why": ""
+  },
+  {
+   "title": "Easy client termination",
+   "statement": "Wipro\u2019s clients can end some contracts without cause and without a penalty, while many projects guarantee no further work.",
+   "quote": "Some of our client contracts, including those that are on a fixed-price, fixed-time frame basis, can be terminated with or without cause, with as little as 15 days\u2019 notice and without termination-related penalties. Most of our contracts with clients are typically limited to discrete projects without any commitment to a specific volume of business or future work.",
+   "page": 1,
+   "page_id": "Wipro-12",
+   "why": ""
+  },
+  {
+   "title": "Cybersecurity service disruption",
+   "statement": "A cyber incident could interrupt Wipro\u2019s services, cause it to miss contract service levels, and harm the client relationship.",
+   "quote": "Cybersecurity incidents could also disrupt service delivery, result in failures to meet contractual service levels, delay or prevent the delivery of services to clients, and adversely affect revenues and customer relationships.",
+   "page": 8,
+   "page_id": "Wipro-20",
+   "why": ""
+  }
+ ],
+ "risks_dropped": [],
+ "writing": [
+  {
+   "words": {
+    "summary": "Go ahead with Wipro. Profitability, debt and the ability to cover short-term bills are rated strong. Growth remains on watch even though revenue rose in the latest year after falling the year before. Before signing, clarify when missed service targets can reduce payments or trigger penalties, how early termination would work, and how Wipro would maintain or restore service after a cyber incident.",
+    "growth": "Growth is rated watch based on revenue growth of {growth_now} in the latest year. That was an improvement from {growth_before} the year before, when revenue fell. Revenue reached {revenue} in the latest year. The return to growth is encouraging, but revenue growth remains the measure to watch during the contract.",
+    "profitability": "Profitability is rated strong based on the operating margin, or the share of revenue left after operating costs. It was {op_margin_now} in the latest year, down from {op_margin_before} the year before. Profit after all expenses was {net_margin} of revenue. Cash generated by operations was {cash_margin} of revenue.",
+    "debt": "Debt is rated strong because debt was {debt_to_equity} relative to equity, the amount left after subtracting what Wipro owes from what it owns. Total debt excluding leases was {debt}. Profit from operations covered interest expense {interest_cover}, showing that operating profit was well above interest costs.",
+    "risk": "Risk is rated strong because assets available in the short term were {current_ratio} what Wipro owed in the short term. Revenue from the reported Americas market accounted for {america_share}, and Wipro's largest clients accounted for {top_ten}. The share of staff who left voluntarily and the share of assets recorded as goodwill from acquisitions could not be confirmed. Ask someone to look them up.",
+    "conditions": [
+     "Agree on service targets, what the client must provide for Wipro to meet them, and when missed targets can reduce payments or trigger penalties.",
+     "Confirm who can end the contract early, what notice is required, and what support Wipro must provide during the handover.",
+     "Check Wipro's plan for keeping services running or restoring them after a cyber incident, and agree on when Wipro must notify you."
+    ]
+   },
+   "problem": "\u201cRevenue from the reported Americas market accounted for 60.0%, and Wipro's largest clients accounted for 23.7%.\u201d The 23.7% figure is the share of revenue from Wipro\u2019s ten largest clients; the sentence should specify ten."
+  },
+  {
+   "words": {
+    "summary": "Go ahead with the Wipro contract. Profitability, debt and the ability to cover short-term bills are rated strong. Revenue returned to growth in the latest year, but growth remains on watch. Before signing, agree on service targets and what the client must do to help Wipro meet them. Also settle when either side can end the contract and how Wipro will restore service after a cyber incident.",
+    "growth": "Growth is on watch based on revenue growth of {growth_now} in the latest year. Revenue grew in the latest year after falling the year before, when the growth rate was {growth_before}. That marks a return to growth. Revenue in the latest year was {revenue}.",
+    "profitability": "Profitability is strong based on the operating margin, the share of revenue left after operating costs. It was {op_margin_now} in the latest year, down from {op_margin_before} the year before. After all costs and taxes, Wipro kept {net_margin} of revenue as profit. Cash generated by day-to-day operations was {cash_margin} of revenue.",
+    "debt": "Debt is rated strong because debt was {debt_to_equity} the owners\u2019 accounting stake in the business. Total debt excluding leases was {debt}. Profit from day-to-day operations covered interest costs {interest_cover}. The debt figure shows what Wipro owed excluding leases, while interest coverage shows how much operating profit was available to cover interest payments.",
+    "risk": "Risk is rated strong because assets available in the short term were {current_ratio} short-term obligations. The reported Americas market accounted for {america_share} of revenue. The tracked group of Wipro\u2019s largest clients accounted for {top_ten}. The share of staff who left voluntarily and the share of assets recorded as goodwill, an accounting value from past acquisitions, could not be confirmed. A reviewer should look up both figures.",
+    "conditions": [
+     "Agree on measurable service targets, what the client must provide, and when missed targets can trigger withheld payments or penalties.",
+     "Confirm when either side can end the contract, what notice is required, and what handover support Wipro must provide.",
+     "Agree on how quickly Wipro must report cyber incidents and restore affected services, and check that it tests its recovery plans."
+    ]
+   },
+   "problem": ""
+  }
+ ],
+ "pages": 197,
+ "seconds": {
+  "indexing": 18.8008074760437,
+  "questions": 21.904908657073975,
+  "risks and writing": 30.36247682571411
+ },
+ "usd": {
+  "questions": 0.168198175,
+  "risks": 0.0034870500000000002,
+  "writing": 0.024345
+ }
+}

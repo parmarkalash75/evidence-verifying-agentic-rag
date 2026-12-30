@@ -1,0 +1,5 @@
+version,risk score against,change in cost
+agent3,check nothing,-10.3% (-18.5 to -0.8)
+agent3,check every answer,+3.3% (-10.0 to +17.1)
+two_way,check nothing,-30.4% (-38.8 to -18.9)
+two_way,check every answer,+0.0% (+0.0 to +0.0)

@@ -1,0 +1,5 @@
+version,rule,answers,wrong,sent,caught,sent to a person,wrong answers caught,"caught, above chance","wrong, of answers released unchecked",ranking quality (0.5 = chance),"risk score, checking the same number"
+agent3,risk score,758,34,144,15,19.0% (16.0 to 22.1),44.1% (28.2 to 61.0),25.1% (9.5 to 41.8),3.1% (1.6 to 4.8),0.61,44.1%
+agent3,simple rule: another version differs,758,34,58,9,7.7% (5.8 to 9.6),26.5% (12.0 to 43.8),18.8% (5.0 to 35.8),3.6% (2.0 to 5.4),0.599,30.7%
+two_way,risk score,783,55,161,29,20.6% (17.7 to 23.6),52.7% (40.0 to 65.9),32.2% (19.9 to 44.8),4.2% (2.6 to 6.0),0.739,52.7%
+two_way,simple rule: another version differs,783,55,47,14,6.0% (4.4 to 7.7),25.5% (14.3 to 38.5),19.5% (8.9 to 31.6),5.6% (3.7 to 7.6),0.605,25.5%

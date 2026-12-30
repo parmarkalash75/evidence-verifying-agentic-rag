@@ -1,0 +1,14 @@
+policy,total,AI,checking,finding by hand,errors released,answers checked
+agent3: check every answer,5.3905,0.0101,1.9317,3.1021,0.3466,1.0
+agent3: check risky answers,5.5666,0.0114,0.7339,2.915,1.9062,0.3799
+two_way: check every answer,5.584,0.0004,1.9954,3.0275,0.5607,1.0
+two_way: check risky answers,5.5849,0.0014,1.9954,3.0275,0.5607,1.0
+rerank: check every answer,5.9169,0.0004,1.919,3.4165,0.581,1.0
+labels: check every answer,6.0314,0.0005,1.8833,3.5768,0.5708,1.0
+agent3: check nothing,6.2037,0.0101,0.0,2.7278,3.4659,0.0
+basic: check every answer,7.9271,0.0005,1.4067,5.9083,0.6116,1.0
+two_way: check nothing,8.0289,0.0004,0.0,2.422,5.6065,0.0
+rerank: check nothing,8.5998,0.0004,0.0,2.789,5.8104,0.0
+labels: check nothing,8.6692,0.0005,0.0,2.9602,5.7085,0.0
+basic: check nothing,11.3644,0.0005,0.0,5.2477,6.1162,0.0
+no AI: a person answers all,12.0,0.0,0.0,12.0,0.0,0.0

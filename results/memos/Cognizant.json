@@ -1,0 +1,2194 @@
+{
+ "company": "Cognizant",
+ "questions": {
+  "growth_now": "By what percentage did Cognizant's total revenue change from fiscal 2024 to fiscal 2025?",
+  "growth_before": "By what percentage did Cognizant's total revenue change from fiscal 2023 to fiscal 2024?",
+  "revenue": "What was Cognizant's total revenue in fiscal 2025, in millions of US dollars?",
+  "op_margin_now": "What was Cognizant's operating income as a percentage of total revenue in fiscal 2025?",
+  "op_margin_before": "What was Cognizant's operating income as a percentage of total revenue in fiscal 2024?",
+  "net_margin": "What was Cognizant's net income as a percentage of total revenue in fiscal 2025?",
+  "cash_margin": "What was Cognizant's net cash from operating activities as a percentage of total revenue in fiscal 2025?",
+  "debt": "What was Cognizant's total debt at the end of fiscal 2025, short-term plus long-term borrowings without lease liabilities, in millions of US dollars?",
+  "debt_to_equity": "What was Cognizant's total debt (short-term plus long-term borrowings, without lease liabilities) divided by its total equity at the end of fiscal 2025?",
+  "interest_cover": "What was Cognizant's operating income divided by its interest expense (finance cost) in fiscal 2025?",
+  "current_ratio": "What were Cognizant's total current assets divided by its total current liabilities at the end of fiscal 2025?",
+  "america_share": "What percentage of Cognizant's total revenue in fiscal 2025 came from North America (or the Americas or the United States, whichever the report gives)?",
+  "top_ten": "What percentage of Cognizant's total revenue in fiscal 2025 came from its ten largest clients?",
+  "attrition": "What was Cognizant's voluntary employee attrition rate in fiscal 2025?",
+  "goodwill_share": "What was Cognizant's goodwill as a percentage of total assets at the end of fiscal 2025?"
+ },
+ "answers": {
+  "growth_now": {
+   "answer": "7%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-33"
+   ],
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-34",
+    "Cognizant-30"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "7%",
+     "problem": "",
+     "usd": 0.00057555,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant\u2019s total revenue percentage increase from fiscal 2024 to fiscal 2025.",
+        "value": 7.0,
+        "page": 1,
+        "quote": "Total revenues | $1,372 | 7.0 | 6.4"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Cognizant\u2019s total revenue increased 7.0% from fiscal 2024 to fiscal 2025, excluding the separate constant-currency rate.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "7%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "7%",
+     "problem": "",
+     "usd": 0.0004078,
+     "form": {
+      "own_working": "Cognizant\u2019s total revenue increased 7.0% from fiscal 2024 to fiscal 2025. Page 1 lists total revenue growth as 7.0%; page 3 also confirms the increase.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "7%",
+     "problem": "",
+     "usd": 0.007476,
+     "form": {
+      "own_working": "Cognizant\u2019s reported total revenue increased by $1,372 million, or 7.0%, from fiscal 2024 to fiscal 2025.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.008459350000000001,
+   "seconds": 7.8276708126068115
+  },
+  "growth_before": {
+   "answer": "1.9790%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-86"
+   ],
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-32",
+    "Cognizant-69",
+    "Cognizant-86"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-34",
+      "Cognizant-35"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages show Cognizant's total revenue change from 2024 to 2025, not from fiscal 2023 to fiscal 2024.",
+     "usd": 0.000418175,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages show Cognizant's total revenue change from 2024 to 2025, not from fiscal 2023 to fiscal 2024.",
+      "search": "Cognizant annual report 2024 total revenues for fiscal years 2024 and 2023"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-69",
+      "Cognizant-86"
+     ],
+     "answer": "1.9790%",
+     "problem": "",
+     "usd": 0.0006869249999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant total revenue for fiscal 2024, in millions of dollars.",
+        "value": 19736.0,
+        "page": 4,
+        "quote": "Revenues | $5,932 | $5,753 | $4,782 | $3,269 | $19,736"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant total revenue for fiscal 2023, in millions of dollars.",
+        "value": 19353.0,
+        "page": 4,
+        "quote": "Revenues | $5,674 | $5,809 | $4,628 | $3,242 | $19,353"
+       }
+      ],
+      "formula": "(f1 - f2) / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates the percentage change in Cognizant's total revenue from fiscal 2023 to fiscal 2024.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-69",
+      "Cognizant-86"
+     ],
+     "answer": "1.9790%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-69",
+      "Cognizant-86"
+     ],
+     "answer": "1.9790%",
+     "problem": "",
+     "usd": 0.0005970499999999999,
+     "form": {
+      "own_working": "Cognizant\u2019s total revenue increased from $19,353 million in fiscal 2023 to $19,736 million in fiscal 2024. The percentage change is (($19,736 \u2212 $19,353) \u00f7 $19,353) \u00d7 100 = approximately 1.98%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-69",
+      "Cognizant-86"
+     ],
+     "answer": "1.9790%",
+     "problem": "",
+     "usd": 0.010651,
+     "form": {
+      "own_working": "Page 4 shows that Cognizant\u2019s total revenue rose from $19,353 million in fiscal 2023 to $19,736 million in fiscal 2024. The percentage increase was ($19,736 \u2212 $19,353) \u00f7 $19,353 \u00d7 100 \u2248 1.98%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.01235315,
+   "seconds": 10.335251092910767
+  },
+  "revenue": {
+   "answer": "$21,108 million",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-33"
+   ],
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-35",
+    "Cognizant-75"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-35",
+      "Cognizant-75"
+     ],
+     "answer": "$21,108 million",
+     "problem": "",
+     "usd": 0.0004313,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant total revenue in fiscal 2025, in millions of U.S. dollars.",
+        "value": 21108.0,
+        "page": 1,
+        "quote": "Revenues of $21,108 million across our business segments and geographies"
+       }
+      ],
+      "formula": "f1",
+      "unit": "million dollars",
+      "note": "Cognizant reported total revenue of $21,108 million for fiscal 2025.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-35",
+      "Cognizant-75"
+     ],
+     "answer": "$21,108 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-35",
+      "Cognizant-75"
+     ],
+     "answer": "$21,108 million",
+     "problem": "",
+     "usd": 0.00038767500000000003,
+     "form": {
+      "own_working": "Cognizant\u2019s total revenue for fiscal 2025 was $21,108 million, as stated on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-35",
+      "Cognizant-75"
+     ],
+     "answer": "$21,108 million",
+     "problem": "",
+     "usd": 0.0075335,
+     "form": {
+      "own_working": "Page 1 reports Cognizant\u2019s total revenue of $21,108 million for the fiscal year ended December 31, 2025.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.008352475,
+   "seconds": 7.595449686050415
+  },
+  "op_margin_now": {
+   "answer": "16.1000%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-35"
+   ],
+   "pages": [
+    "Cognizant-35",
+    "Cognizant-34",
+    "Cognizant-30"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "16.1000%",
+     "problem": "",
+     "usd": 0.00049755,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant's 2025 income from operations as a percentage of revenues.",
+        "value": 16.1,
+        "page": 1,
+        "quote": "Income from operations | $3,389 | 16.1"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Cognizant reported 2025 income from operations at 16.1% of revenues.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "16.1000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "16.1000%",
+     "problem": "",
+     "usd": 0.00045505000000000003,
+     "form": {
+      "own_working": "Cognizant reported income from operations of $3,389 million, equal to 16.1% of revenues, for the year ended December 31, 2025. Thus, operating income was 16.1% of total revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-34",
+      "Cognizant-30"
+     ],
+     "answer": "16.1000%",
+     "problem": "",
+     "usd": 0.008111,
+     "form": {
+      "own_working": "Cognizant reported fiscal 2025 operating income of $3,389 million, equal to 16.1% of total revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0090636,
+   "seconds": 6.070714235305786
+  },
+  "op_margin_before": {
+   "answer": "14.7000%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-30"
+   ],
+   "pages": [
+    "Cognizant-35",
+    "Cognizant-30",
+    "Cognizant-34"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-30",
+      "Cognizant-34"
+     ],
+     "answer": "14.7000%",
+     "problem": "",
+     "usd": 0.0005580499999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant's 2024 operating margin",
+        "value": 14.7,
+        "page": 2,
+        "quote": "from 14.7% and 15.3%, respectively, for the year ended December 31, 2024."
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Cognizant's operating income as a percentage of total revenue in fiscal 2024 was 14.7%.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-30",
+      "Cognizant-34"
+     ],
+     "answer": "14.7000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-30",
+      "Cognizant-34"
+     ],
+     "answer": "14.7000%",
+     "problem": "",
+     "usd": 0.0004333,
+     "form": {
+      "own_working": "Cognizant\u2019s operating margin in fiscal 2024 was 14.7%, representing income from operations as a percentage of revenue. The draft\u2019s result is correct.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-35",
+      "Cognizant-30",
+      "Cognizant-34"
+     ],
+     "answer": "14.7000%",
+     "problem": "",
+     "usd": 0.008276,
+     "form": {
+      "own_working": "Cognizant\u2019s fiscal 2024 operating income was $2,892 million, or 14.7% of total revenue, as shown in the \u201cIncome from operations\u201d row on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.00926735,
+   "seconds": 6.669499635696411
+  },
+  "net_margin": {
+   "answer": "10.5647%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-53"
+   ],
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-53",
+    "Cognizant-54",
+    "Cognizant-56"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-34",
+      "Cognizant-75",
+      "Cognizant-33"
+     ],
+     "answer": "",
+     "problem": "not found: The pages give total revenue of $21,108 million but do not provide fiscal 2025 net income, so the percentage cannot be calculated.",
+     "usd": 0.00050855,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant total revenue for fiscal 2025",
+        "value": 21108.0,
+        "page": 3,
+        "quote": "Revenues of $21,108 million"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages give total revenue of $21,108 million but do not provide fiscal 2025 net income, so the percentage cannot be calculated.",
+      "search": "Cognizant 2025 annual report consolidated statements of operations net income"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-53",
+      "Cognizant-54",
+      "Cognizant-56"
+     ],
+     "answer": "10.5647%",
+     "problem": "",
+     "usd": 0.00050955,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant net income in fiscal 2025 (millions of dollars).",
+        "value": 2230.0,
+        "page": 2,
+        "quote": "Net income | $2,230 | $2,240 | $2,126"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant total revenue in fiscal 2025 (millions of dollars).",
+        "value": 21108.0,
+        "page": 2,
+        "quote": "Revenues | $21,108 | $19,736 | $19,353"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Fiscal 2025 net income divided by fiscal 2025 revenue gives net income as a percentage of revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-53",
+      "Cognizant-54",
+      "Cognizant-56"
+     ],
+     "answer": "10.5647%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-53",
+      "Cognizant-54",
+      "Cognizant-56"
+     ],
+     "answer": "10.5647%",
+     "problem": "",
+     "usd": 0.00044655,
+     "form": {
+      "own_working": "Cognizant reported fiscal 2025 net income of $2,230 million and total revenue of $21,108 million. Net income as a percentage of revenue is $2,230 \u00f7 $21,108 \u00d7 100 = 10.56%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-53",
+      "Cognizant-54",
+      "Cognizant-56"
+     ],
+     "answer": "10.5647%",
+     "problem": "",
+     "usd": 0.008951,
+     "form": {
+      "own_working": "Cognizant\u2019s fiscal 2025 net income was $2,230 million and total revenue was $21,108 million. Dividing net income by total revenue and multiplying by 100 gives 10.5647%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.01041565,
+   "seconds": 9.604096412658691
+  },
+  "cash_margin": {
+   "answer": "13.6583%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-32",
+    "Cognizant-38"
+   ],
+   "pages": [
+    "Cognizant-38",
+    "Cognizant-33",
+    "Cognizant-32",
+    "Cognizant-8"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-38",
+      "Cognizant-34",
+      "Cognizant-56"
+     ],
+     "answer": "",
+     "problem": "not found: The pages give 2025 net cash from operating activities but do not provide total revenue, which is needed to calculate the percentage.",
+     "usd": 0.000554925,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant net cash provided by operating activities in fiscal 2025, in millions of dollars.",
+        "value": 2883.0,
+        "page": 1,
+        "quote": "Operating activities | $2,883 | $2,124"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages give 2025 net cash from operating activities but do not provide total revenue, which is needed to calculate the percentage.",
+      "search": "Cognizant 2025 annual report total revenues fiscal year 2025"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-38",
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-8"
+     ],
+     "answer": "13.6583%",
+     "problem": "",
+     "usd": 0.000601925,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant's net cash provided by operating activities in fiscal 2025, in millions of dollars.",
+        "value": 2883.0,
+        "page": 1,
+        "quote": "Operating activities | $2,883"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant's total revenues in fiscal 2025, in millions of dollars.",
+        "value": 21108.0,
+        "page": 3,
+        "quote": "Revenues | $21,108"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Dividing 2025 net cash from operating activities by 2025 total revenue gives the requested percentage.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-38",
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-8"
+     ],
+     "answer": "13.6583%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-38",
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-8"
+     ],
+     "answer": "13.6583%",
+     "problem": "",
+     "usd": 0.000537175,
+     "form": {
+      "own_working": "Cognizant reported $2,883 million of net cash provided by operating activities and $21,108 million of revenue in fiscal 2025. Thus, $2,883 \u00f7 $21,108 \u00d7 100 = approximately 13.66%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-38",
+      "Cognizant-33",
+      "Cognizant-32",
+      "Cognizant-8"
+     ],
+     "answer": "13.6583%",
+     "problem": "",
+     "usd": 0.0107035,
+     "form": {
+      "own_working": "Cognizant generated $2,883 million in net cash from operating activities on $21,108 million in total revenue in fiscal 2025. Dividing $2,883 million by $21,108 million and multiplying by 100 gives 13.6583%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.012397525,
+   "seconds": 10.084314346313477
+  },
+  "debt": {
+   "answer": "$576 million",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-52"
+   ],
+   "pages": [
+    "Cognizant-72",
+    "Cognizant-70",
+    "Cognizant-52"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-70",
+      "Cognizant-52"
+     ],
+     "answer": "$576 million",
+     "problem": "",
+     "usd": 0.00051755,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant's short-term debt at the end of fiscal 2025, in millions of US dollars.",
+        "value": 33.0,
+        "page": 3,
+        "quote": "Short-term debt | 33"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant's long-term debt at the end of fiscal 2025, in millions of US dollars.",
+        "value": 543.0,
+        "page": 3,
+        "quote": "Long-term debt | 543"
+       }
+      ],
+      "formula": "f1 + f2",
+      "unit": "million dollars",
+      "note": "Cognizant's total debt excluding lease liabilities is the sum of short-term debt and long-term debt.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-70",
+      "Cognizant-52"
+     ],
+     "answer": "$576 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-70",
+      "Cognizant-52"
+     ],
+     "answer": "$576 million",
+     "problem": "",
+     "usd": 0.000473175,
+     "form": {
+      "own_working": "Cognizant reported $33 million of short-term debt and $543 million of long-term debt at December 31, 2025. Their sum is $576 million, excluding lease liabilities.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-70",
+      "Cognizant-52"
+     ],
+     "answer": "$576 million",
+     "problem": "",
+     "usd": 0.0085835,
+     "form": {
+      "own_working": "Cognizant\u2019s fiscal 2025 year-end debt excluding lease liabilities was US$576 million: US$33 million in short-term debt plus US$543 million in long-term debt, as reported on page 3.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009574225,
+   "seconds": 7.014873027801514
+  },
+  "debt_to_equity": {
+   "answer": "0.038362x",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-52"
+   ],
+   "pages": [
+    "Cognizant-72",
+    "Cognizant-52",
+    "Cognizant-70"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-52",
+      "Cognizant-70"
+     ],
+     "answer": "0.038362x",
+     "problem": "",
+     "usd": 0.000555175,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant short-term debt at December 31, 2025 (millions).",
+        "value": 33.0,
+        "page": 2,
+        "quote": "Short-term debt | 33 | 33"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant long-term debt at December 31, 2025 (millions).",
+        "value": 543.0,
+        "page": 2,
+        "quote": "Long-term debt | 543 | 875"
+       },
+       {
+        "name": "f3",
+        "meaning": "Cognizant total stockholders\u2019 equity at December 31, 2025 (millions).",
+        "value": 15015.0,
+        "page": 2,
+        "quote": "Total stockholders\u2019 equity | 15,015 | 14,408"
+       }
+      ],
+      "formula": "(f1 + f2) / f3",
+      "unit": "times",
+      "note": "Cognizant's 2025 short-term and long-term debt, excluding lease liabilities, divided by total stockholders\u2019 equity gives the requested ratio.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-52",
+      "Cognizant-70"
+     ],
+     "answer": "0.038362x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-52",
+      "Cognizant-70"
+     ],
+     "answer": "0.038362x",
+     "problem": "",
+     "usd": 0.000489175,
+     "form": {
+      "own_working": "Cognizant\u2019s 2025 short-term debt was $33 million and long-term debt was $543 million; total stockholders\u2019 equity was $15,015 million. The ratio is ($33M + $543M) / $15,015M = 0.03836\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-72",
+      "Cognizant-52",
+      "Cognizant-70"
+     ],
+     "answer": "0.038362x",
+     "problem": "",
+     "usd": 0.0090935,
+     "form": {
+      "own_working": "At December 31, 2025, Cognizant\u2019s total debt excluding lease liabilities was $576 million ($33 million short-term plus $543 million long-term). Dividing by total stockholders\u2019 equity of $15,015 million gives 0.038362x, or about 3.84%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.010137849999999999,
+   "seconds": 8.41970181465149
+  },
+  "interest_cover": {
+   "answer": "91.5946x",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-53"
+   ],
+   "pages": [
+    "Cognizant-70",
+    "Cognizant-53",
+    "Cognizant-34"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-70",
+      "Cognizant-53",
+      "Cognizant-34"
+     ],
+     "answer": "91.5946x",
+     "problem": "",
+     "usd": 0.000533675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant operating income in fiscal 2025, in millions of dollars.",
+        "value": 3389.0,
+        "page": 2,
+        "quote": "Income from operations | 3,389"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant interest expense (finance cost) in fiscal 2025, in millions of dollars.",
+        "value": 37.0,
+        "page": 2,
+        "quote": "Interest expense | (37)"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "Cognizant's fiscal 2025 operating income divided by the positive amount of its interest expense gives the requested ratio.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-70",
+      "Cognizant-53",
+      "Cognizant-34"
+     ],
+     "answer": "91.5946x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-70",
+      "Cognizant-53",
+      "Cognizant-34"
+     ],
+     "answer": "91.5946x",
+     "problem": "",
+     "usd": 0.0004203,
+     "form": {
+      "own_working": "Cognizant\u2019s fiscal 2025 operating income was $3,389 million and interest expense was $37 million. $3,389 \u00f7 $37 = 91.5946, or about 91.6\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-70",
+      "Cognizant-53",
+      "Cognizant-34"
+     ],
+     "answer": "91.5946x",
+     "problem": "",
+     "usd": 0.007696,
+     "form": {
+      "own_working": "Page 2 shows fiscal 2025 operating income of $3,389 million and interest expense of $37 million. Dividing $3,389 million by $37 million gives 91.5946\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.008649974999999999,
+   "seconds": 8.119326114654541
+  },
+  "current_ratio": {
+   "answer": "2.1366x",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-52"
+   ],
+   "pages": [
+    "Cognizant-78",
+    "Cognizant-67",
+    "Cognizant-52"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-78",
+      "Cognizant-67",
+      "Cognizant-52"
+     ],
+     "answer": "2.1366x",
+     "problem": "",
+     "usd": 0.000506675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant total current assets at December 31, 2025",
+        "value": 7818.0,
+        "page": 3,
+        "quote": "Total current assets | 7,818 | 7,504"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant total current liabilities at December 31, 2025",
+        "value": 3659.0,
+        "page": 3,
+        "quote": "Total current liabilities | 3,659 | 3,585"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "This divides Cognizant\u2019s total current assets by its total current liabilities at the end of fiscal 2025.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-78",
+      "Cognizant-67",
+      "Cognizant-52"
+     ],
+     "answer": "2.1366x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-78",
+      "Cognizant-67",
+      "Cognizant-52"
+     ],
+     "answer": "2.1366x",
+     "problem": "",
+     "usd": 0.00043917500000000004,
+     "form": {
+      "own_working": "Cognizant\u2019s 2025 total current assets were $7,818 million and total current liabilities were $3,659 million. Dividing assets by liabilities gives approximately 2.14\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-78",
+      "Cognizant-67",
+      "Cognizant-52"
+     ],
+     "answer": "2.1366x",
+     "problem": "",
+     "usd": 0.0088435,
+     "form": {
+      "own_working": "At December 31, 2025, Cognizant had $7,818 million in total current assets and $3,659 million in total current liabilities. Dividing gives a current ratio of approximately 2.1366\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.00978935,
+   "seconds": 6.738824844360352
+  },
+  "america_share": {
+   "answer": "74.7584%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-64"
+   ],
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-64",
+    "Cognizant-65"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-64",
+      "Cognizant-65"
+     ],
+     "answer": "74.7584%",
+     "problem": "",
+     "usd": 0.0005254249999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant's North America revenue for fiscal 2025, in millions of dollars.",
+        "value": 15780.0,
+        "page": 2,
+        "quote": "North America | $5,311 | $4,380 | $3,728 | $2,361 | $15,780"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant's total revenue for fiscal 2025, in millions of dollars.",
+        "value": 21108.0,
+        "page": 2,
+        "quote": "Total | $6,347 | $6,173 | $5,285 | $3,303 | $21,108"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "North America contributed f1 divided by Cognizant's total fiscal 2025 revenue, f2, expressed as a percentage.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-64",
+      "Cognizant-65"
+     ],
+     "answer": "74.7584%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-64",
+      "Cognizant-65"
+     ],
+     "answer": "74.7584%",
+     "problem": "",
+     "usd": 0.00046355,
+     "form": {
+      "own_working": "Cognizant reported fiscal 2025 North America revenue of $15,780 million and total revenue of $21,108 million. North America accounted for 15,780 \u00f7 21,108 \u00d7 100 = approximately 74.76% of total revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-64",
+      "Cognizant-65"
+     ],
+     "answer": "74.7584%",
+     "problem": "",
+     "usd": 0.009071,
+     "form": {
+      "own_working": "Page 2 shows fiscal 2025 North America revenue of $15,780 million and total revenue of $21,108 million. North America therefore accounted for ($15,780 million \u00f7 $21,108 million) \u00d7 100 = 74.7584% of Cognizant\u2019s total revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.010059974999999999,
+   "seconds": 8.355543613433838
+  },
+  "top_ten": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The provided pages do not state what percentage of Cognizant\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+   "cited": [],
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-30",
+    "Cognizant-66",
+    "Cognizant-27"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-34",
+      "Cognizant-35"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state what percentage of fiscal 2025 total revenue came from Cognizant\u2019s ten largest clients.",
+     "usd": 0.00041805,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not state what percentage of fiscal 2025 total revenue came from Cognizant\u2019s ten largest clients.",
+      "search": "Cognizant 2025 annual report ten largest clients percentage of total revenues"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-8",
+      "Cognizant-12",
+      "Cognizant-65"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state what percentage of Cognizant\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+     "usd": 0.000573175,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not state what percentage of Cognizant\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+      "search": "Cognizant 2025 annual report ten largest clients percentage of total revenue"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-33",
+      "Cognizant-30",
+      "Cognizant-66",
+      "Cognizant-27"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state what percentage of Cognizant\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+     "usd": 0.000521425,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not state what percentage of Cognizant\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+      "search": "Cognizant 2025 annual report percentage of revenue from ten largest clients"
+     }
+    }
+   ],
+   "usd": 0.00151265,
+   "seconds": 5.96422266960144
+  },
+  "attrition": {
+   "answer": "13.9000%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-31"
+   ],
+   "pages": [
+    "Cognizant-31",
+    "Cognizant-13",
+    "Cognizant-34"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-31",
+      "Cognizant-13",
+      "Cognizant-34"
+     ],
+     "answer": "13.9000%",
+     "problem": "",
+     "usd": 0.000487925,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant's voluntary attrition rate for Tech Services in fiscal 2025",
+        "value": 13.9,
+        "page": 1,
+        "quote": "our Voluntary Attrition - Tech Services was 13.9%"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Cognizant reported a 13.9% voluntary attrition rate for Tech Services in 2025.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-31",
+      "Cognizant-13",
+      "Cognizant-34"
+     ],
+     "answer": "13.9000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-31",
+      "Cognizant-13",
+      "Cognizant-34"
+     ],
+     "answer": "13.9000%",
+     "problem": "",
+     "usd": 0.00045205,
+     "form": {
+      "own_working": "Cognizant reported a 13.9% Voluntary Attrition - Tech Services rate for fiscal 2025.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-31",
+      "Cognizant-13",
+      "Cognizant-34"
+     ],
+     "answer": "13.9000%",
+     "problem": "",
+     "usd": 0.008431,
+     "form": {
+      "own_working": "Cognizant reported a voluntary attrition rate of 13.9% for Tech Services for the year ended December 31, 2025.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009370975,
+   "seconds": 6.751331090927124
+  },
+  "goodwill_share": {
+   "answer": "34.3418%",
+   "handed_over_because": "",
+   "cited": [
+    "Cognizant-52"
+   ],
+   "pages": [
+    "Cognizant-41",
+    "Cognizant-52",
+    "Cognizant-77",
+    "Cognizant-58"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-71",
+      "Cognizant-68",
+      "Cognizant-41"
+     ],
+     "answer": "",
+     "problem": "not found: The pages provide Cognizant\u2019s 2025 goodwill but not total assets, which is needed to calculate goodwill as a percentage of total assets.",
+     "usd": 0.000560925,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant goodwill at December 31, 2025 (in millions).",
+        "value": 7106.0,
+        "page": 3,
+        "quote": "As of December 31, 2025, our goodwill balance was $7,106 million."
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages provide Cognizant\u2019s 2025 goodwill but not total assets, which is needed to calculate goodwill as a percentage of total assets.",
+      "search": "Cognizant 2025 consolidated balance sheet total assets"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Cognizant-41",
+      "Cognizant-52",
+      "Cognizant-77",
+      "Cognizant-58"
+     ],
+     "answer": "34.3418%",
+     "problem": "",
+     "usd": 0.000639925,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Cognizant goodwill at December 31, 2025",
+        "value": 7106.0,
+        "page": 2,
+        "quote": "Goodwill | 7,106 | 6,953"
+       },
+       {
+        "name": "f2",
+        "meaning": "Cognizant total assets at December 31, 2025",
+        "value": 20692.0,
+        "page": 2,
+        "quote": "Total assets | $20,692 | $19,966"
+       }
+      ],
+      "formula": "(f1 / f2) * 100",
+      "unit": "percent",
+      "note": "This calculates Cognizant\u2019s goodwill as a percentage of total assets at the end of fiscal 2025.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Cognizant-41",
+      "Cognizant-52",
+      "Cognizant-77",
+      "Cognizant-58"
+     ],
+     "answer": "34.3418%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Cognizant-41",
+      "Cognizant-52",
+      "Cognizant-77",
+      "Cognizant-58"
+     ],
+     "answer": "34.3418%",
+     "problem": "",
+     "usd": 0.00056555,
+     "form": {
+      "own_working": "Cognizant reported goodwill of $7,106 million and total assets of $20,692 million at December 31, 2025. Goodwill was therefore approximately 34.34% of total assets.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Cognizant-41",
+      "Cognizant-52",
+      "Cognizant-77",
+      "Cognizant-58"
+     ],
+     "answer": "34.3418%",
+     "problem": "",
+     "usd": 0.011631,
+     "form": {
+      "own_working": "At December 31, 2025, Cognizant reported $7,106 million in goodwill and $20,692 million in total assets. Goodwill was therefore ($7,106 \u00f7 $20,692) \u00d7 100 \u2248 34.34% of total assets.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0133974,
+   "seconds": 10.402101039886475
+  }
+ },
+ "facts": {
+  "growth_now": {
+   "name": "growth_now",
+   "area": "growth",
+   "kind": "percent",
+   "value": 7.0,
+   "shown": "7.0%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant\u2019s total revenue percentage increase from fiscal 2024 to fiscal 2025.",
+     "value": 7.0,
+     "page": 1,
+     "quote": "Total revenues | $1,372 | 7.0 | 6.4"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-34",
+    "Cognizant-30"
+   ],
+   "note": "Cognizant\u2019s total revenue increased 7.0% from fiscal 2024 to fiscal 2025, excluding the separate constant-currency rate."
+  },
+  "growth_before": {
+   "name": "growth_before",
+   "area": "growth",
+   "kind": "percent",
+   "value": 1.9790213403606676,
+   "shown": "2.0%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant total revenue for fiscal 2024, in millions of dollars.",
+     "value": 19736.0,
+     "page": 4,
+     "quote": "Revenues | $5,932 | $5,753 | $4,782 | $3,269 | $19,736"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant total revenue for fiscal 2023, in millions of dollars.",
+     "value": 19353.0,
+     "page": 4,
+     "quote": "Revenues | $5,674 | $5,809 | $4,628 | $3,242 | $19,353"
+    }
+   ],
+   "formula": "(f1 - f2) / f2 * 100",
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-32",
+    "Cognizant-69",
+    "Cognizant-86"
+   ],
+   "note": "This calculates the percentage change in Cognizant's total revenue from fiscal 2023 to fiscal 2024."
+  },
+  "revenue": {
+   "name": "revenue",
+   "area": "growth",
+   "kind": "money",
+   "value": 21108.0,
+   "shown": "USD 21,108 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant total revenue in fiscal 2025, in millions of U.S. dollars.",
+     "value": 21108.0,
+     "page": 1,
+     "quote": "Revenues of $21,108 million across our business segments and geographies"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-35",
+    "Cognizant-75"
+   ],
+   "note": "Cognizant reported total revenue of $21,108 million for fiscal 2025."
+  },
+  "op_margin_now": {
+   "name": "op_margin_now",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 16.1,
+   "shown": "16.1%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant's 2025 income from operations as a percentage of revenues.",
+     "value": 16.1,
+     "page": 1,
+     "quote": "Income from operations | $3,389 | 16.1"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Cognizant-35",
+    "Cognizant-34",
+    "Cognizant-30"
+   ],
+   "note": "Cognizant reported 2025 income from operations at 16.1% of revenues."
+  },
+  "op_margin_before": {
+   "name": "op_margin_before",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 14.7,
+   "shown": "14.7%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant's 2024 operating margin",
+     "value": 14.7,
+     "page": 2,
+     "quote": "from 14.7% and 15.3%, respectively, for the year ended December 31, 2024."
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Cognizant-35",
+    "Cognizant-30",
+    "Cognizant-34"
+   ],
+   "note": "Cognizant's operating income as a percentage of total revenue in fiscal 2024 was 14.7%."
+  },
+  "net_margin": {
+   "name": "net_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 10.5647148000758,
+   "shown": "10.6%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant net income in fiscal 2025 (millions of dollars).",
+     "value": 2230.0,
+     "page": 2,
+     "quote": "Net income | $2,230 | $2,240 | $2,126"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant total revenue in fiscal 2025 (millions of dollars).",
+     "value": 21108.0,
+     "page": 2,
+     "quote": "Revenues | $21,108 | $19,736 | $19,353"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-53",
+    "Cognizant-54",
+    "Cognizant-56"
+   ],
+   "note": "Fiscal 2025 net income divided by fiscal 2025 revenue gives net income as a percentage of revenue."
+  },
+  "cash_margin": {
+   "name": "cash_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 13.658328595793066,
+   "shown": "13.7%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant's net cash provided by operating activities in fiscal 2025, in millions of dollars.",
+     "value": 2883.0,
+     "page": 1,
+     "quote": "Operating activities | $2,883"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant's total revenues in fiscal 2025, in millions of dollars.",
+     "value": 21108.0,
+     "page": 3,
+     "quote": "Revenues | $21,108"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Cognizant-38",
+    "Cognizant-33",
+    "Cognizant-32",
+    "Cognizant-8"
+   ],
+   "note": "Dividing 2025 net cash from operating activities by 2025 total revenue gives the requested percentage."
+  },
+  "debt": {
+   "name": "debt",
+   "area": "debt",
+   "kind": "money",
+   "value": 576.0,
+   "shown": "USD 576 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant's short-term debt at the end of fiscal 2025, in millions of US dollars.",
+     "value": 33.0,
+     "page": 3,
+     "quote": "Short-term debt | 33"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant's long-term debt at the end of fiscal 2025, in millions of US dollars.",
+     "value": 543.0,
+     "page": 3,
+     "quote": "Long-term debt | 543"
+    }
+   ],
+   "formula": "f1 + f2",
+   "pages": [
+    "Cognizant-72",
+    "Cognizant-70",
+    "Cognizant-52"
+   ],
+   "note": "Cognizant's total debt excluding lease liabilities is the sum of short-term debt and long-term debt."
+  },
+  "debt_to_equity": {
+   "name": "debt_to_equity",
+   "area": "debt",
+   "kind": "times",
+   "value": 0.03836163836163836,
+   "shown": "0.04 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant short-term debt at December 31, 2025 (millions).",
+     "value": 33.0,
+     "page": 2,
+     "quote": "Short-term debt | 33 | 33"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant long-term debt at December 31, 2025 (millions).",
+     "value": 543.0,
+     "page": 2,
+     "quote": "Long-term debt | 543 | 875"
+    },
+    {
+     "name": "f3",
+     "meaning": "Cognizant total stockholders\u2019 equity at December 31, 2025 (millions).",
+     "value": 15015.0,
+     "page": 2,
+     "quote": "Total stockholders\u2019 equity | 15,015 | 14,408"
+    }
+   ],
+   "formula": "(f1 + f2) / f3",
+   "pages": [
+    "Cognizant-72",
+    "Cognizant-52",
+    "Cognizant-70"
+   ],
+   "note": "Cognizant's 2025 short-term and long-term debt, excluding lease liabilities, divided by total stockholders\u2019 equity gives the requested ratio."
+  },
+  "interest_cover": {
+   "name": "interest_cover",
+   "area": "debt",
+   "kind": "times",
+   "value": 91.5945945945946,
+   "shown": "91.59 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant operating income in fiscal 2025, in millions of dollars.",
+     "value": 3389.0,
+     "page": 2,
+     "quote": "Income from operations | 3,389"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant interest expense (finance cost) in fiscal 2025, in millions of dollars.",
+     "value": 37.0,
+     "page": 2,
+     "quote": "Interest expense | (37)"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Cognizant-70",
+    "Cognizant-53",
+    "Cognizant-34"
+   ],
+   "note": "Cognizant's fiscal 2025 operating income divided by the positive amount of its interest expense gives the requested ratio."
+  },
+  "current_ratio": {
+   "name": "current_ratio",
+   "area": "risk",
+   "kind": "times",
+   "value": 2.1366493577480186,
+   "shown": "2.14 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant total current assets at December 31, 2025",
+     "value": 7818.0,
+     "page": 3,
+     "quote": "Total current assets | 7,818 | 7,504"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant total current liabilities at December 31, 2025",
+     "value": 3659.0,
+     "page": 3,
+     "quote": "Total current liabilities | 3,659 | 3,585"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Cognizant-78",
+    "Cognizant-67",
+    "Cognizant-52"
+   ],
+   "note": "This divides Cognizant\u2019s total current assets by its total current liabilities at the end of fiscal 2025."
+  },
+  "america_share": {
+   "name": "america_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 74.7583854462763,
+   "shown": "74.8%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant's North America revenue for fiscal 2025, in millions of dollars.",
+     "value": 15780.0,
+     "page": 2,
+     "quote": "North America | $5,311 | $4,380 | $3,728 | $2,361 | $15,780"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant's total revenue for fiscal 2025, in millions of dollars.",
+     "value": 21108.0,
+     "page": 2,
+     "quote": "Total | $6,347 | $6,173 | $5,285 | $3,303 | $21,108"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-64",
+    "Cognizant-65"
+   ],
+   "note": "North America contributed f1 divided by Cognizant's total fiscal 2025 revenue, f2, expressed as a percentage."
+  },
+  "top_ten": {
+   "name": "top_ten",
+   "area": "risk",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The provided pages do not state what percentage of Cognizant\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Cognizant-33",
+    "Cognizant-30",
+    "Cognizant-66",
+    "Cognizant-27"
+   ]
+  },
+  "attrition": {
+   "name": "attrition",
+   "area": "risk",
+   "kind": "percent",
+   "value": 13.9,
+   "shown": "13.9%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant's voluntary attrition rate for Tech Services in fiscal 2025",
+     "value": 13.9,
+     "page": 1,
+     "quote": "our Voluntary Attrition - Tech Services was 13.9%"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Cognizant-31",
+    "Cognizant-13",
+    "Cognizant-34"
+   ],
+   "note": "Cognizant reported a 13.9% voluntary attrition rate for Tech Services in 2025."
+  },
+  "goodwill_share": {
+   "name": "goodwill_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 34.34177459887879,
+   "shown": "34.3%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Cognizant goodwill at December 31, 2025",
+     "value": 7106.0,
+     "page": 2,
+     "quote": "Goodwill | 7,106 | 6,953"
+    },
+    {
+     "name": "f2",
+     "meaning": "Cognizant total assets at December 31, 2025",
+     "value": 20692.0,
+     "page": 2,
+     "quote": "Total assets | $20,692 | $19,966"
+    }
+   ],
+   "formula": "(f1 / f2) * 100",
+   "pages": [
+    "Cognizant-41",
+    "Cognizant-52",
+    "Cognizant-77",
+    "Cognizant-58"
+   ],
+   "note": "This calculates Cognizant\u2019s goodwill as a percentage of total assets at the end of fiscal 2025."
+  }
+ },
+ "card": {
+  "growth": [
+   "strong",
+   "decided by revenue growth, latest year"
+  ],
+  "profitability": [
+   "strong",
+   "decided by operating margin, latest year"
+  ],
+  "debt": [
+   "strong",
+   "decided by debt divided by equity"
+  ],
+  "risk": [
+   "watch",
+   "decided by share of revenue from North America, the Americas or the US"
+  ]
+ },
+ "advice": "Go ahead",
+ "risks": [
+  {
+   "title": "Service Level Performance Risk",
+   "statement": "Missing contract requirements could lower Cognizant\u2019s fees, raise its costs, delay payments, expose it to damage claims, or harm its reputation.",
+   "quote": "Failure to satisfy any such requirements could significantly reduce our fees under the contracts, increase the cost to us of meeting performance standards or milestones, delay expected payments, subject us to potential damage claims under the contract terms or harm our reputation.",
+   "page": 6,
+   "page_id": "Cognizant-20",
+   "why": ""
+  },
+  {
+   "title": "Third Party Cybersecurity Risk",
+   "statement": "Weak safeguards at Cognizant\u2019s third parties might lead to breaches and unauthorized access to or disclosure of Cognizant and client confidential data.",
+   "quote": "If these third parties do not have adequate safeguards or their safeguards fail, it might result in breaches of our systems or applications and unauthorized access to or disclosure of our and our clients\u2019 confidential data.",
+   "page": 9,
+   "page_id": "Cognizant-22",
+   "why": ""
+  },
+  {
+   "title": "Skilled Labor Shortage Risk",
+   "statement": "Cognizant faces intense competition for skilled labor, with too few qualified people for open roles in some locations and AI and digital areas.",
+   "quote": "Competition for skilled labor is intense and, in some jurisdictions in which we operate and in key AI and digital areas, there are more open positions than qualified individuals to fill these positions.",
+   "page": 1,
+   "page_id": "Cognizant-19",
+   "why": ""
+  }
+ ],
+ "risks_dropped": [
+  {
+   "title": "Employment Discrimination Litigation",
+   "statement": "The discrimination case could bring individualized liability and damages claims, with punitive damages possible for class members who prevail.",
+   "quote": "As a result of the verdict, each non-South Asian and non-Indian class member who pursues claims in the second phase will be entitled to a rebuttable presumption that all termination decisions were discriminatory and to the possibility of recovering punitive damages if they prevail.",
+   "page": 2,
+   "page_id": "Cognizant-82",
+   "why": "The quote does not establish that the case could bring individualized liability and damages claims. It says punitive damages are possible for non-South Asian and non-Indian class members who pursue second-phase claims and prevail, not for prevailing class members generally."
+  }
+ ],
+ "writing": [
+  {
+   "words": {
+    "summary": "Go ahead with the outsourcing contract, subject to the checks below. Cognizant\u2019s revenue grew faster in the latest year, its operating profit margin rose, and its debt was low relative to what shareholders had invested or the company had retained. Risk remains on watch because most revenue comes from North America. Before signing, check how Cognizant will meet service targets, protect client data, and staff the work.",
+    "growth": "Growth is rated strong because revenue grew by {growth_now} in the latest year. That was faster than the {growth_before} recorded in the year before. Total revenue reached {revenue} in the latest year. The growth rating reflects how fast revenue rose, not the size of total sales.",
+    "profitability": "Profitability is rated strong because operating profit was {op_margin_now} of revenue in the latest year, up from {op_margin_before} in the year before. After interest, taxes, and other costs, net profit was {net_margin} of revenue. Cash generated by day-to-day operations was {cash_margin} of revenue.",
+    "debt": "Debt is rated strong because debt was {debt_to_equity} the value of shareholders\u2019 stake as shown in the accounts. Total debt excluding leases was {debt}. Operating income was {interest_cover} interest expense, so profit from running the business was well above the cost of interest.",
+    "risk": "Risk is rated watch because North America accounted for {america_share} of revenue. Current assets were {current_ratio} short-term liabilities. Voluntary staff departures were {attrition}. Goodwill, an asset recorded when buying businesses, made up {goodwill_share} of total assets. The revenue share from the ten largest clients could not be confirmed; look it up before signing.",
+    "conditions": [
+     "Agree on measurable service targets, how to track them, and what happens if Cognizant misses them.",
+     "Check how Cognizant verifies that its suppliers protect confidential client data and promptly report breaches.",
+     "Review Cognizant\u2019s staffing plan for hard-to-fill roles and agree on how it will cover vacancies."
+    ]
+   },
+   "problem": ""
+  }
+ ],
+ "pages": 87,
+ "seconds": {
+  "indexing": 7.762546539306641,
+  "questions": 10.429765701293945,
+  "risks and writing": 32.34591722488403
+ },
+ "usd": {
+  "questions": 0.1428015,
+  "risks": 0.005401675,
+  "writing": 0.011009
+ }
+}

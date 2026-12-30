@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+cache/
+.env
+
+# Not kept here: scripts/get_reports.py downloads them
+reports/
+*.db

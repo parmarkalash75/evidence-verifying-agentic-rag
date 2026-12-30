@@ -1,0 +1,37 @@
+[project]
+name = "ragsearch"
+version = "0.1.0"
+description = "Search over financial report pages, and AI answers from what it finds"
+requires-python = ">=3.12"
+dependencies = [
+  "fastembed==0.10.0",
+  "huggingface_hub==2.8.0",
+  "langchain-openai==1.8.11",
+  "langgraph==1.3.6",
+  "numpy==2.6.0",
+  "pandas==3.1.2",
+  "pyarrow==27.0.0",
+  "qdrant-client==1.21.0",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
+service = ["fastapi==0.170.5", "langfuse==5.4.0", "uvicorn==0.58.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+default-groups = ["dev", "service"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ragsearch"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["qdrant: needs the Qdrant server running"]
+
+[tool.ruff]
+line-length = 100

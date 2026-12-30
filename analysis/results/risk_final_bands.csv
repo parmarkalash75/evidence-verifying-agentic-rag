@@ -1,0 +1,11 @@
+version,"fifth, from least risky",answers,expected wrong,actually wrong
+agent3,1,152,2.2,6
+agent3,2,151,3.8,8
+agent3,3,152,4.0,3
+agent3,4,151,5.7,2
+agent3,5,152,19.0,15
+two_way,1,157,5.6,6
+two_way,2,156,6.3,4
+two_way,3,157,7.1,7
+two_way,4,156,8.8,9
+two_way,5,157,22.5,29

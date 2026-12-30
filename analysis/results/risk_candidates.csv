@@ -1,0 +1,13 @@
+score,signs,chosen,answers,wrong,ranking quality (0.5 = chance),"caught, checking 10%","caught, checking 20%","caught, checking 30%"
+agent,differ,False,833,36,0.623,0.376,0.421,0.472
+agent,differ + silent,False,833,36,0.672,0.382,0.444,0.499
+agent,differ + silent + not_percent,False,833,36,0.73,0.383,0.504,0.689
+agent,differ + silent + not_percent + unusual_figures,True,833,36,0.779,0.451,0.675,0.725
+agent,differ + silent + not_percent + unusual_figures + searched_again + year_missing,False,833,36,0.78,0.429,0.692,0.744
+agent,differ + silent + not_percent + unusual_figures + year_missing + yesno + many_cited + years_named + cites_first + searched_again,False,833,36,0.764,0.401,0.642,0.714
+two_way,differ,False,878,62,0.635,0.386,0.434,0.498
+two_way,differ + silent,False,878,62,0.657,0.398,0.466,0.537
+two_way,differ + year_missing,False,878,62,0.701,0.397,0.554,0.623
+two_way,differ + silent + not_percent + year_missing,True,878,62,0.727,0.44,0.552,0.62
+two_way,differ + silent + not_percent + year_missing + many_cited,False,878,62,0.725,0.427,0.554,0.624
+two_way,differ + silent + not_percent + year_missing + yesno + many_cited + years_named + cites_first,False,878,62,0.734,0.439,0.573,0.655

@@ -1,0 +1,158 @@
+n,id,action,reason,old,new
+1,finqa_train_668,correct,the page's unit was lost or wrong,number 368 x 1,number 368 x 1e+06
+6,finqa_train_2062,remove,B,,
+9,finqa_train_4988,correct,the page's unit was lost or wrong,number 157.2 x 1,number 157.2 x 1e+06
+13,finqa_train_5933,correct,the page's unit was lost or wrong,number 759 x 1000,number 759 x 1e+06
+19,finqa_train_5327,remove,C,,
+25,finqa_train_802,remove,B,,
+29,finqa_train_2618,remove,B,,
+31,finqa_train_7,remove,B,,
+35,finqa_train_4368,correct,"asks for a difference or a size, so either sign is fair",percent 33.1 x 1,percent 33.1 x 1
+37,finqa_train_3828,correct,"asks for a difference or a size, so either sign is fair",percent -6.4 x 1,percent -6.4 x 1
+38,finqa_train_4938,remove,B,,
+49,finqa_train_5615,remove,B,,
+51,finqa_train_4638,correct,the page's unit was lost or wrong,number 498.55 x 1,number 498.55 x 1e+06
+53,finqa_train_2136,correct,"a rate, so a percentage",number 0 x 1e+06,percent 0 x 1
+58,finqa_train_4537,correct,the page's unit was lost or wrong,number 2.1 x 1e+06,number 2.1 x 1e+09
+60,finqa_train_495,remove,A,,
+65,finqa_train_583,remove,C,,
+76,finqa_train_378,correct,"asks for a difference or a size, so either sign is fair",percent 1.9 x 1,percent 1.9 x 1
+78,finqa_train_4798,correct,"asks for a difference or a size, so either sign is fair",percent -60.38 x 1,percent -60.38 x 1
+84,finqa_train_3659,correct,the page states the total,number 3.17179e+06 x 1,number 3.1708e+06 x 1
+87,finqa_train_1849,correct,key runs from 2002 to 2001,percent 456.065 x 1,percent -82.0165 x 1
+90,finqa_train_4747,correct,the page's unit was lost or wrong,number 0.333333 x 1,number 0.333333 x 1e+06
+91,finqa_train_5469,correct,the page's unit was lost or wrong,number 6250 x 1,number 6250 x 1000
+106,finqa_train_29,correct,key includes 2011,number 0.966667 x 1e+06,number 1.4 x 1e+06
+108,finqa_train_3789,correct,"asks for a difference or a size, so either sign is fair",number -179288 x 1000,number -179288 x 1000
+110,finqa_train_5927,remove,C,,
+112,finqa_train_2617,correct,key runs from 2002 to 2001,percent 97.7337 x 1,percent -49.4269 x 1
+117,finqa_train_1393,correct,"asks for a difference or a size, so either sign is fair",percent 71.96 x 1,percent 71.96 x 1
+124,finqa_train_4571,correct,key runs from lowest to highest,percent 9.30158 x 1,percent -8.51001 x 1
+126,finqa_train_5898,correct,the page's unit was lost or wrong,number 35.8 x 1,number 35.8 x 1e+06
+127,finqa_train_2319,correct,key starts from the end of fiscal 2006,number 7 x 1e+06,number -2 x 1e+06
+128,finqa_train_2811,correct,"key starts from 2012, not 2011",percent -1.91862 x 1,percent 2.25777 x 1
+131,finqa_train_2650,remove,B,,
+136,finqa_train_5177,correct,the page's unit was lost or wrong,number 625 x 1,number 625 x 1e+06
+137,finqa_train_2594,correct,the page's unit was lost or wrong,number 7.7817e+09 x 1e+06,number 7781.7 x 1e+06
+146,finqa_train_1775,correct,the page's unit was lost or wrong,number 1.14114e+08 x 1000,number 1.14114e+08 x 1
+153,finqa_train_2701,remove,B,,
+157,finqa_train_2783,correct,"asks for a difference or a size, so either sign is fair",percent 223 x 1,percent 223 x 1
+160,finqa_train_2427,remove,B,,
+161,finqa_train_3878,remove,B,,
+167,finqa_train_5816,correct,"asks for a difference or a size, so either sign is fair",number 203 x 1e+06,number 203 x 1e+06
+168,finqa_train_1886,correct,key uses the net ending figure,ratio 2.06886 x 1,ratio 1.01618 x 1
+179,finqa_train_2979,remove,B,,
+181,finqa_train_5089,correct,the page's unit was lost or wrong,number 7.295 x 1e+06,number 7.295 x 1e+09
+186,finqa_train_3697,correct,the page's unit was lost or wrong,number 263 x 1,number 263 x 1e+06
+187,finqa_train_3361,remove,B,,
+189,finqa_train_4347,correct,key starts from the end of 2011,percent 15.6863 x 1,percent 10.2804 x 1
+194,finqa_train_2285,remove,C,,
+195,finqa_train_2543,remove,B,,
+199,finqa_train_2162,remove,B,,
+202,finqa_train_2855,remove,C,,
+209,finqa_train_5698,correct,the page's unit was lost or wrong,number 34.228 x 1e+06,number 34.228 x 1
+210,finqa_train_588,remove,B,,
+211,finqa_train_1823,correct,"asks for a difference or a size, so either sign is fair",percent -110.61 x 1,percent -110.61 x 1
+212,finqa_train_5397,remove,C,,
+216,finqa_train_1353,remove,B,,
+218,finqa_train_1266,remove,B,,
+236,finqa_train_6169,correct,the page's unit was lost or wrong,number 1564 x 1,number 1564 x 1000
+237,finqa_train_1633,correct,the page's unit was lost or wrong,number 61.5 x 1000,number 61.5 x 1e+06
+238,finqa_train_4593,remove,C,,
+242,finqa_train_817,correct,key divides by another line,percent 79.4771 x 1,percent 39.5331 x 1
+244,finqa_train_4629,correct,key divides the revenue by its own share,number 1740 x 1e+06,number 522 x 1e+06
+246,finqa_train_5946,remove,B,,
+248,finqa_train_2876,remove,C,,
+249,finqa_train_2578,correct,the page states the number bought back,number 9.0212e+06 x 1,number 2.76804e+06 x 1
+257,finqa_train_2320,remove,B,,
+258,finqa_train_2637,correct,the page's unit was lost or wrong,number 38.9 x 1000,number 38.9 x 1e+06
+259,finqa_train_4163,remove,B,,
+266,finqa_train_677,remove,A,,
+270,finqa_train_2588,remove,B,,
+272,finqa_train_2829,remove,B,,
+273,finqa_train_1424,remove,B,,
+276,finqa_train_4466,remove,C,,
+277,finqa_train_4149,correct,key adds the amortization to the original value,number 1436 x 1,number 793 x 1e+06
+279,finqa_train_4735,correct,"asks for a difference or a size, so either sign is fair",percent -19.53 x 1,percent -19.53 x 1
+287,finqa_train_3645,correct,the page's unit was lost or wrong,number 16 x 1,number 16 x 1e+06
+293,finqa_train_3523,correct,"key divides by 41.2, question says 48.4",percent 17.4757 x 1,percent 14.876 x 1
+304,finqa_train_170,correct,"asks for a difference or a size, so either sign is fair",number -1 x 1e+06,number -1 x 1e+06
+306,finqa_train_219,correct,key divides by the later year,percent -40.167 x 1,percent -28.6565 x 1
+317,finqa_train_1253,correct,the page's unit was lost or wrong,number 15 x 1e+06,number 15 x 1
+318,finqa_train_646,correct,"asks for a difference or a size, so either sign is fair",percent 99 x 1,percent 99 x 1
+321,finqa_train_4254,correct,"asks for a difference or a size, so either sign is fair",percent 22.85 x 1,percent 22.85 x 1
+328,finqa_train_3131,remove,B,,
+330,finqa_train_2211,correct,"asks for a difference or a size, so either sign is fair",percent 48.79 x 1,percent 48.79 x 1
+331,finqa_train_5541,correct,the page's unit was lost or wrong,number 27.7366 x 1,number 27.7366 x 1e+06
+333,finqa_train_1759,correct,key divides by owned plus leased,percent 21.6969 x 1,percent 29.416 x 1
+335,finqa_train_1113,remove,C,,
+337,finqa_train_4128,correct,key does not use the OPEB cost,number 14.8333 x 1e+06,number 16.2135 x 1e+06
+340,finqa_train_1398,correct,6 years is less than 10,yesno 0 x 1,yesno 1 x 1
+343,finqa_train_4721,remove,C,,
+345,finqa_train_6076,correct,"asks for a difference or a size, so either sign is fair",number -1.5803e+07 x 1,number -1.5803e+07 x 1
+347,finqa_train_4031,correct,"asks for a difference or a size, so either sign is fair",number 385 x 1000,number 385 x 1000
+351,finqa_train_1958,remove,C,,
+356,finqa_train_5530,correct,key takes the share of the wrong line,number 760.35 x 1e+06,number 226.81 x 1e+06
+357,finqa_train_1918,remove,B,,
+361,finqa_train_3328,remove,B,,
+363,finqa_train_3338,remove,B,,
+366,finqa_train_2126,remove,B,,
+373,finqa_train_4432,correct,key divides by a subtotal,percent 66.5165 x 1,percent 57.338 x 1
+380,finqa_train_1303,remove,C,,
+387,finqa_train_4014,correct,key adds goodwill,percent 82.3529 x 1,percent 28.1046 x 1
+391,finqa_train_430,correct,key leaves out non-operating expense,number 3280 x 1e+06,number 3172 x 1e+06
+401,finqa_train_1796,correct,"asks for a difference or a size, so either sign is fair",number -0.9 x 1e+06,number -0.9 x 1e+06
+402,finqa_train_4958,correct,the page's unit was lost or wrong,number 45.5 x 1,number 45.5 x 1e+06
+404,finqa_train_1174,correct,"key compares the balances, not the expense",percent 7.97373 x 1,percent -45.9459 x 1
+405,finqa_train_5581,remove,C,,
+406,finqa_train_3362,remove,C,,
+411,finqa_train_477,correct,key uses other figures,percent 21.6891 x 1,percent 24.0482 x 1
+414,finqa_train_4854,correct,key runs from after to before,number -24500 x 1000,number 24500 x 1000
+417,finqa_train_1574,remove,C,,
+420,finqa_train_379,remove,C,,
+422,finqa_train_3609,remove,C,,
+429,finqa_train_5852,correct,the page's unit was lost or wrong,number 1.7 x 1,number 1.7 x 1e+06
+433,finqa_train_1121,remove,C,,
+437,finqa_train_5419,correct,the page's unit was lost or wrong,number 43 x 1,number 43 x 1e+06
+438,finqa_train_1947,remove,B,,
+443,finqa_train_3047,correct,the page's unit was lost or wrong,number 194 x 1,number 194 x 1e+06
+444,finqa_train_5145,remove,B,,
+455,finqa_train_6144,remove,B,,
+460,finqa_train_3006,correct,key multiplies instead of dividing,percent 12.32 x 1,percent -5.19481 x 1
+461,finqa_train_3761,remove,B,,
+462,finqa_train_3307,correct,the page's unit was lost or wrong,number 550300 x 1e+06,number 550300 x 1000
+465,finqa_train_1742,remove,B,,
+471,finqa_train_1751,correct,the page's unit was lost or wrong,number 5808 x 1,number 5808 x 1000
+475,finqa_train_1038,remove,C,,
+482,finqa_train_3258,correct,turnover is a ratio,number 11.1831 x 1,ratio 11.1831 x 1
+483,finqa_train_2118,remove,B,,
+484,finqa_train_808,remove,B,,
+487,finqa_train_513,correct,the page's unit was lost or wrong,number 270111 x 1e+06,number 270111 x 1000
+489,finqa_train_4241,remove,B,,
+498,finqa_train_5374,remove,B,,
+500,finqa_train_1880,remove,C,,
+501,finqa_train_4123,remove,C,,
+502,finqa_train_3795,correct,key is not a tax rate,percent 54.902 x 1,percent 39.2308 x 1
+503,finqa_train_1149,correct,key uses the next year,percent 27.7372 x 1,percent 37 x 1
+505,finqa_train_836,correct,"asks for a difference or a size, so either sign is fair",percent 0.08 x 1,percent 0.08 x 1
+508,finqa_train_2557,correct,"asks for a difference or a size, so either sign is fair",number 1024 x 1e+06,number 1024 x 1e+06
+509,finqa_train_1100,remove,C,,
+510,finqa_train_1838,correct,key uses ending balances,percent 49.9636 x 1,percent 45.8112 x 1
+511,finqa_train_3640,correct,the page's unit was lost or wrong,number 127.9 x 1,number 127.9 x 1e+06
+517,finqa_train_3511,correct,key stops at 2015,percent 25.9238 x 1,percent 44.1588 x 1
+522,finqa_train_773,correct,"asks for a difference or a size, so either sign is fair",percent 88.19 x 1,percent 88.19 x 1
+525,finqa_train_6236,correct,key uses 2018 only,ratio 0.130243 x 1,ratio 0.0873494 x 1
+529,finqa_train_1197,remove,B,,
+539,finqa_train_2042,remove,C,,
+541,finqa_train_5025,correct,"asks for a difference or a size, so either sign is fair",percent 200 x 1,percent 200 x 1
+547,finqa_train_2371,remove,B,,
+559,finqa_train_5886,correct,the page's unit was lost or wrong,number 608538 x 1,number 608538 x 1000
+561,finqa_train_5108,correct,the page's unit was lost or wrong,number 117.12 x 1,number 117.12 x 1e+06
+565,finqa_train_1023,correct,the page's unit was lost or wrong,number 35685.7 x 1,number 35685.7 x 1000
+568,finqa_train_5748,correct,the page's unit was lost or wrong,number -130 x 1000,number -130 x 1
+570,finqa_train_5064,correct,key compares treasury shares with themselves,number 0 x 1,number -27 x 1e+06
+574,finqa_train_2648,remove,B,,
+576,finqa_train_5798,correct,"asks for a difference or a size, so either sign is fair",number 6664 x 1000,number 6664 x 1000
+585,finqa_train_1049,correct,key uses the Series B line,percent -21.99 x 1,percent -30.99 x 1
+593,finqa_train_578,correct,"asks for a difference or a size, so either sign is fair",number -256245 x 1000,number -256245 x 1000
+599,finqa_train_5415,correct,key divides by another month,percent 79.7467 x 1,percent 50.764 x 1

@@ -1,0 +1,6 @@
+order,page,why
+74,finqa_train_ctx_1065,same balances in millions instead of billions
+77,finqa_train_ctx_1903,states the 2016 figure directly
+264,finqa_test_ctx_335,states the 2017 figure directly
+1002,finqa_train_ctx_1203,same inventory; restated working capital gives the same percentage
+1136,finqa_dev_ctx_125,states the 2014 figure directly

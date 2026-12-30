@@ -1,0 +1,84 @@
+n,id,action,reason,old,new
+4,finqa_train_3354,correct,key compares the wrong dates,percent -10.5798 x 1,percent -7.15436 x 1
+6,finqa_train_2270,correct,the page's unit was lost,number 8.3 x 1000,number 8.3 x 1e+06
+7,finqa_train_2002,correct,the page's unit was lost,number 32.7 x 1,number 32.7 x 1e+06
+8,finqa_train_3944,remove,A,,
+11,finqa_train_2420,correct,"a return, so a percentage",number 248 x 1,percent 248 x 1
+12,finqa_train_2350,correct,"key starts from the end of 2007, not 1 January 2007",number -5.7 x 1e+06,number 33.8 x 1e+06
+14,finqa_train_3025,correct,key is upside down,ratio 3.63698 x 1,ratio 0.274954 x 1
+22,finqa_train_5863,correct,key uses another product's figure,percent 48.4421 x 1,percent 34.0388 x 1
+28,finqa_train_5251,remove,B,,
+46,finqa_train_2299,correct,page is in thousands and the figure falls,number 750 x 1e+06,number -0.75 x 1e+06
+59,finqa_train_6130,correct,"key takes off 2005, which was not asked",number 20664 x 1000,number 21190 x 1000
+61,finqa_train_2638,correct,the 32 rigs are part of the 47,number 79 x 1,number 47 x 1
+63,finqa_train_315,remove,B,,
+71,finqa_train_5433,remove,B,,
+78,finqa_train_1162,correct,key divides the wrong way round,percent 39.5349 x 1,percent 152.941 x 1
+82,finqa_train_4596,correct,the page's unit was lost,number 10 x 1,number 10 x 1e+06
+85,finqa_train_363,remove,B,,
+86,finqa_train_2151,remove,C,,
+87,finqa_train_1646,correct,key is a slip in the sum,number 260.95 x 1e+06,number 259.95 x 1e+06
+97,finqa_train_4176,correct,the page's unit was lost,number 1706 x 1,number 1706 x 1e+06
+98,finqa_train_569,correct,"percentage points, not a ratio",ratio -2.4 x 1,percent -2.4 x 1
+104,finqa_train_1104,remove,B,,
+108,finqa_train_5439,remove,B,,
+112,finqa_train_447,correct,key is upside down,percent 71.7822 x 1,percent 139.31 x 1
+116,finqa_train_1067,remove,C,,
+118,finqa_train_56,remove,C,,
+119,finqa_train_4370,correct,"spending, so either sign is fair",number -4331 x 1e+06,number 4331 x 1e+06
+128,finqa_train_4192,remove,B,,
+129,finqa_train_3156,correct,key runs from 2003 to 2002,percent 9.73265 x 1,percent -8.86942 x 1
+133,finqa_train_760,correct,the page's unit was lost,number 118 x 1000,number 118 x 1e+06
+134,finqa_train_1716,remove,C,,
+135,finqa_train_2670,correct,key starts from the end of 2016,number 3.9 x 1e+06,number -3.8 x 1e+06
+149,finqa_train_1575,remove,C,,
+152,finqa_train_1218,correct,key is upside down,ratio 6.76933 x 1,ratio 0.147725 x 1
+156,finqa_train_587,remove,C,,
+157,finqa_train_5592,correct,key divides by the sum of both figures,percent 68.6895 x 1,percent 219.381 x 1
+159,finqa_train_884,remove,C,,
+162,finqa_train_1600,remove,B,,
+165,finqa_train_253,correct,the page's unit was lost,number 61.66 x 1,number 61.66 x 1e+06
+170,finqa_train_5642,correct,the page's unit was lost,number 310 x 1,number 310 x 1000
+175,finqa_train_4303,correct,key uses the 2012 figure,percent 89.1304 x 1,percent 100 x 1
+177,finqa_train_3140,remove,B,,
+181,finqa_train_1087,remove,A,,
+191,finqa_train_5733,remove,C,,
+192,finqa_train_2847,remove,A,,
+193,finqa_train_1298,remove,B,,
+196,finqa_train_6213,correct,the page's unit was lost,number 0.4 x 1e+06,number 0.4 x 1e+09
+201,finqa_train_5214,correct,the page's unit was lost,number 24.8 x 1000,number 24.8 x 1e+06
+202,finqa_train_4399,remove,C,,
+205,finqa_train_5714,remove,B,,
+211,finqa_train_3630,remove,A,,
+212,finqa_train_5033,remove,C,,
+224,finqa_train_3326,correct,the page's unit was lost,number 20.6 x 1000,number 20.6 x 1e+06
+227,finqa_train_5426,correct,key multiplies the wrong share count,number 809.746 x 1,number 1.2317e+09 x 1
+232,finqa_train_3000,correct,the page's unit was lost,number 881.593 x 1,number 881.593 x 1000
+233,finqa_train_559,remove,B,,
+234,finqa_train_4770,remove,A,,
+238,finqa_train_2273,correct,key adds a 2016 figure,number 125 x 1e+06,number 88 x 1e+06
+245,finqa_train_127,remove,B,,
+246,finqa_train_5293,correct,"key uses the gross figure, not net",percent 71.9842 x 1,percent 65.3621 x 1
+268,finqa_train_4886,remove,A,,
+272,finqa_train_1053,correct,the page's unit was lost,number 167.6 x 1,number 167.6 x 1e+06
+276,finqa_train_4344,correct,key gives the largest,number -11 x 1e+06,number 3 x 1e+06
+277,finqa_train_1133,remove,C,,
+281,finqa_train_2711,correct,the page's unit was lost,number 2.7 x 1,number 2.7 x 1e+09
+286,finqa_train_305,correct,key gives what is left,percent 63.382 x 1,percent 36.618 x 1
+288,finqa_train_932,correct,key compares two carrying values,percent 9.63426 x 1,percent 9.09276 x 1
+290,finqa_train_3857,correct,key includes 2019,percent 30.727 x 1,percent 23.8563 x 1
+291,finqa_train_157,correct,key squares the figure,number 4.84 x 1e+06,number 2.2 x 1e+06
+314,finqa_train_889,correct,either sign is fair,percent 0.866667 x 1,percent -0.866667 x 1
+317,finqa_train_594,correct,key is not the increase,percent 109.22 x 1,percent 9.22005 x 1
+321,finqa_train_1484,correct,the page's unit was lost,number 12 x 1,number 12 x 1e+06
+349,finqa_train_457,remove,A,,
+351,finqa_train_2127,remove,C,,
+353,finqa_train_3360,correct,the page's unit was lost,number 7680 x 1,number 7680 x 1e+06
+358,finqa_train_2230,correct,the page's unit was lost,number 27 x 1,number 27 x 1e+06
+360,finqa_train_6006,remove,B,,
+372,finqa_train_2442,remove,C,,
+374,finqa_train_3913,remove,A,,
+385,finqa_train_902,correct,key adds shares still available,number 8.66767e+07 x 1,number 3.43174e+07 x 1
+388,finqa_train_2334,remove,B,,
+395,finqa_train_445,correct,"a tax rate, so a percentage",number 29.3333 x 1e+06,percent 29.3333 x 1
+396,finqa_train_5851,correct,"asks for the decrease, so either sign is fair",percent 72.8242 x 1,percent 72.8242 x 1

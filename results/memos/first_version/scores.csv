@@ -1,0 +1,76 @@
+company,question,shown,value,key,mark,trace_problem,why_handed_over,searches
+Accenture,growth_now,7.4%,7.361008382642999,7.36021,right,,,1
+Accenture,growth_before,1.2%,1.2239863382286662,1.22399,right,,,2
+Accenture,revenue,"USD 69,673 million",69673.0,69673,right,,,1
+Accenture,op_margin_now,14.7%,14.677134614556572,14.6767,right,,,1
+Accenture,op_margin_before,14.8%,14.78673570019724,14.7864,right,,,1
+Accenture,net_margin,11.2%,11.241661168002052,11.2417;11.0207,right,,,2
+Accenture,cash_margin,16.5%,16.468359335754165,16.4689,right,,,1
+Accenture,debt,"USD 5,149 million",5148.653,5148.65,right,,,3
+Accenture,debt_to_equity,,,0.159693,"handed over, answer was there",no figure,item: The reported debt totals include finance lease liabilities; use the commercial paper and senior notes carrying amounts and add any non-lease portion of “Other” only if it can be verified.,3
+Accenture,interest_cover,44.66 times,44.65502183406114,44.7405,right,,,1
+Accenture,current_ratio,1.42 times,1.4200349477501015,1.42003,right,,,1
+Accenture,america_share,50.3%,50.31647840626928,50.3161;45;50,right,,,1
+Accenture,top_ten,,,not in report,right to hand over,no figure,not found: The provided pages do not state what percentage of Accenture's fiscal 2025 total revenue came from its ten largest clients.,3
+Accenture,attrition,14.0%,14.0,14,right,,,1
+Accenture,goodwill_share,34.5%,34.46204066962595,34.462,right,,,2
+Cognizant,growth_now,7.0%,7.0,6.95176,right,,,1
+Cognizant,growth_before,2.0%,1.9790213403606676,1.97902,right,,,2
+Cognizant,revenue,"USD 21,108 million",21108.0,21108,right,,,1
+Cognizant,op_margin_now,16.1%,16.1,16.0555,right,,,1
+Cognizant,op_margin_before,14.7%,14.7,14.6534,right,,,1
+Cognizant,net_margin,10.6%,10.5647148000758,10.5647;10.5647,right,,,2
+Cognizant,cash_margin,13.7%,13.658328595793066,13.6583,right,,,2
+Cognizant,debt,USD 576 million,576.0,576,right,,,1
+Cognizant,debt_to_equity,0.04 times,0.03836163836163836,0.0383616,right,,,1
+Cognizant,interest_cover,91.59 times,91.5945945945946,91.5946,right,,,1
+Cognizant,current_ratio,2.14 times,2.1366493577480186,2.13665,right,,,1
+Cognizant,america_share,74.8%,74.7583854462763,74.7584,right,,,1
+Cognizant,top_ten,,,not in report,right to hand over,no figure,not found: The provided pages do not state what percentage of Cognizant’s fiscal 2025 total revenue came from its ten largest clients.,3
+Cognizant,attrition,13.9%,13.9,13.9,right,,,1
+Cognizant,goodwill_share,34.3%,34.34177459887879,34.3418,right,,,2
+DXC,growth_now,-1.8%,-1.7636547276823868,-1.76365,right,,,1
+DXC,growth_before,,,-5.82425,"handed over, answer was there",no figure,"not found: The pages provide fiscal 2025 total revenue but not fiscal 2024 total revenue, which is needed to calculate the percentage change.",3
+DXC,revenue,"USD 12,644 million",12644.0,12644,right,,,1
+DXC,op_margin_now,,,2.79975,right to hand over,no figure,"item, formula: The draft incorrectly includes $1 million of other expense, net, which is not an operating expense; exclude it and calculate operating income as revenue less the listed operating costs, then divide by revenue.",3
+DXC,op_margin_before,2.4%,2.4318234791391498,2.43182,right,,,1
+DXC,net_margin,0.2%,0.22144890857323632,0.221449;0.221449,right,,,1
+DXC,cash_margin,,,9.87029,"handed over, answer was there",no figure,"not found: Fiscal 2026 total revenue is shown, but the pages do not provide net cash from operating activities, so the requested percentage cannot be calculated.",3
+DXC,debt,"USD 3,378 million",3378.0,3552,wrong,,,1
+DXC,debt_to_equity,1.05 times,1.0526643814272358,1.10689,wrong,,,2
+DXC,interest_cover,1.64 times,1.6388888888888888,1.63889,right,,,2
+DXC,current_ratio,1.36 times,1.3612592028433612,1.36126,right,,,1
+DXC,america_share,25.4%,25.37962670041126,25.3796,right,,,1
+DXC,top_ten,,,not in report,right to hand over,no figure,not found: The provided pages give DXC’s fiscal 2026 total revenue but do not state the combined percentage attributable to its ten largest clients.,3
+DXC,attrition,,,not in report,right to hand over,no figure,not found: The provided pages do not report DXC’s voluntary employee attrition rate for fiscal 2026.,3
+DXC,goodwill_share,4.1%,4.08844065166796,4.08844,right,,,2
+Infosys,growth_now,4.6%,4.570213207449292,4.57021,right,,,1
+Infosys,growth_before,3.9%,3.8519556082318718,3.85196,right,,,2
+Infosys,revenue,"USD 20,158 million",20158.0,20158,right,,,1
+Infosys,op_margin_now,20.3%,20.3,20.2649,right,,,1
+Infosys,op_margin_before,21.1%,21.1,21.1184,right,,,1
+Infosys,net_margin,16.5%,16.5,16.45;16.45,right,,,1
+Infosys,cash_margin,20.0%,20.03670999107054,20.0367,right,,,1
+Infosys,debt,,,0,"handed over, answer was there",no figure,f1 = 0 is not printed on page 3,3
+Infosys,debt_to_equity,,,0,"handed over, answer was there",no figure,f1 = 0 is not printed on page 2,3
+Infosys,interest_cover,86.91 times,86.91489361702128,86.9149,right,,,1
+Infosys,current_ratio,1.98 times,1.9782451051486585,1.97825,right,,,1
+Infosys,america_share,56.1%,56.076991765056064,56.077,right,,,1
+Infosys,top_ten,20.5%,20.5,20.5,right,,,1
+Infosys,attrition,,,not in report,right to hand over,no figure,not found: The provided pages do not report Infosys’s voluntary employee attrition rate for fiscal 2026.,3
+Infosys,goodwill_share,7.8%,7.770886537759941,7.77089,right,,,3
+Wipro,growth_now,4.2%,4.172896210192656,3.96864,wrong,,,1
+Wipro,growth_before,-0.8%,-0.7825663767076529,-0.748549,right,the quote for 890916 is not on the page word for word,,2
+Wipro,revenue,"INR 928,093 million",928093.0,926240,right,,,1
+Wipro,op_margin_now,16.3%,16.3,16.3296,right,,,1
+Wipro,op_margin_before,17.0%,16.98,16.9799,right,,,1
+Wipro,net_margin,14.3%,14.293287418394494,14.3219;14.3219,right,,,2
+Wipro,cash_margin,16.1%,16.088473892163822,16.1207,right,,,1
+Wipro,debt,"INR 167,874 million",167874.0,167874,right,,,1
+Wipro,debt_to_equity,0.19 times,0.18907348653022885,0.189073,right,,,2
+Wipro,interest_cover,10.38 times,10.376003292858613,10.376,right,the quote for 151251 is not on the page word for word,,1
+Wipro,current_ratio,2.05 times,2.0493264423458455,2.04933,right,,,1
+Wipro,america_share,60.0%,60.0,60;59.7238;62.0409;62.4,right,,,1
+Wipro,top_ten,23.7%,23.7,not in report,wrong,,,1
+Wipro,attrition,,,not in report,right to hand over,no figure,not found: The provided pages do not state Wipro’s voluntary employee attrition rate for fiscal 2026.,3
+Wipro,goodwill_share,,,27.2958,"handed over, answer was there",no figure,"not found: The pages provide Wipro’s goodwill but do not provide total assets at the end of fiscal 2026, so the percentage cannot be calculated.",3

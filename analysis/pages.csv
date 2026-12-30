@@ -1,0 +1,2790 @@
+context_id,company_name,report_year
+finqa_train_ctx_897,Analog Devices,2009
+finqa_train_ctx_191,"Abiomed, Inc.",2012
+finqa_train_ctx_1877,American Airlines Group,2018
+finqa_train_ctx_1842,Intel,2013
+finqa_train_ctx_653,Entergy,2008
+finqa_train_ctx_1950,Citigroup,2010
+finqa_train_ctx_245,American Tower,2012
+finqa_train_ctx_762,General Mills,2019
+finqa_train_ctx_1260,Interpublic Group of Companies (The),2009
+finqa_train_ctx_915,Cadence Design Systems,2018
+finqa_train_ctx_484,General Mills,2008
+finqa_train_ctx_450,PNC Financial Services,2012
+finqa_train_ctx_1760,American Airlines Group,2015
+finqa_train_ctx_675,Entergy,2008
+finqa_train_ctx_1085,Goldman Sachs,2014
+finqa_train_ctx_1726,American Airlines Group,2014
+finqa_train_ctx_470,Skyworks Solutions,2011
+finqa_train_ctx_480,WestRock Company,2018
+finqa_train_ctx_2082,Kraft Heinz,2017
+finqa_train_ctx_1071,JPMorgan Chase,2010
+finqa_train_ctx_1441,3M,2015
+finqa_train_ctx_1281,Goldman Sachs,2014
+finqa_train_ctx_1288,JPMorgan Chase,2003
+finqa_train_ctx_99,Mid-America Apartment Communities,2018
+finqa_train_ctx_518,Huntington Ingalls Industries,2018
+finqa_train_ctx_447,State Street Corporation,2008
+finqa_train_ctx_229,Masco,2017
+finqa_train_ctx_1812,Tractor Supply,2017
+finqa_train_ctx_410,CDW,2013
+finqa_train_ctx_727,Fidelity National Information Services,2016
+finqa_train_ctx_1597,Allegion,2016
+finqa_train_ctx_32,Duke Realty Corporation,2016
+finqa_train_ctx_487,Fortune Brands Home & Security,2017
+finqa_train_ctx_1164,Booking Holdings,2015
+finqa_train_ctx_1607,State Street Corporation,2012
+finqa_train_ctx_1811,"Everest Re Group, Ltd.",2012
+finqa_train_ctx_739,Union Pacific Corporation,2014
+finqa_train_ctx_299,Analog Devices,2016
+finqa_train_ctx_711,WestRock Company,2019
+finqa_train_ctx_1499,Huntington Ingalls Industries,2011
+finqa_train_ctx_974,JPMorgan Chase,2003
+finqa_train_ctx_991,JPMorgan Chase,2012
+finqa_train_ctx_1893,Goldman Sachs,2016
+finqa_train_ctx_824,Lilly (Eli),2008
+finqa_train_ctx_1991,Ansys,2012
+finqa_train_ctx_1006,JPMorgan Chase,2018
+finqa_train_ctx_1257,Interpublic Group of Companies (The),2012
+finqa_train_ctx_2072,Welltower,2017
+finqa_train_ctx_2030,Visa Inc.,2008
+finqa_train_ctx_1821,"Under Armour, Inc.",2011
+finqa_train_ctx_1210,Lockheed Martin,2013
+finqa_train_ctx_635,Entergy,2009
+finqa_train_ctx_218,"Advance Auto Parts, Inc.",2006
+finqa_train_ctx_1920,A. O. Smith,2007
+finqa_train_ctx_1619,PNC Financial Services,2013
+finqa_train_ctx_58,Union Pacific Corporation,2016
+finqa_train_ctx_1092,Goldman Sachs,2013
+finqa_train_ctx_80,"Under Armour, Inc.",2016
+finqa_train_ctx_1157,Mastercard,2010
+finqa_train_ctx_1341,PNC Financial Services,2014
+finqa_train_ctx_1757,Hologic,2011
+finqa_train_ctx_519,Zimmer Biomet,2008
+finqa_train_ctx_1714,Apple Inc.,2013
+finqa_train_ctx_1000,JPMorgan Chase,2016
+finqa_train_ctx_1720,Ralph Lauren Corporation,2011
+finqa_train_ctx_327,"Illumina, Inc.",2006
+finqa_train_ctx_1819,Citigroup,2008
+finqa_train_ctx_268,American Tower,2005
+finqa_train_ctx_434,"Discovery, Inc.",2013
+finqa_train_ctx_2078,WestRock Company,2018
+finqa_train_ctx_73,Lockheed Martin,2012
+finqa_train_ctx_1503,ONEOK,2008
+finqa_train_ctx_646,Entergy,2004
+finqa_train_ctx_1402,CDW,2014
+finqa_train_ctx_510,Duke Realty Corporation,2008
+finqa_train_ctx_1,Huntington Ingalls Industries,2013
+finqa_train_ctx_722,Federal Realty,2009
+finqa_train_ctx_1971,Howmet Aerospace,2015
+finqa_train_ctx_560,CME Group,2012
+finqa_train_ctx_1882,American Water Works,2012
+finqa_train_ctx_1476,Air Products,2019
+finqa_train_ctx_521,Howmet Aerospace,2016
+finqa_train_ctx_878,E*TRADE Financial Corporation,2013
+finqa_train_ctx_1421,Ball Corporation,2006
+finqa_train_ctx_616,Entergy,2016
+finqa_train_ctx_1177,Morgan Stanley,2013
+finqa_train_ctx_1787,AES Corporation,2011
+finqa_train_ctx_661,Entergy,2016
+finqa_train_ctx_1265,Skyworks Solutions,2008
+finqa_train_ctx_1863,State Street Corporation,2007
+finqa_train_ctx_1515,Motorola Solutions,2008
+finqa_train_ctx_1738,American Airlines Group,2015
+finqa_train_ctx_2041,Vornado Realty Trust,2003
+finqa_train_ctx_475,Intel,2018
+finqa_train_ctx_1717,CDW,2015
+finqa_train_ctx_1754,Aptiv,2015
+finqa_train_ctx_1620,Skyworks Solutions,2012
+finqa_train_ctx_226,Lockheed Martin,2012
+finqa_train_ctx_478,Citigroup,2008
+finqa_train_ctx_949,Applied Materials,2018
+finqa_train_ctx_1847,Cadence Design Systems,2012
+finqa_train_ctx_1718,American Airlines Group,2014
+finqa_train_ctx_1120,PPG Industries,2008
+finqa_train_ctx_2006,Lockheed Martin,2012
+finqa_train_ctx_925,Global Payments,2007
+finqa_train_ctx_1554,Republic Services,2013
+finqa_train_ctx_1794,AES Corporation,2017
+finqa_train_ctx_1100,State Street Corporation,2013
+finqa_train_ctx_234,PNC Financial Services,2011
+finqa_train_ctx_700,Analog Devices,2019
+finqa_train_ctx_148,PPG Industries,2013
+finqa_train_ctx_266,American Tower,2005
+finqa_train_ctx_1659,Humana,2018
+finqa_train_ctx_1666,CME Group,2012
+finqa_train_ctx_1089,JPMorgan Chase,2009
+finqa_train_ctx_884,Analog Devices,2009
+finqa_train_ctx_1372,Packaging Corporation of America,2004
+finqa_train_ctx_1446,Interpublic Group of Companies (The),2018
+finqa_train_ctx_817,Humana,2016
+finqa_train_ctx_690,Aon,2014
+finqa_train_ctx_602,Entergy,2016
+finqa_train_ctx_2081,Zimmer Biomet,2007
+finqa_train_ctx_483,Lockheed Martin,2016
+finqa_train_ctx_60,Citigroup,2009
+finqa_train_ctx_1107,Interpublic Group of Companies (The),2014
+finqa_train_ctx_1381,Snap-on,2013
+finqa_train_ctx_1014,Kimco Realty,2010
+finqa_train_ctx_315,3M,2007
+finqa_train_ctx_1390,"Discovery, Inc.",2013
+finqa_train_ctx_1753,Hartford (The),2012
+finqa_train_ctx_1348,"Everest Re Group, Ltd.",2017
+finqa_train_ctx_1970,Howmet Aerospace,2016
+finqa_train_ctx_1383,"Everest Re Group, Ltd.",2010
+finqa_train_ctx_1059,JPMorgan Chase,2016
+finqa_train_ctx_1602,Lockheed Martin,2016
+finqa_train_ctx_1668,Republic Services,2008
+finqa_train_ctx_590,Edwards Lifesciences,2016
+finqa_train_ctx_959,Welltower,2016
+finqa_train_ctx_2014,Lockheed Martin,2018
+finqa_train_ctx_143,Devon Energy,2004
+finqa_train_ctx_1205,BlackRock,2013
+finqa_train_ctx_1307,Goldman Sachs,2013
+finqa_train_ctx_770,Interpublic Group of Companies (The),2007
+finqa_train_ctx_671,Entergy,2011
+finqa_train_ctx_523,Humana,2015
+finqa_train_ctx_603,Entergy,2016
+finqa_train_ctx_1631,State Street Corporation,2013
+finqa_train_ctx_169,Caterpillar Inc.,2017
+finqa_train_ctx_2037,Visa Inc.,2016
+finqa_train_ctx_2054,Celanese,2009
+finqa_train_ctx_691,Schlumberger,2011
+finqa_train_ctx_1017,Kimco Realty,2010
+finqa_train_ctx_449,Aon,2010
+finqa_train_ctx_151,Duke Realty Corporation,2010
+finqa_train_ctx_667,Entergy,2008
+finqa_train_ctx_1906,Goldman Sachs,2017
+finqa_train_ctx_855,T-Mobile US,2018
+finqa_train_ctx_2049,Lockheed Martin,2013
+finqa_train_ctx_1414,Ball Corporation,2007
+finqa_train_ctx_2042,Vornado Realty Trust,2010
+finqa_train_ctx_1118,Duke Realty Corporation,2002
+finqa_train_ctx_1585,Chubb Limited,2008
+finqa_train_ctx_1512,E*TRADE Financial Corporation,2007
+finqa_train_ctx_726,Fidelity National Information Services,2016
+finqa_train_ctx_1777,Ralph Lauren Corporation,2010
+finqa_train_ctx_1361,"Under Armour, Inc.",2017
+finqa_train_ctx_375,Lockheed Martin,2016
+finqa_train_ctx_844,A. O. Smith,2010
+finqa_train_ctx_94,Fidelity National Information Services,2017
+finqa_train_ctx_1357,Union Pacific Corporation,2012
+finqa_train_ctx_453,PNC Financial Services,2009
+finqa_train_ctx_1612,United Parcel Service,2015
+finqa_train_ctx_835,CME Group,2017
+finqa_train_ctx_1289,JPMorgan Chase,2007
+finqa_train_ctx_1744,Royal Caribbean Group,2018
+finqa_train_ctx_252,American Tower,2003
+finqa_train_ctx_1965,Intel,2016
+finqa_train_ctx_69,Union Pacific Corporation,2010
+finqa_train_ctx_2068,Regeneron,2010
+finqa_train_ctx_1053,BlackRock,2015
+finqa_train_ctx_815,Aon,2010
+finqa_train_ctx_473,Fidelity National Information Services,2012
+finqa_train_ctx_1778,Huntington Ingalls Industries,2011
+finqa_train_ctx_816,Entergy,2013
+finqa_train_ctx_1582,Royal Caribbean Group,2014
+finqa_train_ctx_359,Union Pacific Corporation,2014
+finqa_train_ctx_1953,O'Reilly Auto Parts,2009
+finqa_train_ctx_283,American Tower,2010
+finqa_train_ctx_1235,Hartford (The),2004
+finqa_train_ctx_1432,Entergy,2011
+finqa_train_ctx_1005,JPMorgan Chase,2018
+finqa_train_ctx_2062,State Street Corporation,2011
+finqa_train_ctx_1791,AES Corporation,2011
+finqa_train_ctx_617,Entergy,2004
+finqa_train_ctx_65,Global Payments,2016
+finqa_train_ctx_335,General Mills,2019
+finqa_train_ctx_426,Citigroup,2009
+finqa_train_ctx_1027,Global Payments,2017
+finqa_train_ctx_1531,Global Payments,2016
+finqa_train_ctx_1732,MarketAxess,2009
+finqa_train_ctx_1859,"Everest Re Group, Ltd.",2006
+finqa_train_ctx_421,Union Pacific Corporation,2009
+finqa_train_ctx_1058,American Water Works,2014
+finqa_train_ctx_1454,American Tower,2006
+finqa_train_ctx_98,American Tower,2010
+finqa_train_ctx_969,Interpublic Group of Companies (The),2017
+finqa_train_ctx_659,Entergy,2008
+finqa_train_ctx_931,"Everest Re Group, Ltd.",2017
+finqa_train_ctx_1784,Vertex Pharmaceuticals,2006
+finqa_train_ctx_1266,Becton Dickinson,2016
+finqa_train_ctx_962,Marathon Oil,2012
+finqa_train_ctx_2017,Ventas,2006
+finqa_train_ctx_804,Hologic,2006
+finqa_train_ctx_1533,Zimmer Biomet,2008
+finqa_train_ctx_756,State Street Corporation,2006
+finqa_train_ctx_665,Entergy,2011
+finqa_train_ctx_1968,PNC Financial Services,2011
+finqa_train_ctx_1814,3M,2007
+finqa_train_ctx_436,Apple Inc.,2011
+finqa_train_ctx_36,Aon,2018
+finqa_train_ctx_784,Centene Corporation,2005
+finqa_train_ctx_1734,Apple Inc.,2008
+finqa_train_ctx_795,International Paper,2009
+finqa_train_ctx_611,Entergy,2016
+finqa_train_ctx_1133,Marathon Oil,2009
+finqa_train_ctx_1534,PNC Financial Services,2007
+finqa_train_ctx_1994,Global Payments,2015
+finqa_train_ctx_1940,EOG Resources,2017
+finqa_train_ctx_182,Global Payments,2017
+finqa_train_ctx_412,Celanese,2005
+finqa_train_ctx_2065,Marriott International,2018
+finqa_train_ctx_1519,Vornado Realty Trust,2006
+finqa_train_ctx_1029,Devon Energy,2010
+finqa_train_ctx_1823,American Water Works,2015
+finqa_train_ctx_1758,Hartford (The),2008
+finqa_train_ctx_933,Packaging Corporation of America,2011
+finqa_train_ctx_1465,Motorola Solutions,2006
+finqa_train_ctx_2093,Conagra Brands,2007
+finqa_train_ctx_960,Welltower,2017
+finqa_train_ctx_1834,EOG Resources,2016
+finqa_train_ctx_306,CME Group,2010
+finqa_train_ctx_1832,Air Products,2019
+finqa_train_ctx_1724,Apple Inc.,2008
+finqa_train_ctx_1008,Marathon Oil,2012
+finqa_train_ctx_209,T. Rowe Price,2009
+finqa_train_ctx_529,Zimmer Biomet,2008
+finqa_train_ctx_1172,Morgan Stanley,2012
+finqa_train_ctx_2035,Visa Inc.,2013
+finqa_train_ctx_536,Devon Energy,2014
+finqa_train_ctx_1481,Citigroup,2015
+finqa_train_ctx_965,Interpublic Group of Companies (The),2013
+finqa_train_ctx_1573,Cadence Design Systems,2016
+finqa_train_ctx_230,AES Corporation,2002
+finqa_train_ctx_1707,CDW,2017
+finqa_train_ctx_1751,American Airlines Group,2014
+finqa_train_ctx_1605,Walmart,2018
+finqa_train_ctx_1074,Goldman Sachs,2012
+finqa_train_ctx_892,Air Products,2019
+finqa_train_ctx_1275,Global Payments,2008
+finqa_train_ctx_1428,Entergy,2004
+finqa_train_ctx_1677,Synopsys,2012
+finqa_train_ctx_309,Apple Inc.,2018
+finqa_train_ctx_801,HollyFrontier Corporation,2017
+finqa_train_ctx_342,American Water Works,2018
+finqa_train_ctx_2067,Humana,2007
+finqa_train_ctx_507,State Street Corporation,2007
+finqa_train_ctx_1114,Motorola Solutions,2009
+finqa_train_ctx_723,Federal Realty,2010
+finqa_train_ctx_1699,Celanese,2016
+finqa_train_ctx_1362,"Under Armour, Inc.",2011
+finqa_train_ctx_806,Hologic,2008
+finqa_train_ctx_588,Edwards Lifesciences,2013
+finqa_train_ctx_1683,Entergy,2016
+finqa_train_ctx_1710,American Airlines Group,2015
+finqa_train_ctx_343,Global Payments,2018
+finqa_train_ctx_2024,Visa Inc.,2008
+finqa_train_ctx_1687,PNC Financial Services,2013
+finqa_train_ctx_488,"Everest Re Group, Ltd.",2013
+finqa_train_ctx_1113,Motorola Solutions,2009
+finqa_train_ctx_894,Packaging Corporation of America,2015
+finqa_train_ctx_1317,Royal Caribbean Group,2012
+finqa_train_ctx_222,"Advance Auto Parts, Inc.",2016
+finqa_train_ctx_729,Republic Services,2014
+finqa_train_ctx_0,Vertex Pharmaceuticals,2005
+finqa_train_ctx_627,Entergy,2008
+finqa_train_ctx_1233,American Water Works,2015
+finqa_train_ctx_2016,Ventas,2007
+finqa_train_ctx_272,American Tower,2010
+finqa_train_ctx_1068,JPMorgan Chase,2013
+finqa_train_ctx_1398,Ralph Lauren Corporation,2014
+finqa_train_ctx_1206,State Street Corporation,2009
+finqa_train_ctx_1617,Citigroup,2009
+finqa_train_ctx_1106,Interpublic Group of Companies (The),2013
+finqa_train_ctx_407,General Mills,2018
+finqa_train_ctx_808,Hologic,2007
+finqa_train_ctx_710,Celanese,2014
+finqa_train_ctx_2064,Kellanova,2012
+finqa_train_ctx_1333,O'Reilly Auto Parts,2006
+finqa_train_ctx_581,Entergy,2007
+finqa_train_ctx_334,Entergy,2017
+finqa_train_ctx_1052,BlackRock,2014
+finqa_train_ctx_1418,Lockheed Martin,2005
+finqa_train_ctx_547,Howmet Aerospace,2018
+finqa_train_ctx_1466,"Nike, Inc.",2014
+finqa_train_ctx_228,Lockheed Martin,2015
+finqa_train_ctx_1365,Lockheed Martin,2006
+finqa_train_ctx_1175,Morgan Stanley,2013
+finqa_train_ctx_862,Marathon Oil,2014
+finqa_train_ctx_1451,American Tower,2007
+finqa_train_ctx_748,Marathon Oil,2006
+finqa_train_ctx_1836,American Water Works,2014
+finqa_train_ctx_1850,Ansys,2008
+finqa_train_ctx_506,State Street Corporation,2008
+finqa_train_ctx_701,Marathon Oil,2003
+finqa_train_ctx_1066,JPMorgan Chase,2014
+finqa_train_ctx_1387,Global Payments,2013
+finqa_train_ctx_705,Hartford (The),2016
+finqa_train_ctx_1121,Goldman Sachs,2013
+finqa_train_ctx_1127,Goldman Sachs,2013
+finqa_train_ctx_11,Aon,2015
+finqa_train_ctx_1491,Philip Morris International,2017
+finqa_train_ctx_1651,Global Payments,2007
+finqa_train_ctx_1594,General Mills,2018
+finqa_train_ctx_435,Apple Inc.,2012
+finqa_train_ctx_474,Huntington Ingalls Industries,2011
+finqa_train_ctx_326,"Illumina, Inc.",2006
+finqa_train_ctx_187,"Abiomed, Inc.",2009
+finqa_train_ctx_1928,Kinder Morgan,2016
+finqa_train_ctx_304,Huntington Ingalls Industries,2018
+finqa_train_ctx_505,Chubb Limited,2009
+finqa_train_ctx_649,Entergy,2011
+finqa_train_ctx_166,AES Corporation,2001
+finqa_train_ctx_758,Chubb Limited,2008
+finqa_train_ctx_373,"Under Armour, Inc.",2016
+finqa_train_ctx_2045,Vornado Realty Trust,2011
+finqa_train_ctx_1763,Valero Energy,2012
+finqa_train_ctx_269,American Tower,2002
+finqa_train_ctx_285,American Tower,2012
+finqa_train_ctx_1984,PNC Financial Services,2013
+finqa_train_ctx_1146,Masco,2018
+finqa_train_ctx_850,Ecolab,2017
+finqa_train_ctx_307,Apple Inc.,2016
+finqa_train_ctx_352,International Paper,2014
+finqa_train_ctx_745,Republic Services,2013
+finqa_train_ctx_1416,Ball Corporation,2007
+finqa_train_ctx_1279,Aon,2007
+finqa_train_ctx_1152,Mastercard,2009
+finqa_train_ctx_514,Duke Realty Corporation,2002
+finqa_train_ctx_135,Apple Inc.,2012
+finqa_train_ctx_1297,Loews Corporation,2007
+finqa_train_ctx_485,PNC Financial Services,2011
+finqa_train_ctx_1629,Republic Services,2014
+finqa_train_ctx_970,General Mills,2006
+finqa_train_ctx_1611,United Parcel Service,2014
+finqa_train_ctx_1020,Celanese,2011
+finqa_train_ctx_2038,PNC Financial Services,2014
+finqa_train_ctx_353,PNC Financial Services,2016
+finqa_train_ctx_1176,Morgan Stanley,2015
+finqa_train_ctx_820,Humana,2004
+finqa_train_ctx_339,Celanese,2010
+finqa_train_ctx_830,Adobe Inc.,2011
+finqa_train_ctx_402,Global Payments,2014
+finqa_train_ctx_821,Humana,2012
+finqa_train_ctx_783,Adobe Inc.,2012
+finqa_train_ctx_1264,Skyworks Solutions,2011
+finqa_train_ctx_887,Intel,2016
+finqa_train_ctx_573,Citigroup,2015
+finqa_train_ctx_1989,Aon,2015
+finqa_train_ctx_120,Duke Realty Corporation,2012
+finqa_train_ctx_580,SL Green Realty Corp.,2013
+finqa_train_ctx_90,PPG Industries,2018
+finqa_train_ctx_129,Skyworks Solutions,2010
+finqa_train_ctx_271,American Tower,2010
+finqa_train_ctx_1524,Howmet Aerospace,2015
+finqa_train_ctx_877,PNC Financial Services,2012
+finqa_train_ctx_1785,Lockheed Martin,2010
+finqa_train_ctx_662,Entergy,2016
+finqa_train_ctx_1731,American Airlines Group,2016
+finqa_train_ctx_195,Chubb Limited,2008
+finqa_train_ctx_1036,Republic Services,2016
+finqa_train_ctx_179,Marathon Oil,2011
+finqa_train_ctx_336,Analog Devices,2009
+finqa_train_ctx_1853,Lockheed Martin,2010
+finqa_train_ctx_1973,Fidelity National Information Services,2006
+finqa_train_ctx_482,Lockheed Martin,2015
+finqa_train_ctx_1860,Hartford (The),2004
+finqa_train_ctx_1583,Royal Caribbean Group,2009
+finqa_train_ctx_180,3M,2015
+finqa_train_ctx_1189,Comcast,2015
+finqa_train_ctx_1988,General Mills,2018
+finqa_train_ctx_805,Hologic,2007
+finqa_train_ctx_261,American Tower,2007
+finqa_train_ctx_1944,Entergy,2017
+finqa_train_ctx_1942,Union Pacific Corporation,2011
+finqa_train_ctx_388,Marathon Oil,2015
+finqa_train_ctx_1050,American Water Works,2015
+finqa_train_ctx_1321,PPG Industries,2010
+finqa_train_ctx_879,PNC Financial Services,2007
+finqa_train_ctx_273,American Tower,2010
+finqa_train_ctx_183,Snap-on,2012
+finqa_train_ctx_903,PNC Financial Services,2009
+finqa_train_ctx_1322,Union Pacific Corporation,2014
+finqa_train_ctx_61,Jack Henry & Associates,2015
+finqa_train_ctx_82,BlackRock,2016
+finqa_train_ctx_1137,Marathon Oil,2009
+finqa_train_ctx_465,IQVIA,2018
+finqa_train_ctx_1843,Snap-on,2013
+finqa_train_ctx_1273,Global Payments,2009
+finqa_train_ctx_548,American Tower,2005
+finqa_train_ctx_1471,Interpublic Group of Companies (The),2014
+finqa_train_ctx_1299,Goldman Sachs,2012
+finqa_train_ctx_998,JPMorgan Chase,2016
+finqa_train_ctx_262,American Tower,2008
+finqa_train_ctx_1296,Goldman Sachs,2013
+finqa_train_ctx_332,Arista Networks,2017
+finqa_train_ctx_592,Edwards Lifesciences,2016
+finqa_train_ctx_1618,Kraft Heinz,2016
+finqa_train_ctx_1750,Apple Inc.,2010
+finqa_train_ctx_181,Adobe Inc.,2011
+finqa_train_ctx_1062,JPMorgan Chase,2017
+finqa_train_ctx_1846,Global Payments,2010
+finqa_train_ctx_1132,Marathon Oil,2008
+finqa_train_ctx_1955,American Water Works,2017
+finqa_train_ctx_1435,Royal Caribbean Group,2013
+finqa_train_ctx_371,Entergy,2017
+finqa_train_ctx_197,Republic Services,2017
+finqa_train_ctx_1878,Citigroup,2010
+finqa_train_ctx_1497,Masco,2010
+finqa_train_ctx_263,American Tower,2005
+finqa_train_ctx_1528,Air Products,2013
+finqa_train_ctx_393,LKQ Corporation,2018
+finqa_train_ctx_1608,Ball Corporation,2011
+finqa_train_ctx_1270,Global Payments,2008
+finqa_train_ctx_1987,Lockheed Martin,2017
+finqa_train_ctx_1900,Goldman Sachs,2018
+finqa_train_ctx_1477,Huntington Ingalls Industries,2018
+finqa_train_ctx_1344,LKQ Corporation,2010
+finqa_train_ctx_837,"Illumina, Inc.",2006
+finqa_train_ctx_1294,Goldman Sachs,2013
+finqa_train_ctx_460,WestRock Company,2019
+finqa_train_ctx_1742,Schlumberger,2003
+finqa_train_ctx_859,Intel,2017
+finqa_train_ctx_1226,American Water Works,2018
+finqa_train_ctx_1525,Union Pacific Corporation,2018
+finqa_train_ctx_119,3M,2007
+finqa_train_ctx_1790,AES Corporation,2011
+finqa_train_ctx_198,Republic Services,2010
+finqa_train_ctx_1081,Goldman Sachs,2014
+finqa_train_ctx_964,Interpublic Group of Companies (The),2018
+finqa_train_ctx_322,Duke Realty Corporation,2008
+finqa_train_ctx_147,Mid-America Apartment Communities,2018
+finqa_train_ctx_404,Ecolab,2016
+finqa_train_ctx_973,JPMorgan Chase,2003
+finqa_train_ctx_1249,Snap-on,2007
+finqa_train_ctx_1282,Fifth Third Bank,2008
+finqa_train_ctx_354,Republic Services,2010
+finqa_train_ctx_1200,News Corp (Class B),2016
+finqa_train_ctx_1349,Hartford (The),2004
+finqa_train_ctx_967,Interpublic Group of Companies (The),2016
+finqa_train_ctx_1320,PPG Industries,2010
+finqa_train_ctx_2077,WestRock Company,2018
+finqa_train_ctx_387,BlackRock,2009
+finqa_train_ctx_525,Lockheed Martin,2014
+finqa_train_ctx_1359,Union Pacific Corporation,2014
+finqa_train_ctx_1786,AES Corporation,2010
+finqa_train_ctx_811,Hologic,2007
+finqa_train_ctx_1259,Interpublic Group of Companies (The),2018
+finqa_train_ctx_114,T. Rowe Price,2011
+finqa_train_ctx_1983,Interpublic Group of Companies (The),2015
+finqa_train_ctx_1548,Aon,2010
+finqa_train_ctx_107,Philip Morris International,2017
+finqa_train_ctx_8,United Parcel Service,2009
+finqa_train_ctx_1581,Royal Caribbean Group,2008
+finqa_train_ctx_707,Union Pacific Corporation,2012
+finqa_train_ctx_1413,Ball Corporation,2010
+finqa_train_ctx_610,Entergy,2017
+finqa_train_ctx_540,Devon Energy,2015
+finqa_train_ctx_502,Chubb Limited,2010
+finqa_train_ctx_626,Entergy,2016
+finqa_train_ctx_693,Republic Services,2008
+finqa_train_ctx_1197,PNC Financial Services,2007
+finqa_train_ctx_888,Intel,2015
+finqa_train_ctx_1455,American Tower,2015
+finqa_train_ctx_763,International Paper,2012
+finqa_train_ctx_1523,Royal Caribbean Group,2013
+finqa_train_ctx_867,"Under Armour, Inc.",2015
+finqa_train_ctx_1117,State Street Corporation,2017
+finqa_train_ctx_695,Huntington Ingalls Industries,2011
+finqa_train_ctx_568,American Water Works,2015
+finqa_train_ctx_216,Adobe Inc.,2013
+finqa_train_ctx_743,Union Pacific Corporation,2007
+finqa_train_ctx_905,American Water Works,2018
+finqa_train_ctx_2069,Republic Services,2015
+finqa_train_ctx_1261,Interpublic Group of Companies (The),2018
+finqa_train_ctx_1795,AES Corporation,2018
+finqa_train_ctx_882,Packaging Corporation of America,2004
+finqa_train_ctx_1925,Mid-America Apartment Communities,2015
+finqa_train_ctx_1389,"Discovery, Inc.",2017
+finqa_train_ctx_112,Jack Henry & Associates,2016
+finqa_train_ctx_987,JPMorgan Chase,2010
+finqa_train_ctx_220,"Advance Auto Parts, Inc.",2013
+finqa_train_ctx_74,PPG Industries,2012
+finqa_train_ctx_52,Union Pacific Corporation,2008
+finqa_train_ctx_1993,Marathon Oil,2008
+finqa_train_ctx_1422,Teleflex,2018
+finqa_train_ctx_1913,Goldman Sachs,2016
+finqa_train_ctx_358,"Everest Re Group, Ltd.",2014
+finqa_train_ctx_818,Humana,2018
+finqa_train_ctx_1848,Tractor Supply,2018
+finqa_train_ctx_509,Zimmer Biomet,2007
+finqa_train_ctx_1740,Celanese,2017
+finqa_train_ctx_142,BlackRock,2010
+finqa_train_ctx_1351,Lilly (Eli),2008
+finqa_train_ctx_1678,Synopsys,2012
+finqa_train_ctx_76,Lockheed Martin,2014
+finqa_train_ctx_1267,Global Payments,2008
+finqa_train_ctx_1959,Air Products,2016
+finqa_train_ctx_356,International Paper,2015
+finqa_train_ctx_612,Entergy,2015
+finqa_train_ctx_578,Air Products,2019
+finqa_train_ctx_64,"Discovery, Inc.",2008
+finqa_train_ctx_619,Entergy,2009
+finqa_train_ctx_622,Entergy,2011
+finqa_train_ctx_1179,Philip Morris International,2015
+finqa_train_ctx_1391,T. Rowe Price,2009
+finqa_train_ctx_1003,JPMorgan Chase,2017
+finqa_train_ctx_1587,Chubb Limited,2010
+finqa_train_ctx_1149,Mastercard,2009
+finqa_train_ctx_2048,Vornado Realty Trust,2003
+finqa_train_ctx_1255,Interpublic Group of Companies (The),2015
+finqa_train_ctx_1924,Lockheed Martin,2016
+finqa_train_ctx_1181,AES Corporation,2001
+finqa_train_ctx_2,Lockheed Martin,2015
+finqa_train_ctx_951,Celanese,2005
+finqa_train_ctx_1514,American Tower,2004
+finqa_train_ctx_1963,Zimmer Biomet,2008
+finqa_train_ctx_97,AES Corporation,2010
+finqa_train_ctx_1280,Aon,2007
+finqa_train_ctx_1443,MarketAxess,2014
+finqa_train_ctx_290,Union Pacific Corporation,2012
+finqa_train_ctx_557,Ventas,2006
+finqa_train_ctx_1679,Synopsys,2012
+finqa_train_ctx_986,JPMorgan Chase,2010
+finqa_train_ctx_87,Snap-on,2018
+finqa_train_ctx_913,American Tower,2007
+finqa_train_ctx_1501,Aon,2013
+finqa_train_ctx_1643,Global Payments,2017
+finqa_train_ctx_1464,Motorola Solutions,2005
+finqa_train_ctx_1002,JPMorgan Chase,2017
+finqa_train_ctx_1909,Goldman Sachs,2016
+finqa_train_ctx_381,Baker Hughes,2018
+finqa_train_ctx_1572,Motorola Solutions,2018
+finqa_train_ctx_1489,NetApp,2014
+finqa_train_ctx_411,CDW,2013
+finqa_train_ctx_772,BlackRock,2016
+finqa_train_ctx_752,Entergy,2008
+finqa_train_ctx_1343,Union Pacific Corporation,2013
+finqa_train_ctx_401,S&P Global,2017
+finqa_train_ctx_792,Hartford (The),2004
+finqa_train_ctx_1211,Kellanova,2012
+finqa_train_ctx_192,"Abiomed, Inc.",2006
+finqa_train_ctx_1411,Ball Corporation,2007
+finqa_train_ctx_1712,Apple Inc.,2015
+finqa_train_ctx_1186,Chubb Limited,2009
+finqa_train_ctx_1562,Republic Services,2012
+finqa_train_ctx_104,"Under Armour, Inc.",2011
+finqa_train_ctx_2036,Visa Inc.,2013
+finqa_train_ctx_476,Intel,2017
+finqa_train_ctx_2066,Ralph Lauren Corporation,2014
+finqa_train_ctx_1159,3M,2005
+finqa_train_ctx_419,Citigroup,2010
+finqa_train_ctx_1833,Air Products,2018
+finqa_train_ctx_2050,Air Products,2016
+finqa_train_ctx_577,"Everest Re Group, Ltd.",2016
+finqa_train_ctx_1797,Apple Inc.,2012
+finqa_train_ctx_1641,Comcast,2015
+finqa_train_ctx_1350,International Paper,2014
+finqa_train_ctx_291,Union Pacific Corporation,2014
+finqa_train_ctx_618,Entergy,2002
+finqa_train_ctx_1397,Zimmer Biomet,2007
+finqa_train_ctx_2027,Visa Inc.,2008
+finqa_train_ctx_501,WestRock Company,2019
+finqa_train_ctx_2009,"Illumina, Inc.",2008
+finqa_train_ctx_1693,CDW,2015
+finqa_train_ctx_440,LKQ Corporation,2012
+finqa_train_ctx_1911,Goldman Sachs,2016
+finqa_train_ctx_1829,Dollar General,2008
+finqa_train_ctx_901,Air Products,2016
+finqa_train_ctx_54,Aon,2009
+finqa_train_ctx_1155,Mastercard,2009
+finqa_train_ctx_798,WestRock Company,2018
+finqa_train_ctx_29,Garmin,2008
+finqa_train_ctx_1596,Schlumberger,2010
+finqa_train_ctx_314,Republic Services,2010
+finqa_train_ctx_1574,Entergy,2017
+finqa_train_ctx_42,SL Green Realty Corp.,2017
+finqa_train_ctx_1912,Goldman Sachs,2018
+finqa_train_ctx_1522,Marathon Oil,2013
+finqa_train_ctx_1725,MarketAxess,2011
+finqa_train_ctx_2055,Republic Services,2016
+finqa_train_ctx_418,Citigroup,2009
+finqa_train_ctx_599,Howmet Aerospace,2015
+finqa_train_ctx_1384,Chubb Limited,2010
+finqa_train_ctx_1723,Hologic,2009
+finqa_train_ctx_1245,Apple Inc.,2007
+finqa_train_ctx_320,International Paper,2013
+finqa_train_ctx_493,ONEOK,2012
+finqa_train_ctx_579,HollyFrontier Corporation,2011
+finqa_train_ctx_539,Devon Energy,2014
+finqa_train_ctx_918,Lockheed Martin,2012
+finqa_train_ctx_113,General Mills,2014
+finqa_train_ctx_1151,Mastercard,2008
+finqa_train_ctx_1682,Entergy,2017
+finqa_train_ctx_127,AES Corporation,2016
+finqa_train_ctx_890,"Under Armour, Inc.",2016
+finqa_train_ctx_155,Motorola Solutions,2005
+finqa_train_ctx_423,Fidelity National Information Services,2016
+finqa_train_ctx_5,International Paper,2012
+finqa_train_ctx_1139,Marathon Oil,2008
+finqa_train_ctx_161,Sysco,2006
+finqa_train_ctx_175,State Street Corporation,2001
+finqa_train_ctx_1241,Apple Inc.,2007
+finqa_train_ctx_1927,Federal Realty,2004
+finqa_train_ctx_1508,Union Pacific Corporation,2006
+finqa_train_ctx_773,Jack Henry & Associates,2011
+finqa_train_ctx_282,American Tower,2012
+finqa_train_ctx_1907,Goldman Sachs,2017
+finqa_train_ctx_1494,Applied Materials,2017
+finqa_train_ctx_1807,Ecolab,2017
+finqa_train_ctx_217,Adobe Inc.,2014
+finqa_train_ctx_778,Kellanova,2013
+finqa_train_ctx_760,Celanese,2014
+finqa_train_ctx_513,Duke Realty Corporation,2002
+finqa_train_ctx_1813,CME Group,2010
+finqa_train_ctx_278,American Tower,2010
+finqa_train_ctx_1584,International Paper,2014
+finqa_train_ctx_2070,Mastercard,2008
+finqa_train_ctx_1082,Goldman Sachs,2014
+finqa_train_ctx_900,"Discovery, Inc.",2016
+finqa_train_ctx_1243,Apple Inc.,2006
+finqa_train_ctx_1134,Marathon Oil,2008
+finqa_train_ctx_1507,CME Group,2012
+finqa_train_ctx_1810,Conagra Brands,2007
+finqa_train_ctx_1675,Synopsys,2009
+finqa_train_ctx_1368,Republic Services,2018
+finqa_train_ctx_1600,Apple Inc.,2007
+finqa_train_ctx_1452,American Tower,2004
+finqa_train_ctx_194,Synopsys,2006
+finqa_train_ctx_1496,Applied Materials,2015
+finqa_train_ctx_731,Republic Services,2017
+finqa_train_ctx_257,American Tower,2008
+finqa_train_ctx_89,Emerson Electric,2018
+finqa_train_ctx_259,American Tower,2007
+finqa_train_ctx_1975,PNC Financial Services,2013
+finqa_train_ctx_275,American Tower,2012
+finqa_train_ctx_1887,American Water Works,2015
+finqa_train_ctx_1203,Apple Inc.,2007
+finqa_train_ctx_1035,LKQ Corporation,2016
+finqa_train_ctx_1936,PNC Financial Services,2018
+finqa_train_ctx_489,Citigroup,2018
+finqa_train_ctx_67,Republic Services,2010
+finqa_train_ctx_870,American Water Works,2017
+finqa_train_ctx_47,Edwards Lifesciences,2014
+finqa_train_ctx_219,"Advance Auto Parts, Inc.",2007
+finqa_train_ctx_1093,Goldman Sachs,2013
+finqa_train_ctx_1032,Union Pacific Corporation,2011
+finqa_train_ctx_378,Baker Hughes,2017
+finqa_train_ctx_1258,Interpublic Group of Companies (The),2016
+finqa_train_ctx_1486,"Abiomed, Inc.",2011
+finqa_train_ctx_741,Union Pacific Corporation,2016
+finqa_train_ctx_768,CME Group,2017
+finqa_train_ctx_532,Celanese,2007
+finqa_train_ctx_1849,Tractor Supply,2017
+finqa_train_ctx_1461,PNC Financial Services,2012
+finqa_train_ctx_223,"Advance Auto Parts, Inc.",2016
+finqa_train_ctx_1961,CME Group,2012
+finqa_train_ctx_1589,Interpublic Group of Companies (The),2016
+finqa_train_ctx_162,PNC Financial Services,2017
+finqa_train_ctx_1339,Norwegian Cruise Line Holdings,2017
+finqa_train_ctx_1493,Applied Materials,2012
+finqa_train_ctx_1553,Republic Services,2018
+finqa_train_ctx_1728,E*TRADE Financial Corporation,2015
+finqa_train_ctx_650,Entergy,2016
+finqa_train_ctx_1096,State Street Corporation,2014
+finqa_train_ctx_152,SL Green Realty Corp.,2011
+finqa_train_ctx_764,Lockheed Martin,2013
+finqa_train_ctx_325,Air Products,2016
+finqa_train_ctx_2075,WestRock Company,2019
+finqa_train_ctx_1202,"Nike, Inc.",2009
+finqa_train_ctx_628,Entergy,2009
+finqa_train_ctx_576,Howmet Aerospace,2015
+finqa_train_ctx_1287,Goldman Sachs,2012
+finqa_train_ctx_1551,Lockheed Martin,2013
+finqa_train_ctx_1883,American Water Works,2013
+finqa_train_ctx_1520,Duke Realty Corporation,2016
+finqa_train_ctx_968,Interpublic Group of Companies (The),2012
+finqa_train_ctx_921,Emerson Electric,2017
+finqa_train_ctx_1870,American Water Works,2018
+finqa_train_ctx_1298,Goldman Sachs,2012
+finqa_train_ctx_346,Texas Instruments,2017
+finqa_train_ctx_1360,State Street Corporation,2001
+finqa_train_ctx_1542,Aon,2011
+finqa_train_ctx_1694,CDW,2017
+finqa_train_ctx_1490,Philip Morris International,2015
+finqa_train_ctx_313,Garmin,2007
+finqa_train_ctx_121,Edwards Lifesciences,2016
+finqa_train_ctx_1445,Lockheed Martin,2018
+finqa_train_ctx_849,Duke Realty Corporation,2007
+finqa_train_ctx_15,Aon,2018
+finqa_train_ctx_2071,EOG Resources,2016
+finqa_train_ctx_1517,Howmet Aerospace,2016
+finqa_train_ctx_2047,Vornado Realty Trust,2007
+finqa_train_ctx_1986,PNC Financial Services,2014
+finqa_train_ctx_323,State Street Corporation,2008
+finqa_train_ctx_497,Citigroup,2018
+finqa_train_ctx_1007,CME Group,2010
+finqa_train_ctx_655,Entergy,2011
+finqa_train_ctx_1837,PNC Financial Services,2014
+finqa_train_ctx_1873,Marathon Oil,2008
+finqa_train_ctx_310,Citigroup,2008
+finqa_train_ctx_1650,"Discovery, Inc.",2018
+finqa_train_ctx_455,PNC Financial Services,2012
+finqa_train_ctx_1420,Ball Corporation,2006
+finqa_train_ctx_1075,JPMorgan Chase,2017
+finqa_train_ctx_19,Kinder Morgan,2018
+finqa_train_ctx_1779,Celanese,2010
+finqa_train_ctx_996,JPMorgan Chase,2015
+finqa_train_ctx_614,Entergy,2016
+finqa_train_ctx_1337,AES Corporation,2001
+finqa_train_ctx_433,3M,2015
+finqa_train_ctx_1437,Schlumberger,2009
+finqa_train_ctx_215,Adobe Inc.,2009
+finqa_train_ctx_1706,American Airlines Group,2015
+finqa_train_ctx_1483,CME Group,2010
+finqa_train_ctx_1796,Hartford (The),2014
+finqa_train_ctx_1526,Lockheed Martin,2016
+finqa_train_ctx_1378,Apple Inc.,2012
+finqa_train_ctx_22,AES Corporation,2003
+finqa_train_ctx_1898,Goldman Sachs,2015
+finqa_train_ctx_137,PPG Industries,2015
+finqa_train_ctx_427,Aon,2013
+finqa_train_ctx_1073,JPMorgan Chase,2013
+finqa_train_ctx_1701,Adobe Inc.,2018
+finqa_train_ctx_28,Fidelity National Information Services,2012
+finqa_train_ctx_3,HollyFrontier Corporation,2011
+finqa_train_ctx_368,Baker Hughes,2017
+finqa_train_ctx_1431,Entergy,2011
+finqa_train_ctx_479,Intel,2013
+finqa_train_ctx_1123,Morgan Stanley,2017
+finqa_train_ctx_566,Celanese,2009
+finqa_train_ctx_1472,Interpublic Group of Companies (The),2009
+finqa_train_ctx_53,Union Pacific Corporation,2009
+finqa_train_ctx_1234,Arista Networks,2015
+finqa_train_ctx_1755,American Airlines Group,2014
+finqa_train_ctx_1456,Vornado Realty Trust,2011
+finqa_train_ctx_672,Entergy,2016
+finqa_train_ctx_953,Huntington Ingalls Industries,2012
+finqa_train_ctx_1407,Ball Corporation,2010
+finqa_train_ctx_464,WestRock Company,2019
+finqa_train_ctx_1603,Regeneron,2010
+finqa_train_ctx_431,General Mills,2019
+finqa_train_ctx_550,DISH Network Corporation,2011
+finqa_train_ctx_1505,Motorola Solutions,2013
+finqa_train_ctx_1240,Apple Inc.,2005
+finqa_train_ctx_1439,Schlumberger,2009
+finqa_train_ctx_542,Devon Energy,2011
+finqa_train_ctx_1896,Goldman Sachs,2015
+finqa_train_ctx_1194,Snap-on,2013
+finqa_train_ctx_715,3M,2012
+finqa_train_ctx_1274,Global Payments,2009
+finqa_train_ctx_607,Entergy,2004
+finqa_train_ctx_679,EOG Resources,2018
+finqa_train_ctx_1124,Goldman Sachs,2012
+finqa_train_ctx_1423,Teleflex,2018
+finqa_train_ctx_2089,Packaging Corporation of America,2005
+finqa_train_ctx_1067,JPMorgan Chase,2010
+finqa_train_ctx_78,Lockheed Martin,2016
+finqa_train_ctx_1094,Goldman Sachs,2012
+finqa_train_ctx_535,Devon Energy,2015
+finqa_train_ctx_823,Humana,2007
+finqa_train_ctx_1529,Apple Inc.,2011
+finqa_train_ctx_954,International Paper,2006
+finqa_train_ctx_555,International Paper,2009
+finqa_train_ctx_669,Entergy,2004
+finqa_train_ctx_1158,Kinder Morgan,2014
+finqa_train_ctx_860,Intel,2013
+finqa_train_ctx_1161,Global Payments,2018
+finqa_train_ctx_10,CDW,2013
+finqa_train_ctx_1379,Comcast,2015
+finqa_train_ctx_1625,BlackRock,2017
+finqa_train_ctx_541,Devon Energy,2011
+finqa_train_ctx_1222,Synopsys,2006
+finqa_train_ctx_981,JPMorgan Chase,2008
+finqa_train_ctx_812,Hologic,2004
+finqa_train_ctx_1852,Analog Devices,2010
+finqa_train_ctx_1691,HollyFrontier Corporation,2018
+finqa_train_ctx_1609,Lilly (Eli),2018
+finqa_train_ctx_1835,EOG Resources,2017
+finqa_train_ctx_552,DISH Network Corporation,2015
+finqa_train_ctx_1338,Analog Devices,2010
+finqa_train_ctx_1768,Apple Inc.,2013
+finqa_train_ctx_1895,Goldman Sachs,2018
+finqa_train_ctx_1283,Goldman Sachs,2012
+finqa_train_ctx_1956,Entergy,2011
+finqa_train_ctx_696,International Paper,2007
+finqa_train_ctx_733,Lilly (Eli),2018
+finqa_train_ctx_1648,Teleflex,2017
+finqa_train_ctx_924,Loews Corporation,2009
+finqa_train_ctx_796,Huntington Ingalls Industries,2011
+finqa_train_ctx_255,American Tower,2002
+finqa_train_ctx_684,Huntington Ingalls Industries,2013
+finqa_train_ctx_720,Federal Realty,2006
+finqa_train_ctx_1185,Chubb Limited,2008
+finqa_train_ctx_822,Humana,2005
+finqa_train_ctx_787,Kimco Realty,2014
+finqa_train_ctx_641,Entergy,2003
+finqa_train_ctx_1031,Union Pacific Corporation,2006
+finqa_train_ctx_2108,Zimmer Biomet,2013
+finqa_train_ctx_1229,LKQ Corporation,2009
+finqa_train_ctx_1463,Motorola Solutions,2007
+finqa_train_ctx_178,"Everest Re Group, Ltd.",2010
+finqa_train_ctx_49,Ecolab,2017
+finqa_train_ctx_545,Huntington Ingalls Industries,2011
+finqa_train_ctx_1739,American Airlines Group,2015
+finqa_train_ctx_1999,United Parcel Service,2012
+finqa_train_ctx_300,Analog Devices,2015
+finqa_train_ctx_898,PNC Financial Services,2011
+finqa_train_ctx_1536,CME Group,2017
+finqa_train_ctx_1655,IQVIA,2016
+finqa_train_ctx_1225,Ventas,2003
+finqa_train_ctx_2031,Visa Inc.,2009
+finqa_train_ctx_995,JPMorgan Chase,2015
+finqa_train_ctx_1408,Ball Corporation,2010
+finqa_train_ctx_714,Citigroup,2008
+finqa_train_ctx_1323,Union Pacific Corporation,2017
+finqa_train_ctx_1227,Cadence Design Systems,2018
+finqa_train_ctx_1109,Interpublic Group of Companies (The),2017
+finqa_train_ctx_1345,American Water Works,2017
+finqa_train_ctx_1442,"Discovery, Inc.",2017
+finqa_train_ctx_2084,International Paper,2005
+finqa_train_ctx_171,"Everest Re Group, Ltd.",2015
+finqa_train_ctx_392,Air Products,2015
+finqa_train_ctx_1703,Adobe Inc.,2018
+finqa_train_ctx_1140,Marathon Oil,2008
+finqa_train_ctx_2087,Ralph Lauren Corporation,2016
+finqa_train_ctx_794,Fidelity National Information Services,2006
+finqa_train_ctx_1198,3M,2007
+finqa_train_ctx_631,Entergy,2008
+finqa_train_ctx_2051,Estée Lauder Companies (The),2013
+finqa_train_ctx_1945,Altria,2016
+finqa_train_ctx_1047,Citigroup,2010
+finqa_train_ctx_1224,American Water Works,2015
+finqa_train_ctx_2086,Ralph Lauren Corporation,2012
+finqa_train_ctx_930,Kinder Morgan,2010
+finqa_train_ctx_1216,Adobe Inc.,2011
+finqa_train_ctx_204,Howmet Aerospace,2015
+finqa_train_ctx_1960,Fidelity National Information Services,2010
+finqa_train_ctx_1042,LKQ Corporation,2007
+finqa_train_ctx_1598,Citigroup,2010
+finqa_train_ctx_1095,State Street Corporation,2014
+finqa_train_ctx_2011,General Mills,2019
+finqa_train_ctx_1559,Republic Services,2017
+finqa_train_ctx_1434,Entergy,2008
+finqa_train_ctx_1433,Entergy,2016
+finqa_train_ctx_1743,MarketAxess,2004
+finqa_train_ctx_439,International Paper,2015
+finqa_train_ctx_829,AES Corporation,2003
+finqa_train_ctx_1427,American Water Works,2014
+finqa_train_ctx_1879,"Everest Re Group, Ltd.",2015
+finqa_train_ctx_1748,Apple Inc.,2008
+finqa_train_ctx_1244,Apple Inc.,2004
+finqa_train_ctx_1119,PPG Industries,2006
+finqa_train_ctx_1453,American Tower,2005
+finqa_train_ctx_176,AES Corporation,2000
+finqa_train_ctx_329,Lockheed Martin,2013
+finqa_train_ctx_1364,Lockheed Martin,2010
+finqa_train_ctx_587,Air Products,2014
+finqa_train_ctx_670,Entergy,2011
+finqa_train_ctx_1918,Cadence Design Systems,2007
+finqa_train_ctx_673,Entergy,2017
+finqa_train_ctx_1291,JPMorgan Chase,2009
+finqa_train_ctx_394,JPMorgan Chase,2003
+finqa_train_ctx_1899,Goldman Sachs,2018
+finqa_train_ctx_682,EOG Resources,2018
+finqa_train_ctx_1232,E*TRADE Financial Corporation,2013
+finqa_train_ctx_1329,Union Pacific Corporation,2009
+finqa_train_ctx_232,American Tower,2005
+finqa_train_ctx_2063,Union Pacific Corporation,2015
+finqa_train_ctx_608,Entergy,2004
+finqa_train_ctx_265,American Tower,2004
+finqa_train_ctx_1394,Marathon Oil,2008
+finqa_train_ctx_173,Caterpillar Inc.,2017
+finqa_train_ctx_68,Snap-on,2007
+finqa_train_ctx_725,E*TRADE Financial Corporation,2013
+finqa_train_ctx_1061,JPMorgan Chase,2013
+finqa_train_ctx_153,Duke Realty Corporation,2009
+finqa_train_ctx_4,Apple Inc.,2012
+finqa_train_ctx_848,American Tower,2006
+finqa_train_ctx_1875,Adobe Inc.,2011
+finqa_train_ctx_281,American Tower,2012
+finqa_train_ctx_994,JPMorgan Chase,2014
+finqa_train_ctx_494,General Mills,2018
+finqa_train_ctx_1231,Becton Dickinson,2019
+finqa_train_ctx_170,"Everest Re Group, Ltd.",2014
+finqa_train_ctx_108,PNC Financial Services,2013
+finqa_train_ctx_1479,Mid-America Apartment Communities,2017
+finqa_train_ctx_250,American Tower,2006
+finqa_train_ctx_854,A. O. Smith,2016
+finqa_train_ctx_1658,Humana,2017
+finqa_train_ctx_734,Global Payments,2018
+finqa_train_ctx_902,T. Rowe Price,2008
+finqa_train_ctx_1802,American Water Works,2015
+finqa_train_ctx_63,Marathon Oil,2003
+finqa_train_ctx_1276,Global Payments,2009
+finqa_train_ctx_983,JPMorgan Chase,2009
+finqa_train_ctx_117,Edwards Lifesciences,2013
+finqa_train_ctx_417,Citigroup,2008
+finqa_train_ctx_1406,Packaging Corporation of America,2006
+finqa_train_ctx_1727,American Airlines Group,2014
+finqa_train_ctx_1156,Mastercard,2010
+finqa_train_ctx_438,WestRock Company,2018
+finqa_train_ctx_1613,United Parcel Service,2016
+finqa_train_ctx_1462,PNC Financial Services,2016
+finqa_train_ctx_574,General Mills,2006
+finqa_train_ctx_1009,Kimco Realty,2006
+finqa_train_ctx_41,SL Green Realty Corp.,2017
+finqa_train_ctx_613,Entergy,2015
+finqa_train_ctx_1141,Marathon Oil,2009
+finqa_train_ctx_1063,JPMorgan Chase,2018
+finqa_train_ctx_348,Aon,2009
+finqa_train_ctx_952,Loews Corporation,2016
+finqa_train_ctx_48,Merck & Co.,2013
+finqa_train_ctx_657,Entergy,2008
+finqa_train_ctx_1921,Hartford (The),2011
+finqa_train_ctx_172,Analog Devices,2019
+finqa_train_ctx_446,American Water Works,2018
+finqa_train_ctx_1111,Fifth Third Bank,2013
+finqa_train_ctx_328,Huntington Ingalls Industries,2012
+finqa_train_ctx_188,"Abiomed, Inc.",2008
+finqa_train_ctx_1910,Goldman Sachs,2017
+finqa_train_ctx_1308,Goldman Sachs,2013
+finqa_train_ctx_1193,Edwards Lifesciences,2016
+finqa_train_ctx_1070,JPMorgan Chase,2013
+finqa_train_ctx_1931,AES Corporation,2016
+finqa_train_ctx_415,Devon Energy,2007
+finqa_train_ctx_2091,"Under Armour, Inc.",2007
+finqa_train_ctx_258,American Tower,2006
+finqa_train_ctx_340,Global Payments,2007
+finqa_train_ctx_189,"Abiomed, Inc.",2015
+finqa_train_ctx_1568,Hartford (The),2013
+finqa_train_ctx_896,CME Group,2010
+finqa_train_ctx_1915,Entergy,2013
+finqa_train_ctx_957,Devon Energy,2017
+finqa_train_ctx_1025,Union Pacific Corporation,2008
+finqa_train_ctx_914,American Tower,2010
+finqa_train_ctx_158,Duke Realty Corporation,2009
+finqa_train_ctx_1040,Citigroup,2017
+finqa_train_ctx_1636,Aptiv,2016
+finqa_train_ctx_1148,Masco,2012
+finqa_train_ctx_1976,PNC Financial Services,2014
+finqa_train_ctx_944,Union Pacific Corporation,2013
+finqa_train_ctx_499,Citigroup,2010
+finqa_train_ctx_1996,"Everest Re Group, Ltd.",2010
+finqa_train_ctx_526,International Paper,2009
+finqa_train_ctx_1521,Marathon Oil,2008
+finqa_train_ctx_1736,American Airlines Group,2015
+finqa_train_ctx_2099,Zimmer Biomet,2004
+finqa_train_ctx_2010,Humana,2008
+finqa_train_ctx_782,Air Products,2018
+finqa_train_ctx_2094,Zimmer Biomet,2002
+finqa_train_ctx_160,Aon,2015
+finqa_train_ctx_1174,Morgan Stanley,2013
+finqa_train_ctx_365,"Everest Re Group, Ltd.",2014
+finqa_train_ctx_492,Humana,2005
+finqa_train_ctx_561,T-Mobile US,2016
+finqa_train_ctx_565,Royal Caribbean Group,2005
+finqa_train_ctx_1246,Apple Inc.,2007
+finqa_train_ctx_1561,Republic Services,2014
+finqa_train_ctx_1352,Citigroup,2008
+finqa_train_ctx_990,JPMorgan Chase,2012
+finqa_train_ctx_1904,Goldman Sachs,2015
+finqa_train_ctx_1292,JPMorgan Chase,2009
+finqa_train_ctx_1541,American Water Works,2017
+finqa_train_ctx_1897,Goldman Sachs,2017
+finqa_train_ctx_1929,Conagra Brands,2008
+finqa_train_ctx_1721,Hologic,2009
+finqa_train_ctx_563,Entergy,2002
+finqa_train_ctx_549,DISH Network Corporation,2014
+finqa_train_ctx_883,Motorola Solutions,2009
+finqa_train_ctx_2102,Zimmer Biomet,2015
+finqa_train_ctx_721,Federal Realty,2007
+finqa_train_ctx_1044,Comcast,2008
+finqa_train_ctx_1424,Royal Caribbean Group,2011
+finqa_train_ctx_420,BlackRock,2012
+finqa_train_ctx_1637,O'Reilly Auto Parts,2015
+finqa_train_ctx_1268,Conagra Brands,2007
+finqa_train_ctx_1649,"Discovery, Inc.",2012
+finqa_train_ctx_2028,Visa Inc.,2008
+finqa_train_ctx_414,Citigroup,2009
+finqa_train_ctx_1756,Apple Inc.,2010
+finqa_train_ctx_1263,Interpublic Group of Companies (The),2009
+finqa_train_ctx_1396,Marathon Oil,2008
+finqa_train_ctx_123,AES Corporation,2003
+finqa_train_ctx_1667,Adobe Inc.,2014
+finqa_train_ctx_389,Citigroup,2009
+finqa_train_ctx_397,Citigroup,2009
+finqa_train_ctx_1126,Goldman Sachs,2014
+finqa_train_ctx_77,Lockheed Martin,2015
+finqa_train_ctx_1622,SL Green Realty Corp.,2012
+finqa_train_ctx_1097,Snap-on,2012
+finqa_train_ctx_1545,Union Pacific Corporation,2014
+finqa_train_ctx_1166,Lockheed Martin,2013
+finqa_train_ctx_517,E*TRADE Financial Corporation,2007
+finqa_train_ctx_1828,Packaging Corporation of America,2001
+finqa_train_ctx_276,American Tower,2010
+finqa_train_ctx_1171,Constellation Brands,2005
+finqa_train_ctx_1037,Ecolab,2017
+finqa_train_ctx_1033,PPG Industries,2011
+finqa_train_ctx_842,Estée Lauder Companies (The),2009
+finqa_train_ctx_7,Aon,2018
+finqa_train_ctx_355,Ecolab,2016
+finqa_train_ctx_1770,Apple Inc.,2015
+finqa_train_ctx_740,Union Pacific Corporation,2015
+finqa_train_ctx_2097,Zimmer Biomet,2004
+finqa_train_ctx_253,American Tower,2006
+finqa_train_ctx_1392,Fortune Brands Home & Security,2017
+finqa_train_ctx_633,Entergy,2013
+finqa_train_ctx_2000,United Parcel Service,2013
+finqa_train_ctx_1665,Global Payments,2016
+finqa_train_ctx_658,Entergy,2008
+finqa_train_ctx_1769,Apple Inc.,2014
+finqa_train_ctx_70,Citigroup,2009
+finqa_train_ctx_1509,American Water Works,2018
+finqa_train_ctx_1051,BlackRock,2016
+finqa_train_ctx_644,Entergy,2004
+finqa_train_ctx_582,CME Group,2017
+finqa_train_ctx_1663,Motorola Solutions,2008
+finqa_train_ctx_1034,Apple Inc.,2004
+finqa_train_ctx_1555,Republic Services,2012
+finqa_train_ctx_746,American Water Works,2018
+finqa_train_ctx_287,"Under Armour, Inc.",2016
+finqa_train_ctx_295,State Street Corporation,2001
+finqa_train_ctx_556,Lockheed Martin,2016
+finqa_train_ctx_1049,Lockheed Martin,2002
+finqa_train_ctx_668,Entergy,2004
+finqa_train_ctx_1447,DISH Network Corporation,2014
+finqa_train_ctx_985,JPMorgan Chase,2010
+finqa_train_ctx_2002,United Parcel Service,2007
+finqa_train_ctx_1242,Apple Inc.,2007
+finqa_train_ctx_1303,Goldman Sachs,2013
+finqa_train_ctx_311,Air Products,2016
+finqa_train_ctx_1079,Goldman Sachs,2012
+finqa_train_ctx_2096,Zimmer Biomet,2003
+finqa_train_ctx_716,"Under Armour, Inc.",2011
+finqa_train_ctx_1101,State Street Corporation,2013
+finqa_train_ctx_1162,Booking Holdings,2017
+finqa_train_ctx_530,Marathon Oil,2007
+finqa_train_ctx_1385,"Discovery, Inc.",2011
+finqa_train_ctx_1827,Packaging Corporation of America,2001
+finqa_train_ctx_1220,Lockheed Martin,2018
+finqa_train_ctx_528,American Water Works,2017
+finqa_train_ctx_20,Lockheed Martin,2007
+finqa_train_ctx_771,Fidelity National Information Services,2010
+finqa_train_ctx_2074,WestRock Company,2019
+finqa_train_ctx_1104,Interpublic Group of Companies (The),2015
+finqa_train_ctx_1872,"Advance Auto Parts, Inc.",2011
+finqa_train_ctx_201,American Tower,2008
+finqa_train_ctx_2095,Zimmer Biomet,2002
+finqa_train_ctx_1330,JPMorgan Chase,2005
+finqa_train_ctx_1705,Apple Inc.,2013
+finqa_train_ctx_1947,Entergy,2017
+finqa_train_ctx_96,Marathon Oil,2011
+finqa_train_ctx_1780,"Everest Re Group, Ltd.",2006
+finqa_train_ctx_632,Entergy,2015
+finqa_train_ctx_1382,Dominion Energy,2002
+finqa_train_ctx_1761,American Airlines Group,2015
+finqa_train_ctx_196,Republic Services,2016
+finqa_train_ctx_1110,Interpublic Group of Companies (The),2016
+finqa_train_ctx_515,Union Pacific Corporation,2008
+finqa_train_ctx_845,Kinder Morgan,2014
+finqa_train_ctx_1654,Ventas,2007
+finqa_train_ctx_1857,Royal Caribbean Group,2009
+finqa_train_ctx_516,Union Pacific Corporation,2011
+finqa_train_ctx_101,Aon,2011
+finqa_train_ctx_1239,Apple Inc.,2006
+finqa_train_ctx_2088,AES Corporation,2001
+finqa_train_ctx_838,Citigroup,2009
+finqa_train_ctx_150,S&P Global,2018
+finqa_train_ctx_227,Lockheed Martin,2013
+finqa_train_ctx_1549,American Tower,2014
+finqa_train_ctx_1610,United Parcel Service,2013
+finqa_train_ctx_1571,Royal Caribbean Group,2012
+finqa_train_ctx_1980,American Tower,2008
+finqa_train_ctx_251,American Tower,2007
+finqa_train_ctx_846,Kinder Morgan,2016
+finqa_train_ctx_214,Adobe Inc.,2014
+finqa_train_ctx_941,Lockheed Martin,2017
+finqa_train_ctx_648,Entergy,2016
+finqa_train_ctx_570,Marathon Oil,2014
+finqa_train_ctx_224,Lockheed Martin,2012
+finqa_train_ctx_1403,Citigroup,2018
+finqa_train_ctx_38,Altria,2017
+finqa_train_ctx_861,AES Corporation,2003
+finqa_train_ctx_451,Dollar General,2006
+finqa_train_ctx_363,Union Pacific Corporation,2010
+finqa_train_ctx_185,BlackRock,2008
+finqa_train_ctx_424,Citigroup,2018
+finqa_train_ctx_1336,Analog Devices,2010
+finqa_train_ctx_71,Union Pacific Corporation,2010
+finqa_train_ctx_1709,Celanese,2017
+finqa_train_ctx_1500,Aon,2011
+finqa_train_ctx_1488,Vornado Realty Trust,2010
+finqa_train_ctx_6,Entergy,2017
+finqa_train_ctx_256,American Tower,2007
+finqa_train_ctx_775,Duke Realty Corporation,2004
+finqa_train_ctx_225,Lockheed Martin,2013
+finqa_train_ctx_1010,Kimco Realty,2009
+finqa_train_ctx_1136,Marathon Oil,2009
+finqa_train_ctx_984,JPMorgan Chase,2009
+finqa_train_ctx_750,Dollar General,2008
+finqa_train_ctx_1316,PPG Industries,2011
+finqa_train_ctx_1478,E*TRADE Financial Corporation,2007
+finqa_train_ctx_564,Entergy,2004
+finqa_train_ctx_1826,International Paper,2015
+finqa_train_ctx_681,EOG Resources,2018
+finqa_train_ctx_213,Adobe Inc.,2013
+finqa_train_ctx_2023,Vertex Pharmaceuticals,2006
+finqa_train_ctx_1326,Union Pacific Corporation,2012
+finqa_train_ctx_1888,American Water Works,2017
+finqa_train_ctx_645,Entergy,2011
+finqa_train_ctx_1547,Adobe Inc.,2003
+finqa_train_ctx_636,Entergy,2016
+finqa_train_ctx_814,Host Hotels & Resorts,2017
+finqa_train_ctx_1105,Interpublic Group of Companies (The),2018
+finqa_train_ctx_1286,SL Green Realty Corp.,2009
+finqa_train_ctx_912,3M,2007
+finqa_train_ctx_1841,Motorola Solutions,2016
+finqa_train_ctx_211,Adobe Inc.,2014
+finqa_train_ctx_1567,Allegion,2017
+finqa_train_ctx_958,Loews Corporation,2008
+finqa_train_ctx_558,Citigroup,2010
+finqa_train_ctx_1143,Marathon Oil,2018
+finqa_train_ctx_704,Hartford (The),2016
+finqa_train_ctx_766,"Under Armour, Inc.",2011
+finqa_train_ctx_1405,Packaging Corporation of America,2006
+finqa_train_ctx_1604,"Under Armour, Inc.",2015
+finqa_train_ctx_799,Aon,2009
+finqa_train_ctx_1885,State Street Corporation,2008
+finqa_train_ctx_2100,Zimmer Biomet,2004
+finqa_train_ctx_1972,International Paper,2012
+finqa_train_ctx_103,Mid-America Apartment Communities,2017
+finqa_train_ctx_45,Citigroup,2017
+finqa_train_ctx_208,Union Pacific Corporation,2017
+finqa_train_ctx_1102,Interpublic Group of Companies (The),2013
+finqa_train_ctx_1340,SL Green Realty Corp.,2010
+finqa_train_ctx_736,Cadence Design Systems,2012
+finqa_train_ctx_1711,Apple Inc.,2014
+finqa_train_ctx_462,Conagra Brands,2008
+finqa_train_ctx_1623,Intel,2018
+finqa_train_ctx_1640,O'Reilly Auto Parts,2018
+finqa_train_ctx_732,Morgan Stanley,2013
+finqa_train_ctx_975,JPMorgan Chase,2003
+finqa_train_ctx_623,Entergy,2008
+finqa_train_ctx_1685,Entergy,2008
+finqa_train_ctx_786,3M,2005
+finqa_train_ctx_367,Lockheed Martin,2015
+finqa_train_ctx_1430,Entergy,2011
+finqa_train_ctx_1168,Crown Castle,2003
+finqa_train_ctx_615,Entergy,2015
+finqa_train_ctx_1021,Jack Henry & Associates,2008
+finqa_train_ctx_1982,Interpublic Group of Companies (The),2014
+finqa_train_ctx_642,Entergy,2004
+finqa_train_ctx_1301,Goldman Sachs,2012
+finqa_train_ctx_337,Apple Inc.,2011
+finqa_train_ctx_1184,Chubb Limited,2008
+finqa_train_ctx_391,Adobe Inc.,2003
+finqa_train_ctx_999,JPMorgan Chase,2016
+finqa_train_ctx_966,Interpublic Group of Companies (The),2014
+finqa_train_ctx_168,PPG Industries,2013
+finqa_train_ctx_1129,AES Corporation,2011
+finqa_train_ctx_992,JPMorgan Chase,2012
+finqa_train_ctx_396,Apple Inc.,2007
+finqa_train_ctx_1752,SL Green Realty Corp.,2018
+finqa_train_ctx_277,American Tower,2014
+finqa_train_ctx_1502,Marathon Oil,2009
+finqa_train_ctx_1917,Expeditors International,2018
+finqa_train_ctx_1272,Global Payments,2010
+finqa_train_ctx_163,Apple Inc.,2003
+finqa_train_ctx_372,Citigroup,2015
+finqa_train_ctx_1395,Marathon Oil,2009
+finqa_train_ctx_876,Republic Services,2018
+finqa_train_ctx_1103,Interpublic Group of Companies (The),2014
+finqa_train_ctx_1195,E*TRADE Financial Corporation,2011
+finqa_train_ctx_1188,Marathon Oil,2009
+finqa_train_ctx_1580,Royal Caribbean Group,2014
+finqa_train_ctx_385,Citigroup,2008
+finqa_train_ctx_403,Huntington Ingalls Industries,2017
+finqa_train_ctx_1054,BlackRock,2017
+finqa_train_ctx_979,JPMorgan Chase,2007
+finqa_train_ctx_1142,Marathon Oil,2008
+finqa_train_ctx_522,"Discovery, Inc.",2016
+finqa_train_ctx_742,Union Pacific Corporation,2017
+finqa_train_ctx_2001,United Parcel Service,2009
+finqa_train_ctx_1201,News Corp (Class B),2019
+finqa_train_ctx_629,Entergy,2008
+finqa_train_ctx_828,ONEOK,2007
+finqa_train_ctx_12,American Airlines Group,2017
+finqa_train_ctx_254,American Tower,2007
+finqa_train_ctx_955,International Paper,2007
+finqa_train_ctx_780,Ralph Lauren Corporation,2008
+finqa_train_ctx_664,Entergy,2011
+finqa_train_ctx_1346,Aon,2015
+finqa_train_ctx_1543,Zimmer Biomet,2008
+finqa_train_ctx_1621,SL Green Realty Corp.,2012
+finqa_train_ctx_1979,American Water Works,2018
+finqa_train_ctx_2101,Zimmer Biomet,2015
+finqa_train_ctx_853,State Street Corporation,2011
+finqa_train_ctx_899,Union Pacific Corporation,2009
+finqa_train_ctx_988,JPMorgan Chase,2010
+finqa_train_ctx_1315,PPG Industries,2016
+finqa_train_ctx_56,Ansys,2008
+finqa_train_ctx_2073,International Paper,2005
+finqa_train_ctx_1566,Interpublic Group of Companies (The),2012
+finqa_train_ctx_609,Entergy,2008
+finqa_train_ctx_982,JPMorgan Chase,2008
+finqa_train_ctx_145,Constellation Brands,2010
+finqa_train_ctx_1869,American Water Works,2018
+finqa_train_ctx_330,Lockheed Martin,2014
+finqa_train_ctx_605,Entergy,2004
+finqa_train_ctx_738,Union Pacific Corporation,2013
+finqa_train_ctx_1218,Allegion,2017
+finqa_train_ctx_873,Union Pacific Corporation,2013
+finqa_train_ctx_856,Skyworks Solutions,2007
+finqa_train_ctx_963,Marathon Oil,2011
+finqa_train_ctx_109,PNC Financial Services,2014
+finqa_train_ctx_1356,Union Pacific Corporation,2010
+finqa_train_ctx_386,PNC Financial Services,2009
+finqa_train_ctx_1388,Marathon Oil,2012
+finqa_train_ctx_1091,Goldman Sachs,2012
+finqa_train_ctx_2039,Kraft Heinz,2018
+finqa_train_ctx_1713,Apple Inc.,2008
+finqa_train_ctx_839,"Everest Re Group, Ltd.",2013
+finqa_train_ctx_413,Celanese,2014
+finqa_train_ctx_1825,International Paper,2018
+finqa_train_ctx_35,ONEOK,2007
+finqa_train_ctx_1293,JPMorgan Chase,2009
+finqa_train_ctx_893,Union Pacific Corporation,2014
+finqa_train_ctx_1966,E*TRADE Financial Corporation,2012
+finqa_train_ctx_1237,Snap-on,2012
+finqa_train_ctx_553,DISH Network Corporation,2014
+finqa_train_ctx_1469,Hologic,2008
+finqa_train_ctx_911,Lockheed Martin,2014
+finqa_train_ctx_1839,American Water Works,2015
+finqa_train_ctx_685,Huntington Ingalls Industries,2014
+finqa_train_ctx_1355,Cadence Design Systems,2006
+finqa_train_ctx_2003,United Parcel Service,2015
+finqa_train_ctx_1112,Comcast,2004
+finqa_train_ctx_1606,State Street Corporation,2013
+finqa_train_ctx_1484,Royal Caribbean Group,2016
+finqa_train_ctx_1886,Allegion,2016
+finqa_train_ctx_1467,MarketAxess,2005
+finqa_train_ctx_16,CME Group,2012
+finqa_train_ctx_1664,Fidelity National Information Services,2012
+finqa_train_ctx_2061,PNC Financial Services,2015
+finqa_train_ctx_1941,EOG Resources,2016
+finqa_train_ctx_1735,American Airlines Group,2014
+finqa_train_ctx_946,Applied Materials,2012
+finqa_train_ctx_571,American Water Works,2015
+finqa_train_ctx_1937,PNC Financial Services,2018
+finqa_train_ctx_1891,Goldman Sachs,2018
+finqa_train_ctx_948,Applied Materials,2017
+finqa_train_ctx_1165,Union Pacific Corporation,2009
+finqa_train_ctx_246,American Tower,2002
+finqa_train_ctx_1223,Tractor Supply,2017
+finqa_train_ctx_1084,PPG Industries,2005
+finqa_train_ctx_747,International Paper,2012
+finqa_train_ctx_689,PPG Industries,2006
+finqa_train_ctx_1628,IQVIA,2016
+finqa_train_ctx_1669,Lockheed Martin,2017
+finqa_train_ctx_249,American Tower,2004
+finqa_train_ctx_1001,JPMorgan Chase,2017
+finqa_train_ctx_1304,Goldman Sachs,2012
+finqa_train_ctx_84,Air Products,2017
+finqa_train_ctx_134,Apple Inc.,2011
+finqa_train_ctx_1914,Goldman Sachs,2018
+finqa_train_ctx_1765,Valero Energy,2015
+finqa_train_ctx_751,Lilly (Eli),2008
+finqa_train_ctx_231,Entergy,2008
+finqa_train_ctx_425,PNC Financial Services,2013
+finqa_train_ctx_891,Air Products,2014
+finqa_train_ctx_881,International Paper,2006
+finqa_train_ctx_1363,Lockheed Martin,2010
+finqa_train_ctx_1729,Aptiv,2015
+finqa_train_ctx_1393,Intel,2013
+finqa_train_ctx_369,PNC Financial Services,2013
+finqa_train_ctx_800,Aon,2010
+finqa_train_ctx_1492,Applied Materials,2014
+finqa_train_ctx_46,Citigroup,2018
+finqa_train_ctx_443,AES Corporation,2002
+finqa_train_ctx_1995,Motorola Solutions,2007
+finqa_train_ctx_1314,PPG Industries,2016
+finqa_train_ctx_660,Entergy,2017
+finqa_train_ctx_267,American Tower,2004
+finqa_train_ctx_1024,Apple Inc.,2002
+finqa_train_ctx_321,Lockheed Martin,2018
+finqa_train_ctx_1160,Air Products,2013
+finqa_train_ctx_1045,State Street Corporation,2001
+finqa_train_ctx_841,International Paper,2009
+finqa_train_ctx_872,AES Corporation,2001
+finqa_train_ctx_865,Packaging Corporation of America,2006
+finqa_train_ctx_1253,JPMorgan Chase,2008
+finqa_train_ctx_1026,Global Payments,2016
+finqa_train_ctx_1056,Masco,2010
+finqa_train_ctx_210,Adobe Inc.,2013
+finqa_train_ctx_939,E*TRADE Financial Corporation,2011
+finqa_train_ctx_93,Celanese,2006
+finqa_train_ctx_875,Union Pacific Corporation,2006
+finqa_train_ctx_1215,Philip Morris International,2017
+finqa_train_ctx_1182,SL Green Realty Corp.,2002
+finqa_train_ctx_922,Loews Corporation,2009
+finqa_train_ctx_728,Fidelity National Information Services,2017
+finqa_train_ctx_1088,JPMorgan Chase,2008
+finqa_train_ctx_1495,Applied Materials,2016
+finqa_train_ctx_1057,Union Pacific Corporation,2012
+finqa_train_ctx_184,Snap-on,2013
+finqa_train_ctx_1820,Citigroup,2008
+finqa_train_ctx_717,Marriott International,2005
+finqa_train_ctx_1782,Marathon Oil,2009
+finqa_train_ctx_1090,Goldman Sachs,2012
+finqa_train_ctx_1221,State Street Corporation,2008
+finqa_train_ctx_1247,Apple Inc.,2007
+finqa_train_ctx_1695,CDW,2015
+finqa_train_ctx_1209,Lockheed Martin,2014
+finqa_train_ctx_567,Marriott International,2010
+finqa_train_ctx_303,Snap-on,2012
+finqa_train_ctx_520,Howmet Aerospace,2016
+finqa_train_ctx_17,Becton Dickinson,2017
+finqa_train_ctx_719,Federal Realty,2011
+finqa_train_ctx_190,"Abiomed, Inc.",2015
+finqa_train_ctx_1039,Citigroup,2016
+finqa_train_ctx_1824,Aon,2009
+finqa_train_ctx_18,International Paper,2018
+finqa_train_ctx_680,EOG Resources,2017
+finqa_train_ctx_1919,A. O. Smith,2016
+finqa_train_ctx_1586,Chubb Limited,2009
+finqa_train_ctx_620,Entergy,2004
+finqa_train_ctx_1593,Host Hotels & Resorts,2018
+finqa_train_ctx_1150,Mastercard,2008
+finqa_train_ctx_111,SL Green Realty Corp.,2010
+finqa_train_ctx_583,Air Products,2013
+finqa_train_ctx_1022,Kimco Realty,2009
+finqa_train_ctx_156,Jack Henry & Associates,2016
+finqa_train_ctx_942,American Airlines Group,2017
+finqa_train_ctx_1737,American Airlines Group,2015
+finqa_train_ctx_1138,Marathon Oil,2018
+finqa_train_ctx_1038,Air Products,2018
+finqa_train_ctx_544,Centene Corporation,2003
+finqa_train_ctx_1948,BlackRock,2013
+finqa_train_ctx_1468,"Nike, Inc.",2015
+finqa_train_ctx_663,Entergy,2011
+finqa_train_ctx_666,Entergy,2008
+finqa_train_ctx_2076,WestRock Company,2019
+finqa_train_ctx_1538,PNC Financial Services,2011
+finqa_train_ctx_1069,JPMorgan Chase,2010
+finqa_train_ctx_1601,PNC Financial Services,2012
+finqa_train_ctx_1250,Interpublic Group of Companies (The),2003
+finqa_train_ctx_490,Citigroup,2009
+finqa_train_ctx_406,3M,2007
+finqa_train_ctx_697,"Illumina, Inc.",2008
+finqa_train_ctx_647,Entergy,2016
+finqa_train_ctx_1871,Chubb Limited,2010
+finqa_train_ctx_1799,Celanese,2005
+finqa_train_ctx_1967,Packaging Corporation of America,2009
+finqa_train_ctx_296,PNC Financial Services,2015
+finqa_train_ctx_1981,Interpublic Group of Companies (The),2013
+finqa_train_ctx_1087,JPMorgan Chase,2003
+finqa_train_ctx_652,Entergy,2008
+finqa_train_ctx_1128,Goldman Sachs,2012
+finqa_train_ctx_1460,Kellanova,2013
+finqa_train_ctx_1741,"Illumina, Inc.",2018
+finqa_train_ctx_445,Ralph Lauren Corporation,2018
+finqa_train_ctx_279,American Tower,2012
+finqa_train_ctx_1630,State Street Corporation,2006
+finqa_train_ctx_1969,PNC Financial Services,2014
+finqa_train_ctx_698,Apple Inc.,2005
+finqa_train_ctx_917,Lockheed Martin,2007
+finqa_train_ctx_601,Entergy,2011
+finqa_train_ctx_1077,JPMorgan Chase,2008
+finqa_train_ctx_366,Applied Materials,2015
+finqa_train_ctx_919,Humana,2013
+finqa_train_ctx_1977,PNC Financial Services,2012
+finqa_train_ctx_606,Entergy,2008
+finqa_train_ctx_1212,Intel,2013
+finqa_train_ctx_33,American Tower,2014
+finqa_train_ctx_316,Aon,2015
+finqa_train_ctx_1480,Citigroup,2016
+finqa_train_ctx_1167,International Paper,2009
+finqa_train_ctx_781,Ralph Lauren Corporation,2009
+finqa_train_ctx_1952,PNC Financial Services,2013
+finqa_train_ctx_238,Entergy,2017
+finqa_train_ctx_1305,Aon,2007
+finqa_train_ctx_1375,Apple Inc.,2002
+finqa_train_ctx_1030,Adobe Inc.,1999
+finqa_train_ctx_1789,AES Corporation,2011
+finqa_train_ctx_1599,PNC Financial Services,2012
+finqa_train_ctx_110,AES Corporation,2017
+finqa_train_ctx_858,Zimmer Biomet,2007
+finqa_train_ctx_1997,United Parcel Service,2014
+finqa_train_ctx_383,Baker Hughes,2018
+finqa_train_ctx_1788,AES Corporation,2011
+finqa_train_ctx_831,PNC Financial Services,2015
+finqa_train_ctx_1563,Republic Services,2012
+finqa_train_ctx_1144,Marathon Oil,2008
+finqa_train_ctx_589,Edwards Lifesciences,2014
+finqa_train_ctx_1822,Apple Inc.,2005
+finqa_train_ctx_264,American Tower,2004
+finqa_train_ctx_308,Apple Inc.,2017
+finqa_train_ctx_2025,Visa Inc.,2008
+finqa_train_ctx_200,Global Payments,2017
+finqa_train_ctx_790,General Mills,2006
+finqa_train_ctx_1334,General Mills,2018
+finqa_train_ctx_1373,Ansys,2014
+finqa_train_ctx_1324,Union Pacific Corporation,2018
+finqa_train_ctx_1868,American Water Works,2018
+finqa_train_ctx_1590,Interpublic Group of Companies (The),2017
+finqa_train_ctx_1018,Kimco Realty,2014
+finqa_train_ctx_1457,Extra Space Storage,2005
+finqa_train_ctx_1487,"Abiomed, Inc.",2015
+finqa_train_ctx_683,Huntington Ingalls Industries,2012
+finqa_train_ctx_207,T-Mobile US,2017
+finqa_train_ctx_2034,Visa Inc.,2013
+finqa_train_ctx_1285,Goldman Sachs,2013
+finqa_train_ctx_1933,Republic Services,2008
+finqa_train_ctx_1153,Mastercard,2008
+finqa_train_ctx_1327,Union Pacific Corporation,2011
+finqa_train_ctx_895,Packaging Corporation of America,2013
+finqa_train_ctx_910,PNC Financial Services,2013
+finqa_train_ctx_1890,PNC Financial Services,2008
+finqa_train_ctx_236,Lockheed Martin,2007
+finqa_train_ctx_1816,CME Group,2010
+finqa_train_ctx_1023,Hologic,2005
+finqa_train_ctx_289,Union Pacific Corporation,2011
+finqa_train_ctx_1504,Celanese,2012
+finqa_train_ctx_408,Packaging Corporation of America,2015
+finqa_train_ctx_604,Entergy,2008
+finqa_train_ctx_864,Citigroup,2018
+finqa_train_ctx_978,JPMorgan Chase,2005
+finqa_train_ctx_1204,Ralph Lauren Corporation,2017
+finqa_train_ctx_676,International Paper,2005
+finqa_train_ctx_1284,Goldman Sachs,2014
+finqa_train_ctx_1575,Packaging Corporation of America,2006
+finqa_train_ctx_637,Entergy,2008
+finqa_train_ctx_498,Citigroup,2009
+finqa_train_ctx_1759,Apple Inc.,2015
+finqa_train_ctx_639,Entergy,2015
+finqa_train_ctx_1588,Packaging Corporation of America,2018
+finqa_train_ctx_27,Citigroup,2008
+finqa_train_ctx_1409,Ball Corporation,2010
+finqa_train_ctx_115,T. Rowe Price,2013
+finqa_train_ctx_1962,Becton Dickinson,2009
+finqa_train_ctx_430,Citigroup,2008
+finqa_train_ctx_241,American Water Works,2018
+finqa_train_ctx_1236,Snap-on,2012
+finqa_train_ctx_1485,Royal Caribbean Group,2017
+finqa_train_ctx_993,JPMorgan Chase,2014
+finqa_train_ctx_630,Entergy,2015
+finqa_train_ctx_699,Analog Devices,2019
+finqa_train_ctx_997,JPMorgan Chase,2015
+finqa_train_ctx_686,Huntington Ingalls Industries,2015
+finqa_train_ctx_1169,International Paper,2013
+finqa_train_ctx_240,Schlumberger,2010
+finqa_train_ctx_1934,Union Pacific Corporation,2008
+finqa_train_ctx_2019,Estée Lauder Companies (The),2014
+finqa_train_ctx_1412,Ball Corporation,2006
+finqa_train_ctx_1498,Lilly (Eli),2018
+finqa_train_ctx_500,Citigroup,2008
+finqa_train_ctx_1347,Howmet Aerospace,2018
+finqa_train_ctx_2046,Vornado Realty Trust,2012
+finqa_train_ctx_2105,Zimmer Biomet,2018
+finqa_train_ctx_1881,Republic Services,2009
+finqa_train_ctx_754,Marathon Oil,2011
+finqa_train_ctx_2007,Union Pacific Corporation,2009
+finqa_train_ctx_1278,Morgan Stanley,2017
+finqa_train_ctx_1122,Goldman Sachs,2012
+finqa_train_ctx_1535,Regeneron,2010
+finqa_train_ctx_554,Mid-America Apartment Communities,2015
+finqa_train_ctx_2079,BlackRock,2017
+finqa_train_ctx_737,Union Pacific Corporation,2012
+finqa_train_ctx_906,LKQ Corporation,2009
+finqa_train_ctx_1639,O'Reilly Auto Parts,2017
+finqa_train_ctx_1935,Global Payments,2015
+finqa_train_ctx_1228,Lockheed Martin,2012
+finqa_train_ctx_2109,Zimmer Biomet,2013
+finqa_train_ctx_193,General Mills,2017
+finqa_train_ctx_923,Loews Corporation,2010
+finqa_train_ctx_1300,SL Green Realty Corp.,2009
+finqa_train_ctx_575,Global Payments,2015
+finqa_train_ctx_718,Synopsys,2006
+finqa_train_ctx_1908,Goldman Sachs,2018
+finqa_train_ctx_774,Republic Services,2018
+finqa_train_ctx_1903,Goldman Sachs,2017
+finqa_train_ctx_1173,Morgan Stanley,2007
+finqa_train_ctx_384,Baker Hughes,2018
+finqa_train_ctx_834,American Water Works,2018
+finqa_train_ctx_1696,Ansys,2016
+finqa_train_ctx_797,Hartford (The),2013
+finqa_train_ctx_43,BlackRock,2015
+finqa_train_ctx_298,Analog Devices,2012
+finqa_train_ctx_459,Huntington Ingalls Industries,2011
+finqa_train_ctx_441,Citigroup,2009
+finqa_train_ctx_1670,Marathon Oil,2018
+finqa_train_ctx_1635,Aptiv,2013
+finqa_train_ctx_1688,PNC Financial Services,2014
+finqa_train_ctx_1438,Schlumberger,2006
+finqa_train_ctx_1730,"Illumina, Inc.",2017
+finqa_train_ctx_947,Applied Materials,2016
+finqa_train_ctx_777,Marathon Oil,2004
+finqa_train_ctx_350,Union Pacific Corporation,2012
+finqa_train_ctx_1458,AES Corporation,2003
+finqa_train_ctx_1851,Analog Devices,2011
+finqa_train_ctx_1309,Lockheed Martin,2006
+finqa_train_ctx_1686,PNC Financial Services,2012
+finqa_train_ctx_118,Jack Henry & Associates,2009
+finqa_train_ctx_2056,AES Corporation,2003
+finqa_train_ctx_1417,Ball Corporation,2006
+finqa_train_ctx_331,American Tower,2016
+finqa_train_ctx_1856,Royal Caribbean Group,2016
+finqa_train_ctx_765,American Water Works,2014
+finqa_train_ctx_538,Devon Energy,2013
+finqa_train_ctx_136,Duke Realty Corporation,2013
+finqa_train_ctx_1657,"Advance Auto Parts, Inc.",2013
+finqa_train_ctx_2083,International Paper,2006
+finqa_train_ctx_122,Air Products,2014
+finqa_train_ctx_83,Entergy,2016
+finqa_train_ctx_1708,CDW,2017
+finqa_train_ctx_1809,IQVIA,2018
+finqa_train_ctx_1115,Duke Realty Corporation,2004
+finqa_train_ctx_1440,Schlumberger,2009
+finqa_train_ctx_813,Host Hotels & Resorts,2018
+finqa_train_ctx_1638,O'Reilly Auto Parts,2016
+finqa_train_ctx_1170,Lockheed Martin,2014
+finqa_train_ctx_600,Entergy,2011
+finqa_train_ctx_1838,Union Pacific Corporation,2006
+finqa_train_ctx_1539,General Mills,2018
+finqa_train_ctx_59,Union Pacific Corporation,2017
+finqa_train_ctx_149,PPG Industries,2018
+finqa_train_ctx_1183,Chubb Limited,2008
+finqa_train_ctx_788,Air Products,2015
+finqa_train_ctx_274,American Tower,2014
+finqa_train_ctx_284,American Tower,2010
+finqa_train_ctx_2013,Lockheed Martin,2012
+finqa_train_ctx_1513,Emerson Electric,2017
+finqa_train_ctx_157,PPG Industries,2018
+finqa_train_ctx_1187,Chubb Limited,2010
+finqa_train_ctx_1530,Ralph Lauren Corporation,2015
+finqa_train_ctx_398,Citigroup,2008
+finqa_train_ctx_1230,Royal Caribbean Group,2006
+finqa_train_ctx_1804,Cadence Design Systems,2007
+finqa_train_ctx_527,Union Pacific Corporation,2006
+finqa_train_ctx_293,SL Green Realty Corp.,2010
+finqa_train_ctx_1444,Howmet Aerospace,2015
+finqa_train_ctx_1627,Citigroup,2010
+finqa_train_ctx_102,General Mills,2006
+finqa_train_ctx_1219,Allegion,2018
+finqa_train_ctx_826,"Illumina, Inc.",2003
+finqa_train_ctx_1715,Apple Inc.,2014
+finqa_train_ctx_126,Apple Inc.,2003
+finqa_train_ctx_2012,Lockheed Martin,2013
+finqa_train_ctx_106,Fidelity National Information Services,2007
+finqa_train_ctx_1647,Teleflex,2015
+finqa_train_ctx_1930,American Tower,2015
+finqa_train_ctx_205,Marathon Oil,2014
+finqa_train_ctx_457,"Under Armour, Inc.",2018
+finqa_train_ctx_977,JPMorgan Chase,2004
+finqa_train_ctx_989,JPMorgan Chase,2012
+finqa_train_ctx_1653,Sysco,2011
+finqa_train_ctx_1840,Garmin,2006
+finqa_train_ctx_1767,Valero Energy,2017
+finqa_train_ctx_2103,Zimmer Biomet,2018
+finqa_train_ctx_1656,"Advance Auto Parts, Inc.",2016
+finqa_train_ctx_2004,United Parcel Service,2017
+finqa_train_ctx_1080,Morgan Stanley,2017
+finqa_train_ctx_1078,PPG Industries,2005
+finqa_train_ctx_713,Republic Services,2009
+finqa_train_ctx_1689,PNC Financial Services,2012
+finqa_train_ctx_802,Hologic,2008
+finqa_train_ctx_1426,American Water Works,2015
+finqa_train_ctx_1125,PPG Industries,2006
+finqa_train_ctx_141,Air Products,2013
+finqa_train_ctx_1894,Goldman Sachs,2017
+finqa_train_ctx_1746,Apple Inc.,2010
+finqa_train_ctx_380,Baker Hughes,2018
+finqa_train_ctx_1328,Union Pacific Corporation,2010
+finqa_train_ctx_1700,Apple Inc.,2013
+finqa_train_ctx_694,Marathon Oil,2012
+finqa_train_ctx_164,PPG Industries,2012
+finqa_train_ctx_1377,"Under Armour, Inc.",2017
+finqa_train_ctx_165,Masco,2013
+finqa_train_ctx_26,Edwards Lifesciences,2004
+finqa_train_ctx_139,3M,2007
+finqa_train_ctx_638,Entergy,2011
+finqa_train_ctx_593,Edwards Lifesciences,2014
+finqa_train_ctx_131,Duke Realty Corporation,2012
+finqa_train_ctx_1998,United Parcel Service,2017
+finqa_train_ctx_546,Marathon Oil,2013
+finqa_train_ctx_467,Walmart,2018
+finqa_train_ctx_1632,State Street Corporation,2017
+finqa_train_ctx_832,Howmet Aerospace,2015
+finqa_train_ctx_1578,"Everest Re Group, Ltd.",2016
+finqa_train_ctx_687,Huntington Ingalls Industries,2018
+finqa_train_ctx_292,PNC Financial Services,2008
+finqa_train_ctx_1946,Howmet Aerospace,2015
+finqa_train_ctx_30,CDW,2013
+finqa_train_ctx_491,Citigroup,2010
+finqa_train_ctx_1558,Republic Services,2013
+finqa_train_ctx_2026,Visa Inc.,2008
+finqa_train_ctx_759,AES Corporation,2017
+finqa_train_ctx_1943,Union Pacific Corporation,2011
+finqa_train_ctx_950,Applied Materials,2015
+finqa_train_ctx_1544,CDW,2014
+finqa_train_ctx_533,"Everest Re Group, Ltd.",2006
+finqa_train_ctx_463,PNC Financial Services,2014
+finqa_train_ctx_1473,Hologic,2005
+finqa_train_ctx_341,International Paper,2007
+finqa_train_ctx_461,Conagra Brands,2007
+finqa_train_ctx_432,3M,2013
+finqa_train_ctx_405,Ecolab,2017
+finqa_train_ctx_2090,"Under Armour, Inc.",2005
+finqa_train_ctx_416,"Everest Re Group, Ltd.",2015
+finqa_train_ctx_437,Union Pacific Corporation,2008
+finqa_train_ctx_2107,Zimmer Biomet,2013
+finqa_train_ctx_907,"Everest Re Group, Ltd.",2018
+finqa_train_ctx_1256,Interpublic Group of Companies (The),2018
+finqa_train_ctx_1858,Valero Energy,2014
+finqa_train_ctx_57,PNC Financial Services,2017
+finqa_train_ctx_1358,Union Pacific Corporation,2013
+finqa_train_ctx_1506,PNC Financial Services,2007
+finqa_train_ctx_594,Edwards Lifesciences,2017
+finqa_train_ctx_836,Apple Inc.,2002
+finqa_train_ctx_1978,"Under Armour, Inc.",2009
+finqa_train_ctx_1510,PNC Financial Services,2009
+finqa_train_ctx_2033,Visa Inc.,2012
+finqa_train_ctx_167,PPG Industries,2012
+finqa_train_ctx_374,Union Pacific Corporation,2007
+finqa_train_ctx_512,Sysco,2006
+finqa_train_ctx_133,Duke Realty Corporation,2010
+finqa_train_ctx_1248,Apple Inc.,2006
+finqa_train_ctx_572,Marathon Oil,2015
+finqa_train_ctx_9,Huntington Ingalls Industries,2011
+finqa_train_ctx_1579,Marathon Oil,2004
+finqa_train_ctx_1990,Air Products,2015
+finqa_train_ctx_961,Packaging Corporation of America,2005
+finqa_train_ctx_297,Analog Devices,2015
+finqa_train_ctx_1083,Goldman Sachs,2013
+finqa_train_ctx_1733,Apple Inc.,2008
+finqa_train_ctx_72,Lockheed Martin,2012
+finqa_train_ctx_1108,Interpublic Group of Companies (The),2017
+finqa_train_ctx_1672,Marathon Oil,2008
+finqa_train_ctx_2080,PNC Financial Services,2011
+finqa_train_ctx_318,Howmet Aerospace,2018
+finqa_train_ctx_146,Garmin,2004
+finqa_train_ctx_1354,3M,2013
+finqa_train_ctx_857,3M,2007
+finqa_train_ctx_688,Entergy,2011
+finqa_train_ctx_1616,United Parcel Service,2007
+finqa_train_ctx_674,Entergy,2008
+finqa_train_ctx_248,American Tower,2008
+finqa_train_ctx_444,Ecolab,2015
+finqa_train_ctx_81,Entergy,2017
+finqa_train_ctx_654,Entergy,2016
+finqa_train_ctx_422,Marathon Oil,2013
+finqa_train_ctx_1662,Cadence Design Systems,2016
+finqa_train_ctx_1449,Mastercard,2018
+finqa_train_ctx_333,Arista Networks,2017
+finqa_train_ctx_1957,Analog Devices,2011
+finqa_train_ctx_1565,Republic Services,2015
+finqa_train_ctx_1550,Adobe Inc.,2012
+finqa_train_ctx_1374,"Under Armour, Inc.",2015
+finqa_train_ctx_1196,Entergy,2013
+finqa_train_ctx_1749,Apple Inc.,2013
+finqa_train_ctx_889,Huntington Ingalls Industries,2015
+finqa_train_ctx_1926,Republic Services,2009
+finqa_train_ctx_809,Hologic,2008
+finqa_train_ctx_1527,Lockheed Martin,2014
+finqa_train_ctx_14,American Tower,2008
+finqa_train_ctx_1793,AES Corporation,2012
+finqa_train_ctx_625,Entergy,2008
+finqa_train_ctx_344,Union Pacific Corporation,2010
+finqa_train_ctx_312,Union Pacific Corporation,2015
+finqa_train_ctx_1614,United Parcel Service,2017
+finqa_train_ctx_1646,Teleflex,2014
+finqa_train_ctx_744,Union Pacific Corporation,2012
+finqa_train_ctx_212,Adobe Inc.,2009
+finqa_train_ctx_1335,Huntington Ingalls Industries,2015
+finqa_train_ctx_128,Skyworks Solutions,2010
+finqa_train_ctx_1367,Entergy,2017
+finqa_train_ctx_2059,Crown Castle,2004
+finqa_train_ctx_810,Hologic,2006
+finqa_train_ctx_1884,Analog Devices,2011
+finqa_train_ctx_280,American Tower,2014
+finqa_train_ctx_50,EOG Resources,2017
+finqa_train_ctx_1450,Aptiv,2018
+finqa_train_ctx_634,Entergy,2011
+finqa_train_ctx_757,Citigroup,2018
+finqa_train_ctx_724,E*TRADE Financial Corporation,2012
+finqa_train_ctx_1404,Packaging Corporation of America,2005
+finqa_train_ctx_692,Conagra Brands,2015
+finqa_train_ctx_640,Entergy,2013
+finqa_train_ctx_1099,Intel,2016
+finqa_train_ctx_305,Fifth Third Bank,2008
+finqa_train_ctx_678,EOG Resources,2017
+finqa_train_ctx_1214,Philip Morris International,2014
+finqa_train_ctx_1319,PPG Industries,2008
+finqa_train_ctx_44,Citigroup,2016
+finqa_train_ctx_851,Republic Services,2008
+finqa_train_ctx_1556,Republic Services,2015
+finqa_train_ctx_843,State Street Corporation,2009
+finqa_train_ctx_1252,Fifth Third Bank,2013
+finqa_train_ctx_1557,Republic Services,2014
+finqa_train_ctx_1716,E*TRADE Financial Corporation,2016
+finqa_train_ctx_1634,"Illumina, Inc.",2007
+finqa_train_ctx_1306,Goldman Sachs,2012
+finqa_train_ctx_1806,Entergy,2008
+finqa_train_ctx_124,"Discovery, Inc.",2009
+finqa_train_ctx_1673,Marathon Oil,2009
+finqa_train_ctx_926,Global Payments,2013
+finqa_train_ctx_260,American Tower,2003
+finqa_train_ctx_936,CME Group,2017
+finqa_train_ctx_1262,Interpublic Group of Companies (The),2008
+finqa_train_ctx_91,PPG Industries,2018
+finqa_train_ctx_1830,Hartford (The),2013
+finqa_train_ctx_2104,Zimmer Biomet,2017
+finqa_train_ctx_1116,State Street Corporation,2017
+finqa_train_ctx_95,Fortive,2017
+finqa_train_ctx_1922,Hartford (The),2011
+finqa_train_ctx_1290,JPMorgan Chase,2007
+finqa_train_ctx_1591,International Paper,2013
+finqa_train_ctx_1013,Kimco Realty,2008
+finqa_train_ctx_31,Garmin,2008
+finqa_train_ctx_863,Marathon Oil,2012
+finqa_train_ctx_504,Conagra Brands,2010
+finqa_train_ctx_972,Jack Henry & Associates,2019
+finqa_train_ctx_1766,Valero Energy,2016
+finqa_train_ctx_471,"Everest Re Group, Ltd.",2007
+finqa_train_ctx_1060,JPMorgan Chase,2008
+finqa_train_ctx_1271,Global Payments,2008
+finqa_train_ctx_1633,Analog Devices,2007
+finqa_train_ctx_1213,PNC Financial Services,2014
+finqa_train_ctx_624,Entergy,2009
+finqa_train_ctx_1901,Goldman Sachs,2017
+finqa_train_ctx_1781,Aptiv,2016
+finqa_train_ctx_1055,Aon,2015
+finqa_train_ctx_928,Union Pacific Corporation,2008
+finqa_train_ctx_362,Union Pacific Corporation,2008
+finqa_train_ctx_791,Adobe Inc.,2003
+finqa_train_ctx_390,PNC Financial Services,2016
+finqa_train_ctx_159,Jack Henry & Associates,2017
+finqa_train_ctx_569,PNC Financial Services,2014
+finqa_train_ctx_819,Humana,2010
+finqa_train_ctx_1072,JPMorgan Chase,2012
+finqa_train_ctx_1702,Adobe Inc.,2018
+finqa_train_ctx_656,Entergy,2016
+finqa_train_ctx_1626,Citigroup,2008
+finqa_train_ctx_1552,Republic Services,2015
+finqa_train_ctx_932,3M,2007
+finqa_train_ctx_140,Air Products,2014
+finqa_train_ctx_1861,Analog Devices,2010
+finqa_train_ctx_916,Republic Services,2005
+finqa_train_ctx_1325,Union Pacific Corporation,2008
+finqa_train_ctx_1130,Howmet Aerospace,2016
+finqa_train_ctx_904,Citigroup,2018
+finqa_train_ctx_807,Hologic,2007
+finqa_train_ctx_1386,Fidelity National Information Services,2007
+finqa_train_ctx_1867,American Tower,2007
+finqa_train_ctx_586,DISH Network Corporation,2002
+finqa_train_ctx_495,Interpublic Group of Companies (The),2006
+finqa_train_ctx_2057,State Street Corporation,2009
+finqa_train_ctx_458,Republic Services,2013
+finqa_train_ctx_1719,Hologic,2011
+finqa_train_ctx_643,Entergy,2004
+finqa_train_ctx_186,"Abiomed, Inc.",2006
+finqa_train_ctx_302,Aon,2011
+finqa_train_ctx_288,Union Pacific Corporation,2009
+finqa_train_ctx_1208,"Abiomed, Inc.",2018
+finqa_train_ctx_116,Emerson Electric,2018
+finqa_train_ctx_825,International Paper,2016
+finqa_train_ctx_1163,Booking Holdings,2018
+finqa_train_ctx_144,Jack Henry & Associates,2010
+finqa_train_ctx_1516,Fidelity National Information Services,2007
+finqa_train_ctx_1661,PNC Financial Services,2007
+finqa_train_ctx_909,Entergy,2017
+finqa_train_ctx_785,Centene Corporation,2006
+finqa_train_ctx_1178,E*TRADE Financial Corporation,2007
+finqa_train_ctx_1938,BlackRock,2012
+finqa_train_ctx_486,Air Products,2016
+finqa_train_ctx_1012,Kimco Realty,2010
+finqa_train_ctx_1277,JPMorgan Chase,2010
+finqa_train_ctx_1671,Marathon Oil,2006
+finqa_train_ctx_1147,Masco,2012
+finqa_train_ctx_1131,International Paper,2005
+finqa_train_ctx_1076,JPMorgan Chase,2015
+finqa_train_ctx_761,General Mills,2018
+finqa_train_ctx_338,Visa Inc.,2012
+finqa_train_ctx_1098,Snap-on,2013
+finqa_train_ctx_1954,Comcast,2015
+finqa_train_ctx_1690,PNC Financial Services,2013
+finqa_train_ctx_1154,Mastercard,2009
+finqa_train_ctx_1540,International Paper,2014
+finqa_train_ctx_1318,Royal Caribbean Group,2010
+finqa_train_ctx_776,Air Products,2017
+finqa_train_ctx_294,Union Pacific Corporation,2009
+finqa_train_ctx_1771,Adobe Inc.,2018
+finqa_train_ctx_1747,Allegion,2015
+finqa_train_ctx_597,Citigroup,2008
+finqa_train_ctx_1745,E*TRADE Financial Corporation,2015
+finqa_train_ctx_1876,Adobe Inc.,2012
+finqa_train_ctx_1862,Marathon Oil,2006
+finqa_train_ctx_92,Union Pacific Corporation,2009
+finqa_train_ctx_537,Devon Energy,2012
+finqa_train_ctx_1419,Ball Corporation,2010
+finqa_train_ctx_868,Huntington Ingalls Industries,2012
+finqa_train_ctx_847,American Tower,2016
+finqa_train_ctx_395,3M,2005
+finqa_train_ctx_1560,Republic Services,2016
+finqa_train_ctx_1985,PNC Financial Services,2015
+finqa_train_ctx_472,Jack Henry & Associates,2011
+finqa_train_ctx_1932,Fortive,2017
+finqa_train_ctx_1331,Entergy,2017
+finqa_train_ctx_1145,Marathon Oil,2007
+finqa_train_ctx_1436,Schlumberger,2006
+finqa_train_ctx_1399,Marathon Oil,2013
+finqa_train_ctx_454,PNC Financial Services,2008
+finqa_train_ctx_1722,Hologic,2009
+finqa_train_ctx_2015,Vertex Pharmaceuticals,2005
+finqa_train_ctx_345,Intel,2018
+finqa_train_ctx_929,Global Payments,2009
+finqa_train_ctx_51,Zimmer Biomet,2009
+finqa_train_ctx_793,Union Pacific Corporation,2009
+finqa_train_ctx_247,American Tower,2005
+finqa_train_ctx_1295,SL Green Realty Corp.,2009
+finqa_train_ctx_585,Eastman Chemical Company,2006
+finqa_train_ctx_559,United Parcel Service,2005
+finqa_train_ctx_2032,Visa Inc.,2009
+finqa_train_ctx_976,3M,2012
+finqa_train_ctx_871,Hartford (The),2004
+finqa_train_ctx_1400,Marathon Oil,2015
+finqa_train_ctx_1028,3M,2005
+finqa_train_ctx_1474,Hologic,2004
+finqa_train_ctx_1353,Emerson Electric,2017
+finqa_train_ctx_237,"Alexion Pharmaceuticals, Inc.",2007
+finqa_train_ctx_1949,Motorola Solutions,2008
+finqa_train_ctx_1046,Citigroup,2009
+finqa_train_ctx_174,"Abiomed, Inc.",2008
+finqa_train_ctx_24,"Abiomed, Inc.",2003
+finqa_train_ctx_1217,Philip Morris International,2018
+finqa_train_ctx_1518,Vornado Realty Trust,2005
+finqa_train_ctx_319,Howmet Aerospace,2017
+finqa_train_ctx_1902,Goldman Sachs,2015
+finqa_train_ctx_1803,AES Corporation,2001
+finqa_train_ctx_508,Estée Lauder Companies (The),2013
+finqa_train_ctx_100,ONEOK,2008
+finqa_train_ctx_1470,Teleflex,2014
+finqa_train_ctx_2092,"Under Armour, Inc.",2011
+finqa_train_ctx_1805,Entergy,2017
+finqa_train_ctx_885,Allegion,2016
+finqa_train_ctx_1652,Global Payments,2008
+finqa_train_ctx_591,Edwards Lifesciences,2014
+finqa_train_ctx_1595,Schlumberger,2011
+finqa_train_ctx_125,PPG Industries,2018
+finqa_train_ctx_1939,Ralph Lauren Corporation,2013
+finqa_train_ctx_598,General Mills,2015
+finqa_train_ctx_651,Entergy,2017
+finqa_train_ctx_1615,United Parcel Service,2010
+finqa_train_ctx_1019,Kinder Morgan,2010
+finqa_train_ctx_324,American Water Works,2012
+finqa_train_ctx_595,Edwards Lifesciences,2004
+finqa_train_ctx_1645,Howmet Aerospace,2018
+finqa_train_ctx_1415,Ball Corporation,2007
+finqa_train_ctx_1207,PNC Financial Services,2009
+finqa_train_ctx_301,Analog Devices,2016
+finqa_train_ctx_1681,Sysco,2014
+finqa_train_ctx_221,"Advance Auto Parts, Inc.",2011
+finqa_train_ctx_753,S&P Global,2017
+finqa_train_ctx_1251,Aon,2015
+finqa_train_ctx_382,Baker Hughes,2018
+finqa_train_ctx_534,Devon Energy,2013
+finqa_train_ctx_199,American Water Works,2013
+finqa_train_ctx_852,"Advance Auto Parts, Inc.",2012
+finqa_train_ctx_466,American Tower,2012
+finqa_train_ctx_233,Host Hotels & Resorts,2007
+finqa_train_ctx_1974,Union Pacific Corporation,2016
+finqa_train_ctx_270,American Tower,2014
+finqa_train_ctx_2106,Zimmer Biomet,2013
+finqa_train_ctx_317,Howmet Aerospace,2016
+finqa_train_ctx_934,Union Pacific Corporation,2014
+finqa_train_ctx_132,Duke Realty Corporation,2009
+finqa_train_ctx_1798,Becton Dickinson,2016
+finqa_train_ctx_1135,Marathon Oil,2009
+finqa_train_ctx_1818,Huntington Ingalls Industries,2011
+finqa_train_ctx_1684,Entergy,2011
+finqa_train_ctx_55,Jack Henry & Associates,2018
+finqa_train_ctx_1369,Global Payments,2017
+finqa_train_ctx_177,"Abiomed, Inc.",2003
+finqa_train_ctx_2044,Vornado Realty Trust,2008
+finqa_train_ctx_37,BlackRock,2010
+finqa_train_ctx_1064,JPMorgan Chase,2012
+finqa_train_ctx_2018,Ventas,2007
+finqa_train_ctx_206,Aptiv,2018
+finqa_train_ctx_1429,Entergy,2004
+finqa_train_ctx_243,BlackRock,2012
+finqa_train_ctx_1302,Goldman Sachs,2014
+finqa_train_ctx_1238,Apple Inc.,2005
+finqa_train_ctx_2029,Visa Inc.,2008
+finqa_train_ctx_79,IQVIA,2016
+finqa_train_ctx_1511,International Paper,2012
+finqa_train_ctx_1425,Altria,2014
+finqa_train_ctx_596,Edwards Lifesciences,2004
+finqa_train_ctx_351,International Paper,2013
+finqa_train_ctx_511,International Paper,2007
+finqa_train_ctx_866,Analog Devices,2009
+finqa_train_ctx_940,Aptiv,2014
+finqa_train_ctx_39,Altria,2017
+finqa_train_ctx_349,"Everest Re Group, Ltd.",2012
+finqa_train_ctx_920,Devon Energy,2011
+finqa_train_ctx_364,State Street Corporation,2011
+finqa_train_ctx_2053,General Mills,2017
+finqa_train_ctx_2022,Vertex Pharmaceuticals,2006
+finqa_train_ctx_755,Fidelity National Information Services,2006
+finqa_train_ctx_1817,Becton Dickinson,2009
+finqa_train_ctx_2021,Vertex Pharmaceuticals,2006
+finqa_train_ctx_286,AmerisourceBergen Corporation,2005
+finqa_train_ctx_1866,Union Pacific Corporation,2012
+finqa_train_ctx_85,Caterpillar Inc.,2017
+finqa_train_ctx_1342,PNC Financial Services,2014
+finqa_train_ctx_1254,JPMorgan Chase,2014
+finqa_train_ctx_1086,JPMorgan Chase,2003
+finqa_train_ctx_1011,Kimco Realty,2014
+finqa_train_ctx_244,Altria,2016
+finqa_train_ctx_1537,PNC Financial Services,2013
+finqa_train_ctx_1332,Masco,2010
+finqa_train_ctx_239,Cadence Design Systems,2012
+finqa_train_ctx_562,Dollar General,2009
+finqa_train_ctx_1660,Union Pacific Corporation,2006
+finqa_train_ctx_1992,Hologic,2003
+finqa_train_ctx_1311,Eastman Chemical Company,2016
+finqa_train_ctx_88,Emerson Electric,2018
+finqa_train_ctx_66,Adobe Inc.,2003
+finqa_train_ctx_1801,Union Pacific Corporation,2013
+finqa_train_ctx_712,Ralph Lauren Corporation,2015
+finqa_train_ctx_2058,State Street Corporation,2011
+finqa_train_ctx_1065,JPMorgan Chase,2015
+finqa_train_ctx_621,Entergy,2004
+finqa_train_ctx_551,DISH Network Corporation,2008
+finqa_train_ctx_1698,Ralph Lauren Corporation,2011
+finqa_train_ctx_709,Union Pacific Corporation,2011
+finqa_train_ctx_584,Eastman Chemical Company,2006
+finqa_train_ctx_138,Duke Realty Corporation,2010
+finqa_train_ctx_2098,Zimmer Biomet,2004
+finqa_train_ctx_1831,Air Products,2013
+finqa_train_ctx_1532,Zimmer Biomet,2009
+finqa_train_ctx_827,"Illumina, Inc.",2003
+finqa_train_ctx_1199,Norwegian Cruise Line Holdings,2016
+finqa_train_ctx_980,JPMorgan Chase,2007
+finqa_train_ctx_708,Union Pacific Corporation,2012
+finqa_train_ctx_677,International Paper,2005
+finqa_train_ctx_1874,Marathon Oil,2009
+finqa_train_ctx_477,Ansys,2014
+finqa_train_ctx_1951,General Mills,2019
+finqa_train_ctx_1905,Goldman Sachs,2016
+finqa_train_ctx_833,Howmet Aerospace,2016
+finqa_train_ctx_1792,AES Corporation,2011
+finqa_train_ctx_468,A. O. Smith,2003
+finqa_train_ctx_503,Union Pacific Corporation,2012
+finqa_train_ctx_874,Republic Services,2008
+finqa_train_ctx_927,Lockheed Martin,2016
+finqa_train_ctx_1764,Valero Energy,2013
+finqa_train_ctx_1923,BlackRock,2013
+finqa_train_ctx_1815,BlackRock,2012
+finqa_train_ctx_34,E*TRADE Financial Corporation,2014
+finqa_train_ctx_105,"Under Armour, Inc.",2005
+finqa_train_ctx_360,International Paper,2013
+finqa_train_ctx_1570,Howmet Aerospace,2015
+finqa_train_ctx_1704,Hologic,2011
+finqa_train_ctx_75,Union Pacific Corporation,2013
+finqa_train_ctx_531,International Paper,2012
+finqa_train_ctx_86,Caterpillar Inc.,2018
+finqa_train_ctx_2052,Chubb Limited,2008
+finqa_train_ctx_13,Analog Devices,2011
+finqa_train_ctx_769,AES Corporation,2001
+finqa_train_ctx_1401,AES Corporation,2001
+finqa_train_ctx_1892,Goldman Sachs,2018
+finqa_train_ctx_357,Aon,2011
+finqa_train_ctx_1564,Republic Services,2014
+finqa_train_ctx_945,Applied Materials,2013
+finqa_train_ctx_448,Republic Services,2008
+finqa_train_ctx_1808,"Alexion Pharmaceuticals, Inc.",2007
+finqa_train_ctx_1592,Host Hotels & Resorts,2017
+finqa_train_ctx_1448,Visa Inc.,2019
+finqa_train_ctx_779,Union Pacific Corporation,2014
+finqa_train_ctx_1845,Republic Services,2005
+finqa_train_ctx_442,Visa Inc.,2009
+finqa_train_ctx_1482,Allegion,2017
+finqa_train_ctx_1692,CDW,2015
+finqa_train_ctx_1569,SL Green Realty Corp.,2017
+finqa_train_ctx_1410,Ball Corporation,2006
+finqa_train_ctx_1269,Conagra Brands,2007
+finqa_train_ctx_1697,Ansys,2016
+finqa_train_ctx_1048,Ecolab,2016
+finqa_train_ctx_1916,Expeditors International,2017
+finqa_train_ctx_730,Republic Services,2015
+finqa_train_ctx_524,PPG Industries,2003
+finqa_train_ctx_1844,Motorola Solutions,2007
+finqa_train_ctx_1376,Union Pacific Corporation,2012
+finqa_train_ctx_1041,General Mills,2019
+finqa_train_ctx_943,Packaging Corporation of America,2012
+finqa_train_ctx_1674,Union Pacific Corporation,2013
+finqa_train_ctx_706,Union Pacific Corporation,2013
+finqa_train_ctx_1380,Union Pacific Corporation,2008
+finqa_train_ctx_1180,Air Products,2015
+finqa_train_ctx_1854,3M,2007
+finqa_train_ctx_803,Hologic,2008
+finqa_train_ctx_971,E*TRADE Financial Corporation,2018
+finqa_train_ctx_376,Caterpillar Inc.,2017
+finqa_train_ctx_154,Duke Realty Corporation,2010
+finqa_train_ctx_1644,Howmet Aerospace,2015
+finqa_train_ctx_886,HollyFrontier Corporation,2011
+finqa_train_ctx_1004,JPMorgan Chase,2017
+finqa_train_ctx_1783,3M,2007
+finqa_train_ctx_1016,Kimco Realty,2014
+finqa_train_ctx_2043,Vornado Realty Trust,2011
+finqa_train_ctx_235,Becton Dickinson,2018
+finqa_train_ctx_703,Howmet Aerospace,2017
+finqa_train_ctx_203,3M,2005
+finqa_train_ctx_840,Ralph Lauren Corporation,2009
+finqa_train_ctx_409,Synopsys,2009
+finqa_train_ctx_543,Union Pacific Corporation,2014
+finqa_train_ctx_456,Union Pacific Corporation,2006
+finqa_train_ctx_370,Citigroup,2008
+finqa_train_ctx_1642,Global Payments,2016
+finqa_train_ctx_1889,International Paper,2009
+finqa_train_ctx_1310,Eastman Chemical Company,2007
+finqa_train_ctx_869,BlackRock,2017
+finqa_train_ctx_40,Altria,2017
+finqa_train_ctx_21,International Paper,2015
+finqa_train_ctx_1043,LKQ Corporation,2007
+finqa_train_ctx_400,Altria,2014
+finqa_train_ctx_1776,Valero Energy,2018
+finqa_train_ctx_202,Union Pacific Corporation,2015
+finqa_train_ctx_1312,Eastman Chemical Company,2018
+finqa_train_ctx_1546,LKQ Corporation,2018
+finqa_train_ctx_1366,Union Pacific Corporation,2010
+finqa_train_ctx_880,International Paper,2013
+finqa_train_ctx_702,International Paper,2007
+finqa_train_ctx_130,Baker Hughes,2018
+finqa_train_ctx_23,Comcast,2015
+finqa_train_ctx_2040,Union Pacific Corporation,2008
+finqa_train_ctx_956,International Paper,2009
+finqa_train_ctx_62,PPG Industries,2018
+finqa_train_ctx_1313,Eastman Chemical Company,2007
+finqa_train_ctx_735,Synopsys,2006
+finqa_train_ctx_379,Baker Hughes,2017
+finqa_train_ctx_767,Vertex Pharmaceuticals,2005
+finqa_train_ctx_1880,Comcast,2008
+finqa_train_ctx_2085,International Paper,2009
+finqa_train_ctx_908,International Paper,2013
+finqa_train_ctx_1015,Kimco Realty,2014
+finqa_train_ctx_1577,"Alexion Pharmaceuticals, Inc.",2016
+finqa_train_ctx_1964,Comcast,2015
+finqa_train_ctx_937,Becton Dickinson,2017
+finqa_train_ctx_1774,Valero Energy,2011
+finqa_train_ctx_1864,International Paper,2012
+finqa_train_ctx_1865,Synopsys,2003
+finqa_train_ctx_1192,Comcast,2015
+finqa_train_ctx_1624,BlackRock,2016
+finqa_train_ctx_938,"Alexion Pharmaceuticals, Inc.",2015
+finqa_train_ctx_399,Ansys,2012
+finqa_train_ctx_1370,Comcast,2008
+finqa_train_ctx_2008,Union Pacific Corporation,2010
+finqa_train_ctx_1680,Synopsys,2017
+finqa_train_ctx_1371,International Paper,2018
+finqa_train_ctx_469,Teleflex,2006
+finqa_train_ctx_1958,International Paper,2014
+finqa_train_ctx_749,Synopsys,2006
+finqa_train_ctx_1762,Valero Energy,2011
+finqa_train_ctx_1800,Union Pacific Corporation,2012
+finqa_train_ctx_2020,Vertex Pharmaceuticals,2006
+finqa_train_ctx_1191,Comcast,2015
+finqa_train_ctx_2005,Vertex Pharmaceuticals,2006
+finqa_train_ctx_361,Union Pacific Corporation,2015
+finqa_train_ctx_347,International Paper,2005
+finqa_train_ctx_25,LKQ Corporation,2010
+finqa_train_ctx_377,Baker Hughes,2017
+finqa_train_ctx_1475,Norwegian Cruise Line Holdings,2018
+finqa_train_ctx_481,BlackRock,2014
+finqa_train_ctx_789,Eastman Chemical Company,2004
+finqa_train_ctx_1772,Valero Energy,2012
+finqa_train_ctx_1459,Vertex Pharmaceuticals,2005
+finqa_train_ctx_1676,Synopsys,2013
+finqa_train_ctx_1576,LKQ Corporation,2010
+finqa_train_ctx_1855,Union Pacific Corporation,2007
+finqa_train_ctx_2060,LKQ Corporation,2018
+finqa_train_ctx_1773,Valero Energy,2011
+finqa_train_ctx_1190,Comcast,2015
+finqa_train_ctx_496,International Paper,2015
+finqa_train_ctx_935,Union Pacific Corporation,2015
+finqa_train_ctx_242,International Paper,2014
+finqa_train_ctx_1775,Valero Energy,2012
+finqa_train_ctx_452,Comcast,2015
+finqa_train_ctx_428,Comcast,2015
+finqa_train_ctx_429,Comcast,2015
+finqa_dev_ctx_138,Visa Inc.,2008
+finqa_dev_ctx_207,Citigroup,2017
+finqa_dev_ctx_252,Devon Energy,2007
+finqa_dev_ctx_83,Entergy,2011
+finqa_dev_ctx_80,Entergy,2004
+finqa_dev_ctx_159,Philip Morris International,2017
+finqa_dev_ctx_133,JPMorgan Chase,2008
+finqa_dev_ctx_164,PNC Financial Services,2013
+finqa_dev_ctx_3,CME Group,2017
+finqa_dev_ctx_50,PNC Financial Services,2013
+finqa_dev_ctx_161,Apple Inc.,2004
+finqa_dev_ctx_212,Packaging Corporation of America,2009
+finqa_dev_ctx_165,Lockheed Martin,2013
+finqa_dev_ctx_107,State Street Corporation,2011
+finqa_dev_ctx_239,Marathon Oil,2007
+finqa_dev_ctx_245,A. O. Smith,2004
+finqa_dev_ctx_112,Citigroup,2010
+finqa_dev_ctx_17,Motorola Solutions,2006
+finqa_dev_ctx_23,"Abiomed, Inc.",2006
+finqa_dev_ctx_42,Applied Materials,2013
+finqa_dev_ctx_63,Devon Energy,2014
+finqa_dev_ctx_22,S&P Global,2018
+finqa_dev_ctx_295,Zimmer Biomet,2003
+finqa_dev_ctx_30,American Tower,2005
+finqa_dev_ctx_76,Entergy,2015
+finqa_dev_ctx_150,PNC Financial Services,2009
+finqa_dev_ctx_250,Hologic,2015
+finqa_dev_ctx_204,Entergy,2017
+finqa_dev_ctx_292,Union Pacific Corporation,2008
+finqa_dev_ctx_253,AES Corporation,2016
+finqa_dev_ctx_45,E*TRADE Financial Corporation,2007
+finqa_dev_ctx_152,Masco,2012
+finqa_dev_ctx_206,Aon,2010
+finqa_dev_ctx_202,AES Corporation,2002
+finqa_dev_ctx_158,Chubb Limited,2010
+finqa_dev_ctx_109,Philip Morris International,2015
+finqa_dev_ctx_265,E*TRADE Financial Corporation,2014
+finqa_dev_ctx_296,Zimmer Biomet,2003
+finqa_dev_ctx_246,Apple Inc.,2014
+finqa_dev_ctx_78,Entergy,2003
+finqa_dev_ctx_8,Lockheed Martin,2012
+finqa_dev_ctx_66,Masco,2018
+finqa_dev_ctx_240,Sysco,2019
+finqa_dev_ctx_79,Entergy,2002
+finqa_dev_ctx_201,American Tower,2010
+finqa_dev_ctx_187,Philip Morris International,2014
+finqa_dev_ctx_74,Entergy,2002
+finqa_dev_ctx_163,Philip Morris International,2015
+finqa_dev_ctx_216,Republic Services,2016
+finqa_dev_ctx_230,Synopsys,2006
+finqa_dev_ctx_270,General Mills,2019
+finqa_dev_ctx_141,JPMorgan Chase,2018
+finqa_dev_ctx_266,State Street Corporation,2008
+finqa_dev_ctx_256,AES Corporation,2016
+finqa_dev_ctx_237,Cadence Design Systems,2012
+finqa_dev_ctx_123,Applied Materials,2014
+finqa_dev_ctx_261,Lockheed Martin,2006
+finqa_dev_ctx_155,Altria,2012
+finqa_dev_ctx_274,Goldman Sachs,2017
+finqa_dev_ctx_72,Edwards Lifesciences,2016
+finqa_dev_ctx_68,Schlumberger,2012
+finqa_dev_ctx_19,General Mills,2012
+finqa_dev_ctx_263,Philip Morris International,2017
+finqa_dev_ctx_226,International Paper,2007
+finqa_dev_ctx_275,Goldman Sachs,2017
+finqa_dev_ctx_171,Interpublic Group of Companies (The),2009
+finqa_dev_ctx_24,"Abiomed, Inc.",2009
+finqa_dev_ctx_69,International Paper,2006
+finqa_dev_ctx_195,Cadence Design Systems,2018
+finqa_dev_ctx_124,Loews Corporation,2015
+finqa_dev_ctx_98,"Illumina, Inc.",2007
+finqa_dev_ctx_52,Analog Devices,2011
+finqa_dev_ctx_108,Marathon Oil,2006
+finqa_dev_ctx_28,American Tower,2012
+finqa_dev_ctx_282,International Paper,2007
+finqa_dev_ctx_294,American Tower,2005
+finqa_dev_ctx_231,Fortune Brands Home & Security,2017
+finqa_dev_ctx_144,Motorola Solutions,2009
+finqa_dev_ctx_279,Philip Morris International,2015
+finqa_dev_ctx_182,Aon,2009
+finqa_dev_ctx_264,Cadence Design Systems,2006
+finqa_dev_ctx_27,"Alexion Pharmaceuticals, Inc.",2007
+finqa_dev_ctx_39,International Paper,2012
+finqa_dev_ctx_199,Howmet Aerospace,2017
+finqa_dev_ctx_110,Republic Services,2009
+finqa_dev_ctx_140,BlackRock,2013
+finqa_dev_ctx_235,"Advance Auto Parts, Inc.",2011
+finqa_dev_ctx_102,Hologic,2007
+finqa_dev_ctx_271,LKQ Corporation,2010
+finqa_dev_ctx_247,Apple Inc.,2008
+finqa_dev_ctx_178,Goldman Sachs,2013
+finqa_dev_ctx_175,Global Payments,2009
+finqa_dev_ctx_145,Citigroup,2008
+finqa_dev_ctx_120,Lockheed Martin,2006
+finqa_dev_ctx_211,AES Corporation,2015
+finqa_dev_ctx_31,American Tower,2005
+finqa_dev_ctx_213,"Abiomed, Inc.",2009
+finqa_dev_ctx_65,DISH Network Corporation,2013
+finqa_dev_ctx_210,Philip Morris International,2018
+finqa_dev_ctx_200,American Tower,2008
+finqa_dev_ctx_119,T. Rowe Price,2010
+finqa_dev_ctx_293,Union Pacific Corporation,2008
+finqa_dev_ctx_205,Air Products,2016
+finqa_dev_ctx_122,Intel,2013
+finqa_dev_ctx_242,Adobe Inc.,2018
+finqa_dev_ctx_139,Air Products,2019
+finqa_dev_ctx_283,Union Pacific Corporation,2015
+finqa_dev_ctx_84,Entergy,2008
+finqa_dev_ctx_172,Interpublic Group of Companies (The),2008
+finqa_dev_ctx_254,AES Corporation,2017
+finqa_dev_ctx_225,JPMorgan Chase,2005
+finqa_dev_ctx_57,BlackRock,2014
+finqa_dev_ctx_87,Entergy,2008
+finqa_dev_ctx_32,Entergy,2017
+finqa_dev_ctx_298,Zimmer Biomet,2017
+finqa_dev_ctx_258,Marathon Oil,2004
+finqa_dev_ctx_214,Aon,2014
+finqa_dev_ctx_151,Masco,2018
+finqa_dev_ctx_236,Marathon Oil,2007
+finqa_dev_ctx_73,Entergy,2017
+finqa_dev_ctx_183,Lockheed Martin,2017
+finqa_dev_ctx_179,Goldman Sachs,2012
+finqa_dev_ctx_111,Marathon Oil,2015
+finqa_dev_ctx_41,Applied Materials,2014
+finqa_dev_ctx_88,Air Products,2013
+finqa_dev_ctx_276,Hartford (The),2011
+finqa_dev_ctx_67,PNC Financial Services,2015
+finqa_dev_ctx_238,Marathon Oil,2017
+finqa_dev_ctx_54,International Paper,2005
+finqa_dev_ctx_9,Lockheed Martin,2015
+finqa_dev_ctx_190,Ball Corporation,2010
+finqa_dev_ctx_143,Interpublic Group of Companies (The),2015
+finqa_dev_ctx_121,Kraft Heinz,2016
+finqa_dev_ctx_224,Aon,2009
+finqa_dev_ctx_177,Goldman Sachs,2014
+finqa_dev_ctx_215,Republic Services,2015
+finqa_dev_ctx_269,3M,2005
+finqa_dev_ctx_12,"Under Armour, Inc.",2016
+finqa_dev_ctx_127,Intel,2013
+finqa_dev_ctx_184,ONEOK,2008
+finqa_dev_ctx_91,Federal Realty,2005
+finqa_dev_ctx_47,Constellation Brands,2006
+finqa_dev_ctx_262,Global Payments,2017
+finqa_dev_ctx_106,State Street Corporation,2009
+finqa_dev_ctx_222,BlackRock,2012
+finqa_dev_ctx_37,Huntington Ingalls Industries,2017
+finqa_dev_ctx_176,Skyworks Solutions,2006
+finqa_dev_ctx_36,Hologic,2008
+finqa_dev_ctx_243,Hologic,2010
+finqa_dev_ctx_181,PPG Industries,2011
+finqa_dev_ctx_284,BlackRock,2013
+finqa_dev_ctx_249,Valero Energy,2018
+finqa_dev_ctx_186,E*TRADE Financial Corporation,2013
+finqa_dev_ctx_193,Lockheed Martin,2005
+finqa_dev_ctx_148,Duke Realty Corporation,2002
+finqa_dev_ctx_229,"Under Armour, Inc.",2015
+finqa_dev_ctx_218,Republic Services,2015
+finqa_dev_ctx_61,PNC Financial Services,2009
+finqa_dev_ctx_33,Duke Realty Corporation,2013
+finqa_dev_ctx_280,Union Pacific Corporation,2006
+finqa_dev_ctx_29,American Tower,2004
+finqa_dev_ctx_62,Kellanova,2013
+finqa_dev_ctx_157,Morgan Stanley,2014
+finqa_dev_ctx_149,PNC Financial Services,2013
+finqa_dev_ctx_167,Lilly (Eli),2018
+finqa_dev_ctx_101,Hologic,2008
+finqa_dev_ctx_21,Duke Realty Corporation,2009
+finqa_dev_ctx_95,International Paper,2009
+finqa_dev_ctx_81,Entergy,2011
+finqa_dev_ctx_13,Apple Inc.,2003
+finqa_dev_ctx_77,Entergy,2015
+finqa_dev_ctx_198,Howmet Aerospace,2016
+finqa_dev_ctx_60,Becton Dickinson,2019
+finqa_dev_ctx_180,Union Pacific Corporation,2013
+finqa_dev_ctx_56,American Water Works,2013
+finqa_dev_ctx_128,Marathon Oil,2009
+finqa_dev_ctx_118,Air Products,2014
+finqa_dev_ctx_129,Interpublic Group of Companies (The),2015
+finqa_dev_ctx_232,Aptiv,2014
+finqa_dev_ctx_7,BlackRock,2012
+finqa_dev_ctx_71,Edwards Lifesciences,2017
+finqa_dev_ctx_113,Air Products,2018
+finqa_dev_ctx_97,PNC Financial Services,2011
+finqa_dev_ctx_35,Union Pacific Corporation,2011
+finqa_dev_ctx_55,Ansys,2013
+finqa_dev_ctx_58,Marathon Oil,2008
+finqa_dev_ctx_173,Interpublic Group of Companies (The),2008
+finqa_dev_ctx_251,Hartford (The),2008
+finqa_dev_ctx_125,Huntington Ingalls Industries,2017
+finqa_dev_ctx_259,"Everest Re Group, Ltd.",2015
+finqa_dev_ctx_174,Conagra Brands,2008
+finqa_dev_ctx_116,"Discovery, Inc.",2012
+finqa_dev_ctx_11,CME Group,2012
+finqa_dev_ctx_228,Air Products,2013
+finqa_dev_ctx_86,Entergy,2016
+finqa_dev_ctx_93,Snap-on,2012
+finqa_dev_ctx_147,Marathon Oil,2009
+finqa_dev_ctx_51,Comcast,2015
+finqa_dev_ctx_43,Lockheed Martin,2015
+finqa_dev_ctx_267,"Advance Auto Parts, Inc.",2012
+finqa_dev_ctx_220,Interpublic Group of Companies (The),2008
+finqa_dev_ctx_191,Ball Corporation,2007
+finqa_dev_ctx_297,Zimmer Biomet,2017
+finqa_dev_ctx_137,E*TRADE Financial Corporation,2011
+finqa_dev_ctx_48,Fidelity National Information Services,2007
+finqa_dev_ctx_105,Humana,2017
+finqa_dev_ctx_219,Republic Services,2017
+finqa_dev_ctx_142,Morgan Stanley,2017
+finqa_dev_ctx_156,Morgan Stanley,2014
+finqa_dev_ctx_166,PNC Financial Services,2016
+finqa_dev_ctx_278,PNC Financial Services,2018
+finqa_dev_ctx_26,Visa Inc.,2013
+finqa_dev_ctx_104,Hologic,2008
+finqa_dev_ctx_134,JPMorgan Chase,2009
+finqa_dev_ctx_15,PPG Industries,2013
+finqa_dev_ctx_82,Entergy,2008
+finqa_dev_ctx_277,Citigroup,2008
+finqa_dev_ctx_285,AES Corporation,2003
+finqa_dev_ctx_136,JPMorgan Chase,2014
+finqa_dev_ctx_196,"Nike, Inc.",2016
+finqa_dev_ctx_49,LKQ Corporation,2016
+finqa_dev_ctx_223,Vertex Pharmaceuticals,2003
+finqa_dev_ctx_281,PNC Financial Services,2011
+finqa_dev_ctx_70,Edwards Lifesciences,2016
+finqa_dev_ctx_227,United Parcel Service,2006
+finqa_dev_ctx_248,American Airlines Group,2015
+finqa_dev_ctx_64,CME Group,2010
+finqa_dev_ctx_2,Lockheed Martin,2010
+finqa_dev_ctx_234,Tractor Supply,2017
+finqa_dev_ctx_59,Union Pacific Corporation,2007
+finqa_dev_ctx_20,Caterpillar Inc.,2017
+finqa_dev_ctx_255,AES Corporation,2017
+finqa_dev_ctx_288,Huntington Ingalls Industries,2014
+finqa_dev_ctx_38,Ventas,2007
+finqa_dev_ctx_241,CenterPoint Energy,2010
+finqa_dev_ctx_162,Lockheed Martin,2015
+finqa_dev_ctx_135,JPMorgan Chase,2013
+finqa_dev_ctx_92,Union Pacific Corporation,2011
+finqa_dev_ctx_75,Entergy,2013
+finqa_dev_ctx_185,Air Products,2016
+finqa_dev_ctx_146,Marathon Oil,2011
+finqa_dev_ctx_126,International Paper,2005
+finqa_dev_ctx_286,Duke Realty Corporation,2007
+finqa_dev_ctx_192,Ball Corporation,2007
+finqa_dev_ctx_10,Air Products,2014
+finqa_dev_ctx_130,JPMorgan Chase,2007
+finqa_dev_ctx_132,JPMorgan Chase,2007
+finqa_dev_ctx_89,Huntington Ingalls Industries,2017
+finqa_dev_ctx_244,Hologic,2012
+finqa_dev_ctx_194,Entergy,2008
+finqa_dev_ctx_289,LKQ Corporation,2018
+finqa_dev_ctx_287,BlackRock,2017
+finqa_dev_ctx_197,Air Products,2019
+finqa_dev_ctx_16,Union Pacific Corporation,2009
+finqa_dev_ctx_153,Mastercard,2008
+finqa_dev_ctx_209,Vornado Realty Trust,2012
+finqa_dev_ctx_272,Goldman Sachs,2016
+finqa_dev_ctx_34,Aon,2011
+finqa_dev_ctx_18,Duke Realty Corporation,2009
+finqa_dev_ctx_6,Royal Caribbean Group,2014
+finqa_dev_ctx_170,Apple Inc.,2005
+finqa_dev_ctx_103,Hologic,2007
+finqa_dev_ctx_4,"Everest Re Group, Ltd.",2017
+finqa_dev_ctx_290,Union Pacific Corporation,2014
+finqa_dev_ctx_217,Republic Services,2017
+finqa_dev_ctx_114,News Corp (Class B),2016
+finqa_dev_ctx_154,Aon,2010
+finqa_dev_ctx_233,Tractor Supply,2018
+finqa_dev_ctx_169,"Abiomed, Inc.",2004
+finqa_dev_ctx_1,Lockheed Martin,2016
+finqa_dev_ctx_14,Jack Henry & Associates,2014
+finqa_dev_ctx_53,"Abiomed, Inc.",2007
+finqa_dev_ctx_291,Analog Devices,2011
+finqa_dev_ctx_221,Union Pacific Corporation,2014
+finqa_dev_ctx_115,Union Pacific Corporation,2008
+finqa_dev_ctx_96,American Airlines Group,2013
+finqa_dev_ctx_44,Baker Hughes,2017
+finqa_dev_ctx_273,Goldman Sachs,2016
+finqa_dev_ctx_131,JPMorgan Chase,2007
+finqa_dev_ctx_5,Air Products,2016
+finqa_dev_ctx_188,Union Pacific Corporation,2013
+finqa_dev_ctx_268,Chubb Limited,2010
+finqa_dev_ctx_46,Air Products,2013
+finqa_dev_ctx_85,Entergy,2011
+finqa_dev_ctx_168,Becton Dickinson,2018
+finqa_dev_ctx_100,ONEOK,2012
+finqa_dev_ctx_117,Philip Morris International,2018
+finqa_dev_ctx_40,Union Pacific Corporation,2015
+finqa_dev_ctx_99,AES Corporation,2001
+finqa_dev_ctx_160,Fortune Brands Home & Security,2017
+finqa_dev_ctx_90,Fidelity National Information Services,2007
+finqa_dev_ctx_260,Fortune Brands Home & Security,2017
+finqa_dev_ctx_208,Allegion,2016
+finqa_dev_ctx_94,S&P Global,2015
+finqa_dev_ctx_257,Union Pacific Corporation,2014
+finqa_dev_ctx_189,Marathon Oil,2014
+finqa_dev_ctx_25,"Under Armour, Inc.",2009
+finqa_dev_ctx_0,BlackRock,2016
+finqa_dev_ctx_203,Teleflex,2015
+finqa_test_ctx_110,Entergy,2016
+finqa_test_ctx_159,Intel,2015
+finqa_test_ctx_359,Analog Devices,2011
+finqa_test_ctx_77,Fidelity National Information Services,2010
+finqa_test_ctx_261,Masco,2017
+finqa_test_ctx_351,Sysco,2006
+finqa_test_ctx_321,AES Corporation,2010
+finqa_test_ctx_338,Goldman Sachs,2015
+finqa_test_ctx_19,Altria,2016
+finqa_test_ctx_78,Comcast,2015
+finqa_test_ctx_199,State Street Corporation,2007
+finqa_test_ctx_235,"Under Armour, Inc.",2016
+finqa_test_ctx_293,General Mills,2018
+finqa_test_ctx_13,Jack Henry & Associates,2019
+finqa_test_ctx_350,American Water Works,2014
+finqa_test_ctx_304,Marathon Oil,2011
+finqa_test_ctx_225,Royal Caribbean Group,2012
+finqa_test_ctx_118,Entergy,2017
+finqa_test_ctx_301,Adobe Inc.,2008
+finqa_test_ctx_169,JPMorgan Chase,2010
+finqa_test_ctx_281,PNC Financial Services,2012
+finqa_test_ctx_349,Fidelity National Information Services,2016
+finqa_test_ctx_250,American Tower,2016
+finqa_test_ctx_174,Marriott International,2018
+finqa_test_ctx_310,American Airlines Group,2016
+finqa_test_ctx_160,E*TRADE Financial Corporation,2007
+finqa_test_ctx_211,Global Payments,2010
+finqa_test_ctx_217,Dollar General,2005
+finqa_test_ctx_50,"Alexion Pharmaceuticals, Inc.",2016
+finqa_test_ctx_228,Union Pacific Corporation,2015
+finqa_test_ctx_294,Citigroup,2009
+finqa_test_ctx_208,Apple Inc.,2006
+finqa_test_ctx_178,JPMorgan Chase,2018
+finqa_test_ctx_155,PNC Financial Services,2012
+finqa_test_ctx_41,"Abiomed, Inc.",2008
+finqa_test_ctx_371,E*TRADE Financial Corporation,2012
+finqa_test_ctx_340,Goldman Sachs,2017
+finqa_test_ctx_315,MarketAxess,2004
+finqa_test_ctx_25,Entergy,2013
+finqa_test_ctx_302,Goldman Sachs,2013
+finqa_test_ctx_329,Fortune Brands Home & Security,2017
+finqa_test_ctx_278,Zimmer Biomet,2008
+finqa_test_ctx_132,Kellanova,2006
+finqa_test_ctx_333,Global Payments,2014
+finqa_test_ctx_149,Fidelity National Information Services,2017
+finqa_test_ctx_244,Ball Corporation,2010
+finqa_test_ctx_23,Snap-on,2018
+finqa_test_ctx_126,Fidelity National Information Services,2016
+finqa_test_ctx_279,E*TRADE Financial Corporation,2011
+finqa_test_ctx_200,State Street Corporation,2009
+finqa_test_ctx_366,"Illumina, Inc.",2008
+finqa_test_ctx_119,Entergy,2004
+finqa_test_ctx_140,Hologic,2007
+finqa_test_ctx_131,"Under Armour, Inc.",2007
+finqa_test_ctx_6,Fidelity National Information Services,2012
+finqa_test_ctx_234,Aon,2015
+finqa_test_ctx_33,CME Group,2010
+finqa_test_ctx_204,Hartford (The),2004
+finqa_test_ctx_81,CME Group,2010
+finqa_test_ctx_223,Aon,2007
+finqa_test_ctx_38,"Abiomed, Inc.",2005
+finqa_test_ctx_197,News Corp (Class B),2017
+finqa_test_ctx_370,General Mills,2017
+finqa_test_ctx_238,Philip Morris International,2017
+finqa_test_ctx_299,Humana,2014
+finqa_test_ctx_258,Vornado Realty Trust,2014
+finqa_test_ctx_362,Motorola Solutions,2014
+finqa_test_ctx_68,Marathon Oil,2008
+finqa_test_ctx_376,Chubb Limited,2010
+finqa_test_ctx_337,Goldman Sachs,2017
+finqa_test_ctx_289,Ball Corporation,2012
+finqa_test_ctx_331,Marathon Oil,2007
+finqa_test_ctx_157,American Tower,2012
+finqa_test_ctx_325,American Water Works,2012
+finqa_test_ctx_15,Snap-on,2007
+finqa_test_ctx_290,United Parcel Service,2012
+finqa_test_ctx_273,Republic Services,2018
+finqa_test_ctx_146,Marathon Oil,2004
+finqa_test_ctx_263,International Paper,2006
+finqa_test_ctx_22,Air Products,2016
+finqa_test_ctx_120,Cadence Design Systems,2018
+finqa_test_ctx_300,Cadence Design Systems,2015
+finqa_test_ctx_286,Apple Inc.,2006
+finqa_test_ctx_164,Loews Corporation,2009
+finqa_test_ctx_127,Ecolab,2016
+finqa_test_ctx_114,Entergy,2011
+finqa_test_ctx_324,American Water Works,2013
+finqa_test_ctx_3,"Discovery, Inc.",2014
+finqa_test_ctx_134,Global Payments,2013
+finqa_test_ctx_212,Global Payments,2010
+finqa_test_ctx_323,Aon,2010
+finqa_test_ctx_345,EOG Resources,2018
+finqa_test_ctx_128,CME Group,2010
+finqa_test_ctx_187,Goldman Sachs,2014
+finqa_test_ctx_26,Union Pacific Corporation,2007
+finqa_test_ctx_326,AES Corporation,2002
+finqa_test_ctx_45,Adobe Inc.,1999
+finqa_test_ctx_213,Global Payments,2008
+finqa_test_ctx_151,Marathon Oil,2013
+finqa_test_ctx_172,Citigroup,2008
+finqa_test_ctx_267,United Parcel Service,2007
+finqa_test_ctx_133,Norwegian Cruise Line Holdings,2018
+finqa_test_ctx_317,MarketAxess,2012
+finqa_test_ctx_191,PNC Financial Services,2014
+finqa_test_ctx_306,American Airlines Group,2013
+finqa_test_ctx_170,JPMorgan Chase,2010
+finqa_test_ctx_256,CME Group,2017
+finqa_test_ctx_205,Snap-on,2012
+finqa_test_ctx_34,Citigroup,2018
+finqa_test_ctx_62,American Tower,2012
+finqa_test_ctx_296,"Discovery, Inc.",2011
+finqa_test_ctx_94,Zimmer Biomet,2007
+finqa_test_ctx_274,Republic Services,2016
+finqa_test_ctx_369,Zimmer Biomet,2009
+finqa_test_ctx_107,Duke Realty Corporation,2008
+finqa_test_ctx_358,International Paper,2006
+finqa_test_ctx_185,Duke Realty Corporation,2002
+finqa_test_ctx_284,Marathon Oil,2003
+finqa_test_ctx_221,Aon,2007
+finqa_test_ctx_21,Kellanova,2013
+finqa_test_ctx_58,American Tower,2003
+finqa_test_ctx_52,American Tower,2014
+finqa_test_ctx_203,PNC Financial Services,2007
+finqa_test_ctx_269,International Paper,2006
+finqa_test_ctx_142,Host Hotels & Resorts,2018
+finqa_test_ctx_354,PNC Financial Services,2012
+finqa_test_ctx_154,Comcast,2015
+finqa_test_ctx_69,Arista Networks,2015
+finqa_test_ctx_259,Applied Materials,2013
+finqa_test_ctx_150,PNC Financial Services,2012
+finqa_test_ctx_139,Hologic,2006
+finqa_test_ctx_360,United Parcel Service,2007
+finqa_test_ctx_378,Global Payments,2018
+finqa_test_ctx_233,BlackRock,2014
+finqa_test_ctx_105,Dollar General,2010
+finqa_test_ctx_266,Dollar General,2007
+finqa_test_ctx_251,AES Corporation,2001
+finqa_test_ctx_12,SL Green Realty Corp.,2001
+finqa_test_ctx_27,Jack Henry & Associates,2017
+finqa_test_ctx_307,Celanese,2016
+finqa_test_ctx_214,Goldman Sachs,2012
+finqa_test_ctx_16,Snap-on,2007
+finqa_test_ctx_209,Interpublic Group of Companies (The),2017
+finqa_test_ctx_341,Goldman Sachs,2017
+finqa_test_ctx_115,Entergy,2008
+finqa_test_ctx_202,Lockheed Martin,2012
+finqa_test_ctx_379,Zimmer Biomet,2015
+finqa_test_ctx_71,Marathon Oil,2003
+finqa_test_ctx_257,"Abiomed, Inc.",2012
+finqa_test_ctx_224,Aon,2007
+finqa_test_ctx_287,International Paper,2006
+finqa_test_ctx_288,Visa Inc.,2014
+finqa_test_ctx_292,SL Green Realty Corp.,2011
+finqa_test_ctx_98,Lockheed Martin,2016
+finqa_test_ctx_167,JPMorgan Chase,2008
+finqa_test_ctx_332,Howmet Aerospace,2018
+finqa_test_ctx_158,Packaging Corporation of America,2013
+finqa_test_ctx_336,Goldman Sachs,2018
+finqa_test_ctx_96,State Street Corporation,2006
+finqa_test_ctx_312,Hologic,2009
+finqa_test_ctx_280,3M,2007
+finqa_test_ctx_355,Lockheed Martin,2014
+finqa_test_ctx_95,Fortune Brands Home & Security,2017
+finqa_test_ctx_32,Apple Inc.,2003
+finqa_test_ctx_161,American Tower,2007
+finqa_test_ctx_67,Interpublic Group of Companies (The),2006
+finqa_test_ctx_314,CDW,2017
+finqa_test_ctx_59,American Tower,2006
+finqa_test_ctx_89,Citigroup,2008
+finqa_test_ctx_249,Analog Devices,2019
+finqa_test_ctx_40,"Abiomed, Inc.",2007
+finqa_test_ctx_99,Devon Energy,2012
+finqa_test_ctx_117,Entergy,2016
+finqa_test_ctx_97,Motorola Solutions,2012
+finqa_test_ctx_181,Goldman Sachs,2013
+finqa_test_ctx_108,Analog Devices,2010
+finqa_test_ctx_282,3M,2013
+finqa_test_ctx_352,Marathon Oil,2006
+finqa_test_ctx_124,Comcast,2008
+finqa_test_ctx_65,AmerisourceBergen Corporation,2005
+finqa_test_ctx_246,Teleflex,2017
+finqa_test_ctx_125,Union Pacific Corporation,2018
+finqa_test_ctx_42,State Street Corporation,2009
+finqa_test_ctx_309,CDW,2015
+finqa_test_ctx_175,JPMorgan Chase,2010
+finqa_test_ctx_43,International Paper,2006
+finqa_test_ctx_242,Packaging Corporation of America,2005
+finqa_test_ctx_2,Entergy,2017
+finqa_test_ctx_230,Motorola Solutions,2007
+finqa_test_ctx_7,Applied Materials,2018
+finqa_test_ctx_268,Royal Caribbean Group,2016
+finqa_test_ctx_229,PPG Industries,2006
+finqa_test_ctx_111,Entergy,2015
+finqa_test_ctx_106,"Illumina, Inc.",2008
+finqa_test_ctx_179,JPMorgan Chase,2014
+finqa_test_ctx_20,PPG Industries,2012
+finqa_test_ctx_207,Apple Inc.,2004
+finqa_test_ctx_113,Entergy,2016
+finqa_test_ctx_372,WestRock Company,2018
+finqa_test_ctx_335,Goldman Sachs,2018
+finqa_test_ctx_51,American Airlines Group,2010
+finqa_test_ctx_190,Marathon Oil,2017
+finqa_test_ctx_210,Interpublic Group of Companies (The),2008
+finqa_test_ctx_173,Citigroup,2015
+finqa_test_ctx_54,American Tower,2008
+finqa_test_ctx_226,PPG Industries,2008
+finqa_test_ctx_79,BlackRock,2015
+finqa_test_ctx_367,Fidelity National Information Services,2006
+finqa_test_ctx_168,JPMorgan Chase,2009
+finqa_test_ctx_92,Kraft Heinz,2018
+finqa_test_ctx_327,Citigroup,2009
+finqa_test_ctx_264,BlackRock,2012
+finqa_test_ctx_334,American Water Works,2017
+finqa_test_ctx_85,Garmin,2008
+finqa_test_ctx_188,Goldman Sachs,2013
+finqa_test_ctx_353,Lockheed Martin,2014
+finqa_test_ctx_220,Goldman Sachs,2014
+finqa_test_ctx_53,American Tower,2005
+finqa_test_ctx_322,Analog Devices,2010
+finqa_test_ctx_219,Goldman Sachs,2013
+finqa_test_ctx_305,Entergy,2004
+finqa_test_ctx_147,AES Corporation,2001
+finqa_test_ctx_76,"Under Armour, Inc.",2011
+finqa_test_ctx_368,Ralph Lauren Corporation,2008
+finqa_test_ctx_141,PNC Financial Services,2012
+finqa_test_ctx_49,Howmet Aerospace,2015
+finqa_test_ctx_145,Ecolab,2017
+finqa_test_ctx_265,"Nike, Inc.",2009
+finqa_test_ctx_156,3M,2015
+finqa_test_ctx_129,Union Pacific Corporation,2010
+finqa_test_ctx_239,Adobe Inc.,2008
+finqa_test_ctx_37,Merck & Co.,2013
+finqa_test_ctx_91,3M,2007
+finqa_test_ctx_72,Republic Services,2009
+finqa_test_ctx_285,Schlumberger,2012
+finqa_test_ctx_240,T-Mobile US,2017
+finqa_test_ctx_361,United Parcel Service,2016
+finqa_test_ctx_328,LKQ Corporation,2016
+finqa_test_ctx_206,Snap-on,2013
+finqa_test_ctx_101,Devon Energy,2015
+finqa_test_ctx_152,Lockheed Martin,2014
+finqa_test_ctx_196,E*TRADE Financial Corporation,2012
+finqa_test_ctx_295,Howmet Aerospace,2017
+finqa_test_ctx_86,Garmin,2006
+finqa_test_ctx_218,JPMorgan Chase,2003
+finqa_test_ctx_70,Morgan Stanley,2013
+finqa_test_ctx_320,Teleflex,2015
+finqa_test_ctx_112,Entergy,2011
+finqa_test_ctx_0,International Paper,2009
+finqa_test_ctx_109,Sysco,2005
+finqa_test_ctx_194,Chubb Limited,2008
+finqa_test_ctx_377,General Mills,2019
+finqa_test_ctx_47,CME Group,2017
+finqa_test_ctx_365,Visa Inc.,2008
+finqa_test_ctx_116,Entergy,2004
+finqa_test_ctx_87,Citigroup,2009
+finqa_test_ctx_148,Hartford (The),2011
+finqa_test_ctx_182,JPMorgan Chase,2005
+finqa_test_ctx_275,Republic Services,2013
+finqa_test_ctx_135,Ecolab,2017
+finqa_test_ctx_183,Goldman Sachs,2013
+finqa_test_ctx_31,Ecolab,2017
+finqa_test_ctx_171,JPMorgan Chase,2015
+finqa_test_ctx_153,American Water Works,2018
+finqa_test_ctx_136,Global Payments,2013
+finqa_test_ctx_103,DISH Network Corporation,2011
+finqa_test_ctx_137,Celanese,2009
+finqa_test_ctx_216,Goldman Sachs,2013
+finqa_test_ctx_245,Ball Corporation,2006
+finqa_test_ctx_283,Fidelity National Information Services,2016
+finqa_test_ctx_189,Snap-on,2013
+finqa_test_ctx_60,American Tower,2012
+finqa_test_ctx_260,Masco,2012
+finqa_test_ctx_84,United Parcel Service,2010
+finqa_test_ctx_308,CDW,2015
+finqa_test_ctx_313,Hologic,2009
+finqa_test_ctx_122,PNC Financial Services,2015
+finqa_test_ctx_83,Citigroup,2008
+finqa_test_ctx_346,Devon Energy,2018
+finqa_test_ctx_176,JPMorgan Chase,2014
+finqa_test_ctx_55,American Tower,2008
+finqa_test_ctx_57,American Tower,2006
+finqa_test_ctx_270,Republic Services,2015
+finqa_test_ctx_348,Altria,2014
+finqa_test_ctx_343,A. O. Smith,2010
+finqa_test_ctx_373,State Street Corporation,2011
+finqa_test_ctx_144,Humana,2009
+finqa_test_ctx_123,Estée Lauder Companies (The),2008
+finqa_test_ctx_46,Huntington Ingalls Industries,2015
+finqa_test_ctx_303,Marathon Oil,2004
+finqa_test_ctx_5,Huntington Ingalls Industries,2015
+finqa_test_ctx_90,DXC Technology Co.,2018
+finqa_test_ctx_18,Union Pacific Corporation,2011
+finqa_test_ctx_166,JPMorgan Chase,2008
+finqa_test_ctx_104,Dollar General,2009
+finqa_test_ctx_253,Hologic,2006
+finqa_test_ctx_44,Altria,2014
+finqa_test_ctx_236,Union Pacific Corporation,2009
+finqa_test_ctx_88,International Paper,2009
+finqa_test_ctx_8,BlackRock,2012
+finqa_test_ctx_14,Snap-on,2007
+finqa_test_ctx_374,Motorola Solutions,2008
+finqa_test_ctx_75,Ball Corporation,2011
+finqa_test_ctx_247,Merck & Co.,2013
+finqa_test_ctx_375,Celanese,2013
+finqa_test_ctx_347,Entergy,2008
+finqa_test_ctx_64,American Tower,2010
+finqa_test_ctx_184,Goldman Sachs,2014
+finqa_test_ctx_357,Aon,2018
+finqa_test_ctx_215,Goldman Sachs,2012
+finqa_test_ctx_243,Ball Corporation,2010
+finqa_test_ctx_80,Air Products,2018
+finqa_test_ctx_143,Humana,2017
+finqa_test_ctx_277,Republic Services,2018
+finqa_test_ctx_342,Emerson Electric,2017
+finqa_test_ctx_297,"Illumina, Inc.",2003
+finqa_test_ctx_162,American Tower,2003
+finqa_test_ctx_82,Republic Services,2010
+finqa_test_ctx_193,Morgan Stanley,2007
+finqa_test_ctx_177,JPMorgan Chase,2012
+finqa_test_ctx_262,Dominion Energy,2002
+finqa_test_ctx_222,Goldman Sachs,2012
+finqa_test_ctx_48,American Airlines Group,2013
+finqa_test_ctx_186,Goldman Sachs,2014
+finqa_test_ctx_192,Booking Holdings,2016
+finqa_test_ctx_102,DISH Network Corporation,2010
+finqa_test_ctx_29,Baker Hughes,2017
+finqa_test_ctx_198,News Corp (Class B),2019
+finqa_test_ctx_363,Lockheed Martin,2015
+finqa_test_ctx_254,Hologic,2003
+finqa_test_ctx_298,Intel,2013
+finqa_test_ctx_339,Goldman Sachs,2015
+finqa_test_ctx_36,PNC Financial Services,2008
+finqa_test_ctx_319,American Airlines Group,2014
+finqa_test_ctx_344,Republic Services,2010
+finqa_test_ctx_39,"Abiomed, Inc.",2012
+finqa_test_ctx_93,Garmin,2008
+finqa_test_ctx_121,Apple Inc.,2005
+finqa_test_ctx_271,Republic Services,2016
+finqa_test_ctx_163,Air Products,2018
+finqa_test_ctx_165,Marathon Oil,2013
+finqa_test_ctx_24,PPG Industries,2018
+finqa_test_ctx_1,Morgan Stanley,2013
+finqa_test_ctx_316,American Airlines Group,2015
+finqa_test_ctx_61,American Tower,2014
+finqa_test_ctx_138,Hologic,2008
+finqa_test_ctx_63,American Tower,2016
+finqa_test_ctx_9,BlackRock,2017
+finqa_test_ctx_272,Republic Services,2012
+finqa_test_ctx_56,American Tower,2007
+finqa_test_ctx_364,Vertex Pharmaceuticals,2006
+finqa_test_ctx_100,Devon Energy,2014
+finqa_test_ctx_255,Union Pacific Corporation,2009
+finqa_test_ctx_237,Union Pacific Corporation,2006
+finqa_test_ctx_10,Ansys,2012
+finqa_test_ctx_356,"Abiomed, Inc.",2006
+finqa_test_ctx_231,Norwegian Cruise Line Holdings,2018
+finqa_test_ctx_248,Entergy,2003
+finqa_test_ctx_74,Citigroup,2009
+finqa_test_ctx_241,Packaging Corporation of America,2002
+finqa_test_ctx_17,Duke Realty Corporation,2007
+finqa_test_ctx_180,JPMorgan Chase,2015
+finqa_test_ctx_291,E*TRADE Financial Corporation,2018
+finqa_test_ctx_130,Snap-on,2013
+finqa_test_ctx_318,Allegion,2015
+finqa_test_ctx_227,Union Pacific Corporation,2016
+finqa_test_ctx_66,General Mills,2015
+finqa_test_ctx_311,Ansys,2016
+finqa_test_ctx_73,Visa Inc.,2010
+finqa_test_ctx_252,Hologic,2007
+finqa_test_ctx_276,Republic Services,2016
+finqa_test_ctx_28,Duke Realty Corporation,2005
+finqa_test_ctx_11,Marriott International,2004
+finqa_test_ctx_330,Chubb Limited,2010
+finqa_test_ctx_35,Citigroup,2018
+finqa_test_ctx_195,Union Pacific Corporation,2011
+finqa_test_ctx_30,Duke Realty Corporation,2012
+finqa_test_ctx_4,State Street Corporation,2014
+finqa_test_ctx_232,Schlumberger,2015
+finqa_test_ctx_201,Becton Dickinson,2018

@@ -1,0 +1,63 @@
+# Optional: Langfuse on your own computer, so tracing needs no outside account. It is heavy
+# (Langfuse asks for 4 cores and 16 GB of memory). Used together with docker-compose.yml; see docs/SERVICE.md.
+# Cut down from Langfuse's own file (github.com/langfuse/langfuse), with every port kept private.
+x-langfuse: &langfuse
+  DATABASE_URL: postgresql://postgres:${LANGFUSE_LOCAL_PASSWORD:?}@postgres:5432/postgres
+  SALT: ${LANGFUSE_LOCAL_PASSWORD}
+  ENCRYPTION_KEY: ${LANGFUSE_ENCRYPTION_KEY:?64 hex digits}
+  NEXTAUTH_URL: http://localhost:3000
+  NEXTAUTH_SECRET: ${LANGFUSE_LOCAL_PASSWORD}
+  TELEMETRY_ENABLED: "false"
+  CLICKHOUSE_MIGRATION_URL: clickhouse://clickhouse:9000
+  CLICKHOUSE_URL: http://clickhouse:8123
+  CLICKHOUSE_USER: clickhouse
+  CLICKHOUSE_PASSWORD: ${LANGFUSE_LOCAL_PASSWORD}
+  CLICKHOUSE_CLUSTER_ENABLED: "false"
+  REDIS_HOST: redis
+  REDIS_AUTH: ${LANGFUSE_LOCAL_PASSWORD}
+  LANGFUSE_S3_EVENT_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_REGION: auto
+  LANGFUSE_S3_EVENT_UPLOAD_ACCESS_KEY_ID: minio
+  LANGFUSE_S3_EVENT_UPLOAD_SECRET_ACCESS_KEY: ${LANGFUSE_LOCAL_PASSWORD}
+  LANGFUSE_S3_EVENT_UPLOAD_ENDPOINT: http://minio:9000
+  LANGFUSE_S3_EVENT_UPLOAD_FORCE_PATH_STYLE: "true"
+  # First start: makes the project with the keys the service uses, and one login.
+  LANGFUSE_INIT_ORG_ID: ragsearch
+  LANGFUSE_INIT_PROJECT_ID: ragsearch
+  LANGFUSE_INIT_PROJECT_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:?}
+  LANGFUSE_INIT_PROJECT_SECRET_KEY: ${LANGFUSE_SECRET_KEY:?}
+  LANGFUSE_INIT_USER_EMAIL: admin@example.com
+  LANGFUSE_INIT_USER_PASSWORD: ${LANGFUSE_LOCAL_PASSWORD}
+
+services:
+  langfuse-web:
+    image: langfuse/langfuse:4.107.0
+    environment: *langfuse
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: &stores [postgres, clickhouse, redis, minio]
+    restart: always # it starts before the databases are ready, and tries again
+  langfuse-worker:
+    image: langfuse/langfuse-worker:4.107.0
+    environment: *langfuse
+    depends_on: *stores
+    restart: always
+  postgres:
+    image: postgres:17
+    environment: {POSTGRES_PASSWORD: "${LANGFUSE_LOCAL_PASSWORD}"}
+    volumes: ["langfuse_postgres:/var/lib/postgresql/data"]
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.3.88
+    environment: {CLICKHOUSE_USER: clickhouse, CLICKHOUSE_PASSWORD: "${LANGFUSE_LOCAL_PASSWORD}"}
+    volumes: ["langfuse_clickhouse:/var/lib/clickhouse"]
+  redis:
+    image: redis:8.8.6
+    command: ["--requirepass", "${LANGFUSE_LOCAL_PASSWORD}", "--maxmemory-policy", "noeviction"]
+  minio:
+    image: chainguard/minio@sha256:5b62269be14f4e592ed31fcf0e12b26e3032f5c47ee944657ef73472c2cecb8c
+    entrypoint: ["sh", "-c", "mkdir -p /data/langfuse && exec minio server /data"]
+    environment: {MINIO_ROOT_USER: minio, MINIO_ROOT_PASSWORD: "${LANGFUSE_LOCAL_PASSWORD}"}
+    volumes: ["langfuse_minio:/data"]
+volumes:
+  langfuse_postgres:
+  langfuse_clickhouse:
+  langfuse_minio:

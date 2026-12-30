@@ -1,0 +1,367 @@
+order,action,code,kind,value,scale,either_sign,note
+2,correct,,ratio,0.597015,1,,recomputed from the page
+9,correct,,number,139.801,1000000,,recomputed from the page
+10,correct,,percent,13.015629,1,,recomputed from the page
+12,remove,B,,,,,"the two years are reversed, so the change has two readings"
+15,remove,B,,,,,two possible starting totals
+16,correct,,percent,105,1,,recomputed from the page
+23,correct,,number,-62259,1000,,recomputed from the page
+34,correct,,number,1026,1,,recomputed from the page
+35,correct,,percent,16.644376,1,,recomputed from the page
+39,remove,B,,,,,"a range of values is asked for, answer treats it as one gap"
+40,remove,D,,,,,same as question 19
+44,correct,,number,822.066667,1000000,,recomputed from the page
+45,remove,E,,,,,asks for two answers
+46,correct,,number,2.1,1000000,,recomputed from the page
+48,remove,C,,,,,the page does not support an increase
+54,remove,B,,,,,with or without the units
+56,remove,D,,,,,same as question 6
+59,correct,,percent,38.372093,1,,recomputed from the page
+63,correct,,percent,148.36,1,,recomputed from the page
+65,correct,,percent,-3.156877,1,1,recomputed from the page
+66,correct,,percent,140.29,1,,recomputed from the page
+70,correct,,number,899,1000000,,recomputed from the page
+73,correct,,percent,21.3,1,1,recomputed from the page
+74,correct,,number,-19.3,1000000000,,recomputed from the page
+77,correct,,number,2.59292,1000000000,,recomputed from the page
+78,remove,B,,,,,amount or percent
+88,remove,D,,,,,same as question 84
+90,remove,C,,,,,"asks about 2022, page is older"
+91,remove,C,,,,,"asks for a fall, the figure rose"
+97,correct,,percent,0.1,1,1,recomputed from the page
+100,correct,,percent,2.777778,1,,recomputed from the page
+101,remove,C,,,,,due year is already past at the stated date
+102,remove,C,,,,,"asks about a smaller loss, the loss grew"
+111,correct,,percent,90.62,1,,recomputed from the page: first named minus second; sign made strict after the hand check
+114,remove,B,,,,,"combined rows for states, so more than one count"
+115,correct,,number,-32.1,1000000000,1,recomputed from the page
+118,remove,B,,,,,"difference, percent or multiple"
+123,correct,,number,22415,1000,,recomputed from the page
+125,correct,,percent,87.19346,1,,recomputed from the page
+127,correct,,number,5.366667,1000000,,recomputed from the page
+129,correct,,percent,31.353989,1,,recomputed from the page
+132,correct,,percent,-6.430446,1,,recomputed from the page
+136,correct,,percent,9.424084,1,,recomputed from the page
+139,correct,,percent,-18.73926,1,1,recomputed from the page
+145,correct,,number,172.2,1000000,,recomputed from the page
+150,remove,C,,,,,"says 2013 was higher, it was not"
+154,correct,,percent,26.628075,1,,recomputed from the page
+159,remove,C,,,,,the effect is not in the direction the question states
+162,remove,D,,,,,same as question 63
+165,correct,,number,40.264,1000000,,recomputed from the page
+168,correct,,ratio,38.6,1,,recomputed from the page
+169,remove,C,,,,,the share pools belong to different plan years
+170,remove,A,,,,,the sales figure is not on the page
+172,correct,,percent,2.695734,1,,recomputed from the page
+173,remove,C,,,,,"asks about 2019, page is another year"
+176,remove,B,,,,,the inputs in the question are garbled
+177,correct,,percent,-68.568684,1,,recomputed from the page
+178,correct,,percent,32.357339,1,,recomputed from the page
+181,correct,,number,197.5,1000000,,recomputed from the page
+182,correct,,percent,2.933333,1,,recomputed from the page
+183,correct,,percent,46.550291,1,,recomputed from the page
+185,correct,,ratio,1.302758,1,,recomputed from the page
+194,correct,,number,704.25,1000000,,recomputed from the page
+197,correct,,number,7.474549,1,,recomputed from the page
+198,correct,,ratio,1.616915,1,,recomputed from the page
+201,correct,,percent,60.62,1,,recomputed from the page
+207,remove,C,,,,,"asks about 2019, page is another year"
+214,correct,,percent,17.266473,1,,recomputed from the page
+220,correct,,number,-26,1000000,,recomputed from the page
+221,correct,,number,170,1000,,recomputed from the page
+229,remove,B,,,,,which tax liability is not defined
+231,correct,,percent,0.685714,1,,recomputed from the page
+233,correct,,percent,45.51,1,,recomputed from the page
+234,correct,,percent,65.1,1,,recomputed from the page
+238,remove,B,,,,,which column is not said
+242,remove,B,,,,,index value or return
+245,remove,B,,,,,two columns carry the same year label
+247,remove,B,,,,,stated total or sum of the parts
+250,remove,B,,,,,the base of the percentage is unclear
+252,remove,B,,,,,one year or all years
+253,correct,,percent,15.756303,1,,recomputed from the page
+254,correct,,percent,34.921764,1,,recomputed from the page
+256,correct,,number,0.635,1000000,,recomputed from the page
+258,correct,,number,468878.666667,1,,recomputed from the page
+259,correct,,number,1.551265,1,,recomputed from the page
+266,correct,,percent,113.63,1,,recomputed from the page: first named minus second; sign made strict after the hand check
+272,remove,A,,,,,"a weighted average period is given, not the schedule asked for"
+275,remove,A,,,,,the page has only 2011 and 2012
+277,remove,C,,,,,the item has no value for the year asked
+278,correct,,number,9.1,1000000,,recomputed from the page
+280,correct,,percent,2.25404,1,,recomputed from the page
+281,correct,,percent,-31.772152,1,1,recomputed from the page
+285,correct,,percent,37.264661,1,,recomputed from the page
+288,correct,,percent,8.083333,1,,recomputed from the page
+291,correct,,percent,8.854408,1,,recomputed from the page
+296,remove,A,,,,,the payments figure is not on the page
+298,correct,,percent,115.27,1,,recomputed from the page: first named minus second; sign made strict after the hand check
+299,correct,,number,-34.1,1000000000,1,recomputed from the page
+300,correct,,percent,-28.005658,1,,recomputed from the page
+302,correct,,number,87.8,1000000,,recomputed from the page
+303,correct,,percent,55,1,,recomputed from the page: first named minus second; sign made strict after the hand check
+305,correct,,number,-41,1000000,,recomputed from the page
+308,correct,,percent,-14.161491,1,,recomputed from the page
+310,remove,A,,,,,the share price is not on the page
+311,correct,,percent,74.35,1,,recomputed from the page
+313,correct,,percent,30.263158,1,,recomputed from the page
+320,remove,A,,,,,the page starts later than the year asked
+321,correct,,percent,74,1,,recomputed from the page
+325,remove,D,,,,,same as question 191
+326,remove,D,,,,,same as question 244
+327,correct,,number,2229188,1000000,,recomputed from the page
+328,correct,,number,-61.1,1000000,1,recomputed from the page
+329,correct,,percent,-22.580645,1,1,recomputed from the page
+333,correct,,number,2.633333,1000000,,recomputed from the page
+336,remove,A,,,,,the expenses are not on the page
+343,remove,C,,,,,"asks about 2005, the table is 2010"
+346,correct,,number,1400,1000000,,recomputed from the page
+347,correct,,number,44055,1000,,recomputed from the page
+352,correct,,percent,10.714286,1,,recomputed from the page
+358,correct,,number,51,1000000,,recomputed from the page
+362,remove,B,,,,,two totals on the page both fit
+368,correct,,bps,14,1,,recomputed from the page
+372,correct,,number,253,1000000,,recomputed from the page
+373,correct,,percent,-31.41994,1,1,recomputed from the page
+374,remove,A,,,,,"only authorised shares are on the page, not outstanding shares"
+375,correct,,number,20,1000000,,recomputed from the page
+381,remove,C,,,,,"asks about 2007, the figures are another year"
+383,remove,B,,,,,dollars or percent
+384,correct,,number,-0.5,1000000,1,recomputed from the page
+387,remove,D,,,,,same as question 190
+388,remove,A,,,,,the repurchase amount is not on the page
+390,remove,D,,,,,same as question 286
+391,correct,,percent,328.205128,1,,recomputed from the page
+393,correct,,number,56.3,1000000,,recomputed from the page
+395,correct,,percent,5.714286,1,1,recomputed from the page
+396,correct,,number,67178,1000,,recomputed from the page
+399,correct,,percent,10.716735,1,,recomputed from the page
+407,remove,C,,,,,the figure asked for is a dash that the dataset garbled into 2014
+408,correct,,percent,-10.222177,1,1,recomputed from the page
+411,correct,,number,5.6,1000000,,recomputed from the page
+424,correct,,number,94,1000000,,recomputed from the page
+425,correct,,percent,16.242608,1,,recomputed from the page
+426,correct,,number,2061,1000000,,recomputed from the page
+428,remove,D,,,,,same as question 99
+431,remove,D,,,,,same as question 25
+432,correct,,percent,10,1,1,recomputed from the page
+433,correct,,percent,29.931794,1,,recomputed from the page
+434,correct,,percent,28.16,1,,recomputed from the page
+435,correct,,percent,16.346154,1,1,recomputed from the page
+439,remove,D,,,,,same as question 260
+454,correct,,number,115.56,1000000,,recomputed from the page
+455,correct,,number,34551.09,1000,,recomputed from the page
+456,correct,,percent,50.034116,1,,recomputed from the page
+463,remove,C,,,,,"asks about 2011, the figures are 2010 and 2009"
+468,correct,,bps,11,1,,recomputed from the page
+470,correct,,percent,52,1,,recomputed from the page
+472,remove,C,,,,,the part asked about is the whole amount
+474,remove,C,,,,,asks for a change from 2003 to 2003
+475,remove,B,,,,,two columns carry the same year label
+479,correct,,number,121.321,1000000,,recomputed from the page
+483,correct,,number,83333.333333,1,,recomputed from the page
+484,correct,,percent,54.688973,1,,recomputed from the page
+485,correct,,number,-24,1000000,1,recomputed from the page
+488,correct,,percent,20.051414,1,,recomputed from the page
+490,remove,E,,,,,asks for two answers
+493,correct,,number,41.962564,1,,recomputed from the page
+494,correct,,number,35,1000000,,recomputed from the page
+498,correct,,percent,-22,1,1,recomputed from the page
+502,correct,,number,7662592,1,,recomputed from the page
+503,remove,A,,,,,the share price is not on the page
+504,correct,,percent,64.969325,1,,recomputed from the page
+507,correct,,percent,67.307692,1,,recomputed from the page
+510,correct,,number,17290,1000,,recomputed from the page
+517,correct,,percent,-8.510012,1,,recomputed from the page
+524,correct,,number,280,1000000,,recomputed from the page
+525,remove,C,,,,,"asks about 2009, the figures are 2008"
+527,correct,,percent,-70.299241,1,,recomputed from the page
+529,remove,D,,,,,same as question 222
+530,correct,,percent,196.67,1,,recomputed from the page
+533,correct,,percent,79.587786,1,,recomputed from the page
+540,correct,,number,318063,1000000,,recomputed from the page
+542,correct,,number,1,1000000,,recomputed from the page
+543,remove,C,,,,,"asks about 2006 to 2007, page has 2005 to 2006"
+549,remove,E,,,,,asks for a value at two dates
+554,correct,,percent,15.790015,1,,recomputed from the page
+557,remove,B,,,,,"index points, percent for the year, or total since the start"
+558,remove,B,,,,,share of all obligations or only of those due within a year
+562,remove,D,,,,,same as question 79
+565,remove,B,,,,,"a range from 50 to 200 is asked for, the answer treats it as one gap"
+567,correct,,percent,101,1,,"unit, scale or sign set from the page"
+570,remove,D,,,,,same as question 513
+571,correct,,percent,49.811111,1,,recomputed from the page
+574,correct,,percent,9.00603,1,,recomputed from the page
+576,correct,,number,283,1000000,,"unit, scale or sign set from the page"
+577,remove,D,,,,,same as question 146
+580,remove,D,,,,,same as question 334
+581,correct,,number,14.75,1000000,,"unit, scale or sign set from the page"
+586,correct,,number,32.8,1000000,,recomputed from the page
+590,correct,,number,32100,1000,,recomputed from the page
+598,correct,,yesno,1,1,,recomputed from the page
+606,remove,D,,,,,same as question 514
+612,correct,,number,1250,1000000,,recomputed from the page
+614,remove,B,,,,,"the added-back costs, or the growth between the two years"
+617,remove,D,,,,,same as question 145
+619,correct,,percent,14.134995,1,,recomputed from the page
+621,correct,,number,-2.8,1000000,,"unit, scale or sign set from the page"
+623,remove,D,,,,,same as question 616
+627,remove,C,,,,,"asks about 2018, the figure is for 2008"
+628,remove,A,,,,,the market share price is not on the page
+629,remove,B,,,,,two ways to turn the net benefit into a gross amount
+630,remove,B,,,,,"unclear which balance would rise, and by which benefits"
+631,remove,D,,,,,same as question 113
+634,correct,,number,211810,1,,recomputed from the page
+642,correct,,number,0.7,1000000,,"unit, scale or sign set from the page"
+643,correct,,number,58.378378,1000000,,recomputed from the page
+649,correct,,number,4.4,1000000000,,"unit, scale or sign set from the page"
+652,remove,B,,,,,"2009 is already known, so the assumed rise can be added in two places"
+653,correct,,number,26.8,1000000,,"unit, scale or sign set from the page"
+654,correct,,number,-309.666667,1000000,1,"unit, scale or sign set from the page"
+658,correct,,number,100.9,1000000,,"unit, scale or sign set from the page"
+659,remove,B,,,,,"daily rates added together, or barrels sold over three years"
+662,correct,,number,74,1000000,,"unit, scale or sign set from the page"
+664,correct,,percent,80.472847,1,,"unit, scale or sign set from the page"
+665,remove,A,,,,,the interest rate on these debts is not on the page
+667,correct,,number,6.5,1000000,,"unit, scale or sign set from the page"
+671,remove,E,,,,,asks for a value and a comparison
+673,correct,,percent,-0.326056,1,1,recomputed from the page
+684,remove,B,,,,,"a range of values, or the gap between highest and lowest"
+685,remove,C,,,,,"asks for a number of vehicles, the page gives dollars"
+686,remove,D,,,,,same as question 60
+694,correct,,percent,0.148936,1,,recomputed from the page
+701,correct,,number,324,1000000,,"unit, scale or sign set from the page"
+703,correct,,ratio,3.221864,1,,recomputed from the page
+710,correct,,number,498,1000000,,"unit, scale or sign set from the page"
+711,correct,,percent,8.607486,1,,recomputed from the page
+714,correct,,number,27.3175,1000000,,recomputed from the page
+719,remove,D,,,,,same as question 718
+720,remove,D,,,,,same as question 284
+721,remove,D,,,,,same as question 85
+722,correct,,percent,136.2,1,,"unit, scale or sign set from the page"
+726,correct,,percent,-5.61,1,1,"unit, scale or sign set from the page"
+728,correct,,number,78,1000000,1,recomputed from the page
+738,correct,,number,50685,1000000,,recomputed from the page
+742,remove,C,,,,,"says 166,000 square feet were leased, the page says they were not"
+747,remove,D,,,,,same as question 335
+751,remove,A,,,,,"the page gives changes in asbestos reserves, not in the reinsurance accounts"
+754,remove,D,,,,,same as question 363
+756,remove,C,,,,,"asks about publicly announced plans, the page shows none"
+759,correct,,percent,9.307185,1,,recomputed from the page
+763,correct,,number,22,1000000,,recomputed from the page
+765,remove,B,,,,,share of the proceeds before or after the costs
+767,remove,D,,,,,same as question 196
+779,correct,,number,178189,1000,,"unit, scale or sign set from the page"
+782,correct,,percent,-65.047942,1,,recomputed from the page
+783,correct,,percent,7.495292,1,,recomputed from the page
+785,correct,,number,-204,1000000,1,"unit, scale or sign set from the page"
+788,remove,A,,,,,the yearly operating expenses are not on the page
+789,remove,B,,,,,"a change in shares, or a share of the change"
+793,remove,D,,,,,same as question 457
+795,correct,,percent,15.384615,1,,recomputed from the page
+798,remove,B,,,,,"the notes' stated rate, or the interest paid as a share of them"
+800,correct,,bps,11,1,,recomputed from the page
+803,correct,,number,5547,1000000,,recomputed from the page
+806,correct,,number,18.75,1000000,,"unit, scale or sign set from the page"
+811,correct,,number,60.375,1000000,,"unit, scale or sign set from the page"
+815,remove,D,,,,,same as question 122
+821,remove,B,,,,,the question is blank in the dataset
+823,remove,C,,,,,"the page spreads the cost over future years, not the past three"
+824,correct,,percent,3.079249,1,,recomputed from the page
+825,remove,A,,,,,"the page gives authorized shares, not the number outstanding"
+826,correct,,number,11.8,1000000,,"unit, scale or sign set from the page"
+827,correct,,number,325.766667,1000000,,recomputed from the page
+829,remove,B,,,,,"share of all inflows, or only of the acquisition's inflows"
+830,correct,,number,2.983,1000000,,recomputed from the page
+835,remove,B,,,,,"daily rates added together, or barrels sold over three years"
+836,correct,,number,33.458,1000000,,recomputed from the page
+848,remove,B,,,,,"share of the first 1,500 towers, or of the later larger limit"
+850,correct,,ratio,1.783591,1,,recomputed from the page
+852,remove,D,,,,,same as question 149
+859,remove,A,,,,,"the page has year-end tax liabilities, not taxes paid and tax expense"
+862,correct,,percent,1.041029,1,,recomputed from the page
+863,correct,,percent,-88.636364,1,,recomputed from the page
+864,correct,,number,148.319,1000000,,recomputed from the page
+867,remove,C,,,,,"asks about Aeronautics, the figures belong to another segment"
+868,remove,B,,,,,amount or percent
+890,correct,,percent,-30.76,1,1,"unit, scale or sign set from the page"
+893,correct,,percent,51.419032,1,1,recomputed from the page
+894,remove,D,,,,,same as question 323
+897,correct,,percent,10.342429,1,,recomputed from the page
+898,correct,,percent,47.927199,1,,recomputed from the page
+899,correct,,percent,282.553176,1,,recomputed from the page
+900,remove,B,,,,,"the effects can be subtracted or divided out, one or both"
+906,remove,C,,,,,"asks for the whole company, the table is one segment"
+908,remove,D,,,,,same as question 777
+909,correct,,number,1.293,1000000,,recomputed from the page
+928,correct,,yesno,1,1,,recomputed from the page
+934,remove,B,,,,,"gap in returns, or one value relative to the other"
+935,remove,D,,,,,same as question 31
+936,correct,,percent,9.477504,1,,recomputed from the page
+937,correct,,number,33,1000000,,"unit, scale or sign set from the page"
+938,correct,,number,5.9,1000000,1,"unit, scale or sign set from the page"
+939,remove,D,,,,,same as question 593
+943,correct,,percent,56.221579,1,,recomputed from the page
+945,correct,,number,45.984065,1000000,,"unit, scale or sign set from the page"
+949,correct,,percent,0.926792,1,,recomputed from the page
+950,remove,B,,,,,"guarantees alone, or with the operating leases the page also calls off-balance sheet"
+953,correct,,percent,67.876640,1,,recomputed from the page
+956,correct,,percent,6.750235,1,,recomputed from the page
+957,remove,B,,,,,"the part still due at closing, or the whole price"
+958,remove,B,,,,,a weighted value has no clear meaning here
+961,remove,D,,,,,same as question 149
+962,correct,,percent,64.098710,1,,recomputed from the page
+979,remove,B,,,,,"a range of values, or the gap between them"
+982,correct,,percent,-78.082192,1,,recomputed from the page
+985,correct,,number,66,1000000,,recomputed from the page
+995,remove,D,,,,,same as question 918
+996,remove,D,,,,,same as question 819
+998,remove,D,,,,,same as question 704
+1000,remove,D,,,,,same as question 181
+1005,correct,,percent,12.197057,1,,recomputed from the page
+1013,remove,C,,,,,"asks about notes, the figures are operating lease commitments"
+1014,remove,A,,,,,the page gives planned spending for 2019 to 2021 only
+1016,correct,,number,43920,1000,1,"unit, scale or sign set from the page"
+1022,remove,C,,,,,"asks about 2008, the increase was in 2018"
+1025,remove,A,,,,,total equity is not on the page
+1026,remove,D,,,,,same as question 62
+1027,correct,,number,-305,1000000,1,"unit, scale or sign set from the page"
+1028,correct,,percent,43.730887,1,,recomputed from the page
+1032,remove,E,,,,,asks for two changes
+1034,remove,A,,,,,the page starts at the end of 2005
+1037,correct,,number,79.333333,1000000,,recomputed from the page
+1038,remove,C,,,,,"the sales figures quoted are one segment's, not the whole company's"
+1041,correct,,percent,-11.414286,1,,recomputed from the page
+1051,remove,B,,,,,"gap in returns, or one value relative to the other"
+1053,remove,C,,,,,"the balance at that date is already on the page, so the assumption contradicts it"
+1055,correct,,number,275.454545,1000000000,,recomputed from the page
+1056,remove,D,,,,,same as question 518
+1059,remove,D,,,,,same as question 338
+1063,remove,D,,,,,same as question 560
+1064,remove,B,,,,,"gap in returns, or one value relative to the other"
+1066,correct,,number,362400,1,,recomputed from the page
+1067,remove,B,,,,,"the two years are reversed, so the change has two readings"
+1072,correct,,percent,9.375,1,,recomputed from the page
+1073,correct,,number,480,1000000,,recomputed from the page
+1074,remove,D,,,,,same page and answer as question 232
+1081,correct,,number,70,1000000,,"unit, scale or sign set from the page"
+1085,correct,,percent,9.241758,1,,recomputed from the page
+1086,correct,,number,10.2,1000000,,"unit, scale or sign set from the page"
+1094,correct,,number,30.877358,1000000000,,"unit, scale or sign set from the page"
+1095,correct,,percent,2.276036,1,,recomputed from the page
+1096,remove,D,,,,,same as question 638
+1099,correct,,percent,19.903692,1,,recomputed from the page
+1103,correct,,percent,39.752451,1,,recomputed from the page
+1109,correct,,number,-23,1000000,,recomputed from the page
+1117,correct,,number,1.3,1000000,,"unit, scale or sign set from the page"
+1118,remove,B,,,,,percentage points or percent
+1119,correct,,number,10.6,1000000,1,"unit, scale or sign set from the page"
+1121,correct,,percent,25.299871,1,,recomputed from the page
+1125,correct,,percent,8.050847,1,,recomputed from the page
+1129,correct,,number,86,1000000,,"unit, scale or sign set from the page"
+1132,correct,,percent,14.768104,1,,recomputed from the page
+1133,remove,D,,,,,same as question 208
+1137,remove,C,,,,,"the exchange swapped equal amounts, so there was no such increase"
+1138,correct,,number,189.625,1000,,recomputed from the page
+1140,remove,D,,,,,same as question 879
+1145,correct,,number,-76,1000000,1,"unit, scale or sign set from the page"

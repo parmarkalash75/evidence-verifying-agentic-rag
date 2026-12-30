@@ -1,0 +1,6 @@
+company,advice,figures_in_memo,traced,distinct_figures,distinct_traced,risks_kept,risks_dropped,writing_tries,writing_accepted,seconds_indexing,seconds_questions,seconds_risks and writing,usd
+Accenture,Go ahead with conditions,26,26,13,13,3,1,2,True,8.7,38.8,41.0,0.2087
+Cognizant,Go ahead,28,28,14,14,3,1,1,True,7.8,10.4,32.3,0.1592
+DXC,Do not rely on as sole supplier,20,20,10,10,3,0,1,True,10.2,38.7,33.9,0.1447
+Infosys,Go ahead,24,24,12,12,2,3,1,True,19.5,29.4,39.8,0.1636
+Wipro,Go ahead,26,22,13,11,3,0,1,True,18.8,21.9,28.7,0.1826

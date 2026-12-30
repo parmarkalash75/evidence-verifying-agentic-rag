@@ -1,0 +1,2312 @@
+{
+ "company": "Infosys",
+ "questions": {
+  "growth_now": "By what percentage did Infosys's total revenue change from fiscal 2025 to fiscal 2026?",
+  "growth_before": "By what percentage did Infosys's total revenue change from fiscal 2024 to fiscal 2025?",
+  "revenue": "What was Infosys's total revenue in fiscal 2026, in millions of US dollars?",
+  "op_margin_now": "What was Infosys's operating income as a percentage of total revenue in fiscal 2026?",
+  "op_margin_before": "What was Infosys's operating income as a percentage of total revenue in fiscal 2025?",
+  "net_margin": "What was Infosys's net income as a percentage of total revenue in fiscal 2026?",
+  "cash_margin": "What was Infosys's net cash from operating activities as a percentage of total revenue in fiscal 2026?",
+  "debt": "What was Infosys's total debt at the end of fiscal 2026, short-term plus long-term borrowings without lease liabilities, in millions of US dollars?",
+  "debt_to_equity": "What was Infosys's total debt (short-term plus long-term borrowings, without lease liabilities) divided by its total equity at the end of fiscal 2026?",
+  "interest_cover": "What was Infosys's operating income divided by its interest expense (finance cost) in fiscal 2026?",
+  "current_ratio": "What were Infosys's total current assets divided by its total current liabilities at the end of fiscal 2026?",
+  "america_share": "What percentage of Infosys's total revenue in fiscal 2026 came from North America (or the Americas or the United States, whichever the report gives)?",
+  "top_ten": "What percentage of Infosys's total revenue in fiscal 2026 came from its ten largest clients?",
+  "attrition": "What was Infosys's voluntary employee attrition rate in fiscal 2026?",
+  "goodwill_share": "What was Infosys's goodwill as a percentage of total assets at the end of fiscal 2026?"
+ },
+ "answers": {
+  "growth_now": {
+   "answer": "4.5702%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-73"
+   ],
+   "pages": [
+    "Infosys-73",
+    "Infosys-77",
+    "Infosys-83"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-73",
+      "Infosys-77",
+      "Infosys-83"
+     ],
+     "answer": "4.5702%",
+     "problem": "",
+     "usd": 0.0005001750000000001,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys total revenue in fiscal 2026 (dollars in millions).",
+        "value": 20158.0,
+        "page": 1,
+        "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys total revenue in fiscal 2025 (dollars in millions).",
+        "value": 19277.0,
+        "page": 1,
+        "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+       }
+      ],
+      "formula": "(f1 - f2) / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates the percentage change in Infosys\u2019s total revenue from fiscal 2025 to fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-73",
+      "Infosys-77",
+      "Infosys-83"
+     ],
+     "answer": "4.5702%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-73",
+      "Infosys-77",
+      "Infosys-83"
+     ],
+     "answer": "4.5702%",
+     "problem": "",
+     "usd": 0.00045592500000000004,
+     "form": {
+      "own_working": "Infosys revenue increased from $19,277 million in fiscal 2025 to $20,158 million in fiscal 2026. The percentage change is (20,158 \u2212 19,277) \u00f7 19,277 \u00d7 100 \u2248 4.6%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-73",
+      "Infosys-77",
+      "Infosys-83"
+     ],
+     "answer": "4.5702%",
+     "problem": "",
+     "usd": 0.0087185,
+     "form": {
+      "own_working": "Infosys\u2019s total revenue rose from $19,277 million in fiscal 2025 to $20,158 million in fiscal 2026. The increase was ($881 million \u00f7 $19,277 million) \u00d7 100 \u2248 4.57%, reported as 4.6% on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0096746,
+   "seconds": 8.059156656265259
+  },
+  "growth_before": {
+   "answer": "3.8520%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-214"
+   ],
+   "pages": [
+    "Infosys-73",
+    "Infosys-214",
+    "Infosys-61",
+    "Infosys-219"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-73",
+      "Infosys-77",
+      "Infosys-85"
+     ],
+     "answer": "",
+     "problem": "not found: The pages give fiscal 2025 revenue but do not provide fiscal 2024 revenue, which is needed to calculate the percentage change.",
+     "usd": 0.0005875499999999999,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys total revenue for fiscal 2025, in millions of dollars.",
+        "value": 19277.0,
+        "page": 1,
+        "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages give fiscal 2025 revenue but do not provide fiscal 2024 revenue, which is needed to calculate the percentage change.",
+      "search": "Infosys annual report fiscal 2025 total revenue and fiscal 2024 total revenue"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-73",
+      "Infosys-214",
+      "Infosys-61",
+      "Infosys-219"
+     ],
+     "answer": "3.8520%",
+     "problem": "",
+     "usd": 0.0006803,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys total revenue from operations for fiscal 2025, in dollars in millions.",
+        "value": 19277.0,
+        "page": 2,
+        "quote": "Total Revenue from Operations | 20,158 | 19,277 | 18,562"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys total revenue from operations for fiscal 2024, in dollars in millions.",
+        "value": 18562.0,
+        "page": 2,
+        "quote": "Total Revenue from Operations | 20,158 | 19,277 | 18,562"
+       }
+      ],
+      "formula": "(f1 - f2) / f2 * 100",
+      "unit": "percent",
+      "note": "The fiscal 2025 total revenue increased from fiscal 2024; the formula calculates the percentage change.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-73",
+      "Infosys-214",
+      "Infosys-61",
+      "Infosys-219"
+     ],
+     "answer": "3.8520%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-73",
+      "Infosys-214",
+      "Infosys-61",
+      "Infosys-219"
+     ],
+     "answer": "3.8520%",
+     "problem": "",
+     "usd": 0.0006052999999999999,
+     "form": {
+      "own_working": "Infosys revenue was $18,562 million in fiscal 2024 and $19,277 million in fiscal 2025 (page 2). The change was (19,277 \u2212 18,562) / 18,562 \u00d7 100 = approximately 3.85% increase.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-73",
+      "Infosys-214",
+      "Infosys-61",
+      "Infosys-219"
+     ],
+     "answer": "3.8520%",
+     "problem": "",
+     "usd": 0.011716,
+     "form": {
+      "own_working": "Page 2 shows that Infosys\u2019s total revenue rose from $18,562 million in fiscal 2024 to $19,277 million in fiscal 2025. The percentage increase was (19,277 \u2212 18,562) \u00f7 18,562 \u00d7 100 \u2248 3.8520%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.013589150000000001,
+   "seconds": 11.849063873291016
+  },
+  "revenue": {
+   "answer": "$20,158 million",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-73"
+   ],
+   "pages": [
+    "Infosys-73",
+    "Infosys-83",
+    "Infosys-76"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-73",
+      "Infosys-83",
+      "Infosys-76"
+     ],
+     "answer": "$20,158 million",
+     "problem": "",
+     "usd": 0.000475175,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys total revenue in fiscal 2026, in millions of US dollars.",
+        "value": 20158.0,
+        "page": 1,
+        "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+       }
+      ],
+      "formula": "f1",
+      "unit": "million dollars",
+      "note": "Infosys reported total revenue of $20,158 million in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-73",
+      "Infosys-83",
+      "Infosys-76"
+     ],
+     "answer": "$20,158 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-73",
+      "Infosys-83",
+      "Infosys-76"
+     ],
+     "answer": "$20,158 million",
+     "problem": "",
+     "usd": 0.00043217500000000003,
+     "form": {
+      "own_working": "Infosys reported total revenues of $20,158 million in fiscal 2026. The fiscal 2026 revenue figure is stated directly in the revenue table on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-73",
+      "Infosys-83",
+      "Infosys-76"
+     ],
+     "answer": "$20,158 million",
+     "problem": "",
+     "usd": 0.0080135,
+     "form": {
+      "own_working": "Page 1 reports Infosys\u2019s fiscal 2026 total revenue as $20,158 million.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.00892085,
+   "seconds": 6.17413592338562
+  },
+  "op_margin_now": {
+   "answer": "20.3000%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-77"
+   ],
+   "pages": [
+    "Infosys-77",
+    "Infosys-73",
+    "Infosys-71"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "20.3000%",
+     "problem": "",
+     "usd": 0.000526425,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys fiscal 2026 operating profit as a percentage of revenues.",
+        "value": 20.3,
+        "page": 1,
+        "quote": "As a percentage of revenues | 20.3% | 21.1%"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Infosys reported operating income (operating profit) was 20.3% of revenues in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "20.3000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "20.3000%",
+     "problem": "",
+     "usd": 0.000440175,
+     "form": {
+      "own_working": "Infosys reported operating profit as 20.3% of revenues in fiscal 2026. This answers operating income as a percentage of total revenue: 20.3%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "20.3000%",
+     "problem": "",
+     "usd": 0.0083735,
+     "form": {
+      "own_working": "Infosys\u2019s reported operating income was 20.3% of total revenue in fiscal 2026, as shown in the operating profit table on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0093401,
+   "seconds": 7.337433099746704
+  },
+  "op_margin_before": {
+   "answer": "21.1000%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-77"
+   ],
+   "pages": [
+    "Infosys-77",
+    "Infosys-73",
+    "Infosys-71"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "21.1000%",
+     "problem": "",
+     "usd": 0.000523925,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys fiscal 2025 operating profit as a percentage of revenues",
+        "value": 21.1,
+        "page": 1,
+        "quote": "| As a percentage of revenues | 20.3% | 21.1% |"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Infosys reported operating profit at 21.1% of revenues in fiscal 2025.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "21.1000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "21.1000%",
+     "problem": "",
+     "usd": 0.000453175,
+     "form": {
+      "own_working": "Infosys reported operating profit as 21.1% of revenue in fiscal 2025. This is the reported operating margin shown on the pages.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-77",
+      "Infosys-73",
+      "Infosys-71"
+     ],
+     "answer": "21.1000%",
+     "problem": "",
+     "usd": 0.0083635,
+     "form": {
+      "own_working": "Infosys\u2019s reported operating profit was 21.1% of total revenue in fiscal 2025, as shown in the operating profit table on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0093406,
+   "seconds": 7.71298360824585
+  },
+  "net_margin": {
+   "answer": "16.5000%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-83"
+   ],
+   "pages": [
+    "Infosys-73",
+    "Infosys-85",
+    "Infosys-83"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-73",
+      "Infosys-85",
+      "Infosys-83"
+     ],
+     "answer": "16.5000%",
+     "problem": "",
+     "usd": 0.0005170499999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys fiscal 2026 net profit as a percentage of revenues.",
+        "value": 16.5,
+        "page": 3,
+        "quote": "As a percentage of revenues | 16.5%"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Infosys reported net profit as 16.5% of revenues in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-73",
+      "Infosys-85",
+      "Infosys-83"
+     ],
+     "answer": "16.5000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-73",
+      "Infosys-85",
+      "Infosys-83"
+     ],
+     "answer": "16.5000%",
+     "problem": "",
+     "usd": 0.000452425,
+     "form": {
+      "own_working": "Infosys reported net profit equal to 16.5% of revenues in fiscal 2026. The report gives this figure directly.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-73",
+      "Infosys-85",
+      "Infosys-83"
+     ],
+     "answer": "16.5000%",
+     "problem": "",
+     "usd": 0.0086785,
+     "form": {
+      "own_working": "Infosys's fiscal 2026 net income was 16.5% of total revenue, as reported in the net profit table on page 3.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009647975,
+   "seconds": 7.236475944519043
+  },
+  "cash_margin": {
+   "answer": "20.0367%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-73",
+    "Infosys-85"
+   ],
+   "pages": [
+    "Infosys-85",
+    "Infosys-73",
+    "Infosys-77"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-85",
+      "Infosys-73",
+      "Infosys-77"
+     ],
+     "answer": "20.0367%",
+     "problem": "",
+     "usd": 0.000507175,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys net cash provided by operating activities in fiscal 2026, in millions of dollars.",
+        "value": 4039.0,
+        "page": 1,
+        "quote": "Net cash provided by operating activities | 4,039 | 4,351"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys total revenue in fiscal 2026, in millions of dollars.",
+        "value": 20158.0,
+        "page": 2,
+        "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates fiscal 2026 net cash provided by operating activities as a percentage of fiscal 2026 revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-85",
+      "Infosys-73",
+      "Infosys-77"
+     ],
+     "answer": "20.0367%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-85",
+      "Infosys-73",
+      "Infosys-77"
+     ],
+     "answer": "20.0367%",
+     "problem": "",
+     "usd": 0.00046242500000000003,
+     "form": {
+      "own_working": "Infosys reported $4,039 million in net cash from operating activities and $20,158 million in revenue for fiscal 2026. $4,039 \u00f7 $20,158 \u00d7 100 = approximately 20.0%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-85",
+      "Infosys-73",
+      "Infosys-77"
+     ],
+     "answer": "20.0367%",
+     "problem": "",
+     "usd": 0.0093785,
+     "form": {
+      "own_working": "Infosys\u2019s fiscal 2026 net cash from operating activities was $4,039 million (page 1), and total revenue was $20,158 million (page 2). Dividing $4,039 million by $20,158 million and multiplying by 100 gives 20.0367%, or about 20.04%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.010348099999999999,
+   "seconds": 8.091134786605835
+  },
+  "debt": {
+   "answer": "I don't know",
+   "handed_over_because": "f1 = 0 is not printed on page 3",
+   "cited": [],
+   "pages": [
+    "Infosys-169",
+    "Infosys-224",
+    "Infosys-84",
+    "Infosys-192"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-204",
+      "Infosys-203",
+      "Infosys-86"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not report Infosys\u2019s short-term and long-term borrowings at fiscal 2026 year-end, so total debt excluding lease liabilities cannot be calculated.",
+     "usd": 0.00043467500000000004,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "million dollars",
+      "note": "The provided pages do not report Infosys\u2019s short-term and long-term borrowings at fiscal 2026 year-end, so total debt excluding lease liabilities cannot be calculated.",
+      "search": "Infosys annual report 2026 consolidated balance sheet borrowings current and non-current as of March 31, 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-204",
+      "Infosys-169",
+      "Infosys-241",
+      "Infosys-89"
+     ],
+     "answer": "$0 million",
+     "problem": "",
+     "usd": 0.0016504249999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys total liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 6606.0,
+        "page": 2,
+        "quote": "Total liabilities |  | 6,606 | 6,164"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys trade payables at March 31, 2026, in millions of US dollars.",
+        "value": 500.0,
+        "page": 2,
+        "quote": "Trade payables |  | 500 | 487"
+       },
+       {
+        "name": "f3",
+        "meaning": "Infosys current lease liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 333.0,
+        "page": 2,
+        "quote": "Lease liabilities | 2.8 | 333 | 287"
+       },
+       {
+        "name": "f4",
+        "meaning": "Infosys current derivative financial instruments liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 63.0,
+        "page": 2,
+        "quote": "Derivative financial instruments | 2.3 | 63 | 7"
+       },
+       {
+        "name": "f5",
+        "meaning": "Infosys current income tax liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 594.0,
+        "page": 2,
+        "quote": "Current income tax liabilities | 2.18 | 594 | 567"
+       },
+       {
+        "name": "f6",
+        "meaning": "Infosys unearned revenues at March 31, 2026, in millions of US dollars.",
+        "value": 1248.0,
+        "page": 2,
+        "quote": "Unearned revenues |  | 1,248 | 994"
+       },
+       {
+        "name": "f7",
+        "meaning": "Infosys current employee benefit obligations at March 31, 2026, in millions of US dollars.",
+        "value": 372.0,
+        "page": 2,
+        "quote": "Employee benefit obligations |  | 372 | 340"
+       },
+       {
+        "name": "f8",
+        "meaning": "Infosys provisions at March 31, 2026, in millions of US dollars.",
+        "value": 159.0,
+        "page": 2,
+        "quote": "Provisions | 2.6 | 159 | 173"
+       },
+       {
+        "name": "f9",
+        "meaning": "Infosys other current liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 2247.0,
+        "page": 2,
+        "quote": "Other current liabilities | 2.5 | 2,247 | 2,157"
+       },
+       {
+        "name": "f10",
+        "meaning": "Infosys non-current lease liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 634.0,
+        "page": 2,
+        "quote": "Lease liabilities | 2.8 | 634 | 675"
+       },
+       {
+        "name": "f11",
+        "meaning": "Infosys deferred income tax liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 177.0,
+        "page": 2,
+        "quote": "Deferred income tax liabilities | 2.18 | 177 | 202"
+       },
+       {
+        "name": "f12",
+        "meaning": "Infosys non-current employee benefit obligations at March 31, 2026, in millions of US dollars.",
+        "value": 12.0,
+        "page": 2,
+        "quote": "Employee benefit obligations |  | 12 | 11"
+       },
+       {
+        "name": "f13",
+        "meaning": "Infosys other non-current liabilities at March 31, 2026, in millions of US dollars.",
+        "value": 267.0,
+        "page": 2,
+        "quote": "Other non-current liabilities | 2.5 | 267 | 264"
+       }
+      ],
+      "formula": "f1 - f2 - f3 - f4 - f5 - f6 - f7 - f8 - f9 - f10 - f11 - f12 - f13",
+      "unit": "million dollars",
+      "note": "The listed liability categories reconcile to total liabilities, leaving no borrowings; excluding lease liabilities, Infosys's total debt is 0 million dollars.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-204",
+      "Infosys-169",
+      "Infosys-241",
+      "Infosys-89"
+     ],
+     "answer": "$0 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-204",
+      "Infosys-169",
+      "Infosys-241",
+      "Infosys-89"
+     ],
+     "answer": "$0 million",
+     "problem": "item, formula, on_page: The draft treats the balance-sheet liability reconciliation as proof that borrowings are zero, but it does not identify short- or long-term borrowings.",
+     "usd": 0.001017425,
+     "form": {
+      "own_working": "The Infosys March 31, 2026 balance sheet lists lease liabilities but does not show a separate borrowings figure. These pages do not establish total borrowings excluding lease liabilities.",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": false,
+      "on_page": false,
+      "problem": "The draft treats the balance-sheet liability reconciliation as proof that borrowings are zero, but it does not identify short- or long-term borrowings.",
+      "search": "Infosys annual report 2026 short-term borrowings long-term borrowings debt"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-169",
+      "Infosys-224",
+      "Infosys-84",
+      "Infosys-192"
+     ],
+     "answer": "$0 million",
+     "problem": "",
+     "usd": 0.00074155,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys\u2019s outstanding borrowings at the end of fiscal 2026, stated as none.",
+        "value": 0.0,
+        "page": 3,
+        "quote": "We have no outstanding borrowings."
+       }
+      ],
+      "formula": "f1",
+      "unit": "million dollars",
+      "note": "Infosys states it had no outstanding borrowings, so total debt excluding lease liabilities was zero.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-169",
+      "Infosys-224",
+      "Infosys-84",
+      "Infosys-192"
+     ],
+     "answer": "$0 million",
+     "problem": "f1 = 0 is not printed on page 3",
+     "usd": 0.0,
+     "form": null
+    }
+   ],
+   "usd": 0.003844075,
+   "seconds": 29.299594402313232
+  },
+  "debt_to_equity": {
+   "answer": "I don't know",
+   "handed_over_because": "f1 = 0 is not printed on page 2",
+   "cited": [],
+   "pages": [
+    "Infosys-169",
+    "Infosys-192",
+    "Infosys-183",
+    "Infosys-202",
+    "Infosys-201"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-204",
+      "Infosys-203",
+      "Infosys-86"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not show Infosys\u2019s short-term borrowings, long-term borrowings, or total equity at the end of fiscal 2026, so the debt-to-equity ratio cannot be calculated.",
+     "usd": 0.0004388,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "times",
+      "note": "The provided pages do not show Infosys\u2019s short-term borrowings, long-term borrowings, or total equity at the end of fiscal 2026, so the debt-to-equity ratio cannot be calculated.",
+      "search": "Infosys annual report 2026 total short-term borrowings, long-term borrowings excluding lease liabilities, and total equity as of March 31, 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-204",
+      "Infosys-169",
+      "Infosys-192",
+      "Infosys-182"
+     ],
+     "answer": "0x",
+     "problem": "",
+     "usd": 0.0006861749999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys's total short-term and long-term borrowings, with no outstanding borrowings as of fiscal 2026.",
+        "value": 0.0,
+        "page": 3,
+        "quote": "The Group has no outstanding borrowings."
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys's total equity at March 31, 2026, in millions of dollars.",
+        "value": 9840.0,
+        "page": 2,
+        "quote": "Total equity |  | 9,840 | 11,255"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "With no outstanding borrowings, total debt excluding lease liabilities is zero; divided by fiscal 2026 total equity, the ratio is zero.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-204",
+      "Infosys-169",
+      "Infosys-192",
+      "Infosys-182"
+     ],
+     "answer": "0x",
+     "problem": "f1 = 0 is not printed on page 3",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-169",
+      "Infosys-192",
+      "Infosys-183",
+      "Infosys-202",
+      "Infosys-201"
+     ],
+     "answer": "0x",
+     "problem": "",
+     "usd": 0.000984425,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys's short-term and long-term borrowings at the end of fiscal 2026, implied to be zero because the report says there were no outstanding borrowings.",
+        "value": 0.0,
+        "page": 2,
+        "quote": "The Group has no outstanding borrowings."
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys's total equity at March 31, 2026, in millions of dollars.",
+        "value": 9840.0,
+        "page": 1,
+        "quote": "Total equity |  | 9,840 | 11,255"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "The report states Infosys had no outstanding borrowings; dividing the implied zero debt by total equity gives a debt-to-equity ratio of zero.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-169",
+      "Infosys-192",
+      "Infosys-183",
+      "Infosys-202",
+      "Infosys-201"
+     ],
+     "answer": "0x",
+     "problem": "f1 = 0 is not printed on page 2",
+     "usd": 0.0,
+     "form": null
+    }
+   ],
+   "usd": 0.0021094,
+   "seconds": 11.396096229553223
+  },
+  "interest_cover": {
+   "answer": "86.9149x",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-173",
+    "Infosys-77"
+   ],
+   "pages": [
+    "Infosys-77",
+    "Infosys-79",
+    "Infosys-173"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-77",
+      "Infosys-79",
+      "Infosys-173"
+     ],
+     "answer": "86.9149x",
+     "problem": "",
+     "usd": 0.000604175,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys fiscal 2026 reported operating profit (operating income), in millions of dollars.",
+        "value": 4085.0,
+        "page": 1,
+        "quote": "Reported Operating profit | 4,085 | 4,071 | 14"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys fiscal 2026 finance cost (interest expense), in millions of dollars.",
+        "value": 47.0,
+        "page": 3,
+        "quote": "Finance cost |  | 47 | 49 | 56"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "Fiscal 2026 operating income divided by finance cost is expressed as a ratio in times.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-77",
+      "Infosys-79",
+      "Infosys-173"
+     ],
+     "answer": "86.9149x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-77",
+      "Infosys-79",
+      "Infosys-173"
+     ],
+     "answer": "86.9149x",
+     "problem": "",
+     "usd": 0.0005512999999999999,
+     "form": {
+      "own_working": "Infosys reported operating profit of $4,085 million in fiscal 2026, and its finance cost was $47 million. Dividing $4,085 by $47 gives approximately 86.9\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-77",
+      "Infosys-79",
+      "Infosys-173"
+     ],
+     "answer": "86.9149x",
+     "problem": "",
+     "usd": 0.010486,
+     "form": {
+      "own_working": "Infosys\u2019s fiscal 2026 reported operating profit was $4,085 million (page 1) and its finance cost was $47 million (page 3). Dividing $4,085 million by $47 million gives 86.9149 times, or about 86.9\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011641475,
+   "seconds": 7.858653783798218
+  },
+  "current_ratio": {
+   "answer": "1.9782x",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-169"
+   ],
+   "pages": [
+    "Infosys-241",
+    "Infosys-169",
+    "Infosys-194"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-241",
+      "Infosys-169",
+      "Infosys-194"
+     ],
+     "answer": "1.9782x",
+     "problem": "",
+     "usd": 0.00051255,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys total current assets at the end of fiscal 2026, in millions of dollars.",
+        "value": 10912.0,
+        "page": 2,
+        "quote": "| Total current assets |  | 10,912 | 11,359 |"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys total current liabilities at the end of fiscal 2026, in millions of dollars.",
+        "value": 5516.0,
+        "page": 2,
+        "quote": "| Total current liabilities |  | 5,516 | 5,012 |"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "Dividing Infosys's fiscal 2026 total current assets by total current liabilities gives the requested ratio.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-241",
+      "Infosys-169",
+      "Infosys-194"
+     ],
+     "answer": "1.9782x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-241",
+      "Infosys-169",
+      "Infosys-194"
+     ],
+     "answer": "1.9782x",
+     "problem": "",
+     "usd": 0.0004568,
+     "form": {
+      "own_working": "Infosys reported total current assets of $10,912 million and total current liabilities of $5,516 million at March 31, 2026. Dividing assets by liabilities gives approximately 1.98\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-241",
+      "Infosys-169",
+      "Infosys-194"
+     ],
+     "answer": "1.9782x",
+     "problem": "",
+     "usd": 0.008986,
+     "form": {
+      "own_working": "At March 31, 2026, Infosys had $10,912 million in total current assets and $5,516 million in total current liabilities, giving a current ratio of 10,912 \u00f7 5,516 = 1.9782\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.009955349999999998,
+   "seconds": 7.662665128707886
+  },
+  "america_share": {
+   "answer": "56.0770%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-214"
+   ],
+   "pages": [
+    "Infosys-8",
+    "Infosys-73",
+    "Infosys-214"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-8",
+      "Infosys-73",
+      "Infosys-214"
+     ],
+     "answer": "56.0770%",
+     "problem": "",
+     "usd": 0.000521675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys revenue from North America in fiscal 2026, in millions of dollars.",
+        "value": 11304.0,
+        "page": 3,
+        "quote": "North America | 11,304 | 11,166 | 11,163"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys total revenue from operations in fiscal 2026, in millions of dollars.",
+        "value": 20158.0,
+        "page": 3,
+        "quote": "Total Revenue from Operations | 20,158 | 19,277 | 18,562"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates North America's share of Infosys's total revenue in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-8",
+      "Infosys-73",
+      "Infosys-214"
+     ],
+     "answer": "56.0770%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-8",
+      "Infosys-73",
+      "Infosys-214"
+     ],
+     "answer": "56.0770%",
+     "problem": "",
+     "usd": 0.000511175,
+     "form": {
+      "own_working": "Infosys reported fiscal 2026 North America revenue of $11,304 million and total revenue of $20,158 million. North America therefore accounted for 11,304 \u00f7 20,158 \u00d7 100 \u2248 56.1% of total revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-8",
+      "Infosys-73",
+      "Infosys-214"
+     ],
+     "answer": "56.0770%",
+     "problem": "",
+     "usd": 0.0093735,
+     "form": {
+      "own_working": "Infosys earned $11,304 million of its $20,158 million in fiscal 2026 revenue from North America. Dividing those figures gives 56.077%, which rounds to the 56.1% stated in the report.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.01040635,
+   "seconds": 9.020354270935059
+  },
+  "top_ten": {
+   "answer": "20.5000%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-9"
+   ],
+   "pages": [
+    "Infosys-61",
+    "Infosys-73",
+    "Infosys-9"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-61",
+      "Infosys-73",
+      "Infosys-9"
+     ],
+     "answer": "20.5000%",
+     "problem": "",
+     "usd": 0.0005010500000000001,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys fiscal 2026 total revenue contributed by its ten largest clients",
+        "value": 20.5,
+        "page": 3,
+        "quote": "our ten largest clients together accounted for approximately 20.5% of our total revenues"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Infosys\u2019s ten largest clients accounted for approximately 20.5% of total revenue in fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-61",
+      "Infosys-73",
+      "Infosys-9"
+     ],
+     "answer": "20.5000%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-61",
+      "Infosys-73",
+      "Infosys-9"
+     ],
+     "answer": "20.5000%",
+     "problem": "",
+     "usd": 0.0004603,
+     "form": {
+      "own_working": "Infosys\u2019s ten largest clients accounted for approximately 20.5% of total revenue in fiscal 2026, as stated on page 3. The draft gives the correct figure.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-61",
+      "Infosys-73",
+      "Infosys-9"
+     ],
+     "answer": "20.5000%",
+     "problem": "",
+     "usd": 0.008906,
+     "form": {
+      "own_working": "Page 3 of Infosys\u2019s 2026 annual report states that its ten largest clients accounted for approximately 20.5% of total revenue in fiscal 2026.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.00986735,
+   "seconds": 7.440516948699951
+  },
+  "attrition": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The provided pages do not report Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+   "cited": [],
+   "pages": [
+    "Infosys-220",
+    "Infosys-77",
+    "Infosys-82",
+    "Infosys-17"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-220",
+      "Infosys-83",
+      "Infosys-71"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.00048405000000000003,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not state Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "Infosys annual report 2026 voluntary employee attrition rate fiscal 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-220",
+      "Infosys-38",
+      "Infosys-76",
+      "Infosys-75"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.0005893,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not state Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "Infosys annual report 2026 voluntary employee attrition rate fiscal 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-220",
+      "Infosys-77",
+      "Infosys-82",
+      "Infosys-17"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not report Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+     "usd": 0.0005503,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not report Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+      "search": "Infosys annual report 2026 voluntary employee attrition rate fiscal 2026"
+     }
+    }
+   ],
+   "usd": 0.00162365,
+   "seconds": 6.348575830459595
+  },
+  "goodwill_share": {
+   "answer": "7.7709%",
+   "handed_over_because": "",
+   "cited": [
+    "Infosys-169"
+   ],
+   "pages": [
+    "Infosys-169",
+    "Infosys-203",
+    "Infosys-204",
+    "Infosys-200"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-209",
+      "Infosys-210",
+      "Infosys-211"
+     ],
+     "answer": "",
+     "problem": "not found: The pages do not provide Infosys\u2019s total goodwill and total assets at the end of fiscal 2026.",
+     "usd": 0.00040355,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The pages do not provide Infosys\u2019s total goodwill and total assets at the end of fiscal 2026.",
+      "search": "Infosys annual report 2026 consolidated balance sheet: goodwill and total assets as of March 31, 2026"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-209",
+      "Infosys-169",
+      "Infosys-205",
+      "Infosys-123"
+     ],
+     "answer": "7.7709%",
+     "problem": "",
+     "usd": 0.0005629249999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys's goodwill at the end of fiscal 2026.",
+        "value": 1278.0,
+        "page": 2,
+        "quote": "Goodwill | 2.9 | 1,278 | 1,182"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys's total assets at the end of fiscal 2026.",
+        "value": 16446.0,
+        "page": 2,
+        "quote": "Total assets |  | 16,446 | 17,419"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates goodwill as a percentage of total assets at the end of fiscal 2026.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-209",
+      "Infosys-169",
+      "Infosys-205",
+      "Infosys-123"
+     ],
+     "answer": "7.7709%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-209",
+      "Infosys-169",
+      "Infosys-205",
+      "Infosys-123"
+     ],
+     "answer": "7.7709%",
+     "problem": "",
+     "usd": 0.0005227999999999999,
+     "form": {
+      "own_working": "Infosys reported goodwill of $1,278 million and total assets of $16,446 million as of March 31, 2026. Goodwill was 1,278 \u00f7 16,446 \u00d7 100 = approximately 7.77% of total assets.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-209",
+      "Infosys-169",
+      "Infosys-205",
+      "Infosys-123"
+     ],
+     "answer": "7.7709%",
+     "problem": "formula: The inputs and formula are correct, but the calculation gives 7.7766%, not 7.7709%.",
+     "usd": 0.011886,
+     "form": {
+      "own_working": "At March 31, 2026, Infosys reported goodwill of $1,278 million and total assets of $16,446 million. Goodwill was $1,278 million \u00f7 $16,446 million \u00d7 100 = 7.7766% of total assets.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": false,
+      "on_page": true,
+      "problem": "The inputs and formula are correct, but the calculation gives 7.7766%, not 7.7709%.",
+      "search": "Infosys 2026 annual report consolidated balance sheet March 31, 2026 goodwill total assets"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Infosys-169",
+      "Infosys-203",
+      "Infosys-204",
+      "Infosys-200"
+     ],
+     "answer": "7.7709%",
+     "problem": "",
+     "usd": 0.0006591749999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Infosys goodwill at the end of fiscal 2026 (March 31, 2026), in dollars in millions.",
+        "value": 1278.0,
+        "page": 1,
+        "quote": "Goodwill | 2.9 | 1,278 | 1,182"
+       },
+       {
+        "name": "f2",
+        "meaning": "Infosys total assets at the end of fiscal 2026 (March 31, 2026), in dollars in millions.",
+        "value": 16446.0,
+        "page": 1,
+        "quote": "Total assets |  | 16,446 | 17,419"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Goodwill of $1,278 million divided by total assets of $16,446 million gives goodwill as a percentage of total assets.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Infosys-169",
+      "Infosys-203",
+      "Infosys-204",
+      "Infosys-200"
+     ],
+     "answer": "7.7709%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Infosys-169",
+      "Infosys-203",
+      "Infosys-204",
+      "Infosys-200"
+     ],
+     "answer": "7.7709%",
+     "problem": "",
+     "usd": 0.000578175,
+     "form": {
+      "own_working": "At March 31, 2026, Infosys reported goodwill of $1,278 million and total assets of $16,446 million. Goodwill was 1,278 \u00f7 16,446 \u00d7 100 = approximately 7.77% of total assets.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Infosys-169",
+      "Infosys-203",
+      "Infosys-204",
+      "Infosys-200"
+     ],
+     "answer": "7.7709%",
+     "problem": "",
+     "usd": 0.0112435,
+     "form": {
+      "own_working": "At March 31, 2026, Infosys reported goodwill of $1,278 million and total assets of $16,446 million. Dividing goodwill by total assets and multiplying by 100 gives approximately 7.77%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.025856125,
+   "seconds": 18.482765197753906
+  }
+ },
+ "facts": {
+  "growth_now": {
+   "name": "growth_now",
+   "area": "growth",
+   "kind": "percent",
+   "value": 4.570213207449292,
+   "shown": "4.6%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys total revenue in fiscal 2026 (dollars in millions).",
+     "value": 20158.0,
+     "page": 1,
+     "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+    },
+    {
+     "name": "f2",
+     "meaning": "Infosys total revenue in fiscal 2025 (dollars in millions).",
+     "value": 19277.0,
+     "page": 1,
+     "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+    }
+   ],
+   "formula": "(f1 - f2) / f2 * 100",
+   "pages": [
+    "Infosys-73",
+    "Infosys-77",
+    "Infosys-83"
+   ],
+   "note": "This calculates the percentage change in Infosys\u2019s total revenue from fiscal 2025 to fiscal 2026."
+  },
+  "growth_before": {
+   "name": "growth_before",
+   "area": "growth",
+   "kind": "percent",
+   "value": 3.8519556082318718,
+   "shown": "3.9%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys total revenue from operations for fiscal 2025, in dollars in millions.",
+     "value": 19277.0,
+     "page": 2,
+     "quote": "Total Revenue from Operations | 20,158 | 19,277 | 18,562"
+    },
+    {
+     "name": "f2",
+     "meaning": "Infosys total revenue from operations for fiscal 2024, in dollars in millions.",
+     "value": 18562.0,
+     "page": 2,
+     "quote": "Total Revenue from Operations | 20,158 | 19,277 | 18,562"
+    }
+   ],
+   "formula": "(f1 - f2) / f2 * 100",
+   "pages": [
+    "Infosys-73",
+    "Infosys-214",
+    "Infosys-61",
+    "Infosys-219"
+   ],
+   "note": "The fiscal 2025 total revenue increased from fiscal 2024; the formula calculates the percentage change."
+  },
+  "revenue": {
+   "name": "revenue",
+   "area": "growth",
+   "kind": "money",
+   "value": 20158.0,
+   "shown": "USD 20,158 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys total revenue in fiscal 2026, in millions of US dollars.",
+     "value": 20158.0,
+     "page": 1,
+     "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Infosys-73",
+    "Infosys-83",
+    "Infosys-76"
+   ],
+   "note": "Infosys reported total revenue of $20,158 million in fiscal 2026."
+  },
+  "op_margin_now": {
+   "name": "op_margin_now",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 20.3,
+   "shown": "20.3%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys fiscal 2026 operating profit as a percentage of revenues.",
+     "value": 20.3,
+     "page": 1,
+     "quote": "As a percentage of revenues | 20.3% | 21.1%"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Infosys-77",
+    "Infosys-73",
+    "Infosys-71"
+   ],
+   "note": "Infosys reported operating income (operating profit) was 20.3% of revenues in fiscal 2026."
+  },
+  "op_margin_before": {
+   "name": "op_margin_before",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 21.1,
+   "shown": "21.1%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys fiscal 2025 operating profit as a percentage of revenues",
+     "value": 21.1,
+     "page": 1,
+     "quote": "| As a percentage of revenues | 20.3% | 21.1% |"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Infosys-77",
+    "Infosys-73",
+    "Infosys-71"
+   ],
+   "note": "Infosys reported operating profit at 21.1% of revenues in fiscal 2025."
+  },
+  "net_margin": {
+   "name": "net_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 16.5,
+   "shown": "16.5%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys fiscal 2026 net profit as a percentage of revenues.",
+     "value": 16.5,
+     "page": 3,
+     "quote": "As a percentage of revenues | 16.5%"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Infosys-73",
+    "Infosys-85",
+    "Infosys-83"
+   ],
+   "note": "Infosys reported net profit as 16.5% of revenues in fiscal 2026."
+  },
+  "cash_margin": {
+   "name": "cash_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 20.03670999107054,
+   "shown": "20.0%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys net cash provided by operating activities in fiscal 2026, in millions of dollars.",
+     "value": 4039.0,
+     "page": 1,
+     "quote": "Net cash provided by operating activities | 4,039 | 4,351"
+    },
+    {
+     "name": "f2",
+     "meaning": "Infosys total revenue in fiscal 2026, in millions of dollars.",
+     "value": 20158.0,
+     "page": 2,
+     "quote": "Revenues | 20,158 | 19,277 | 881 | 4.6%"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Infosys-85",
+    "Infosys-73",
+    "Infosys-77"
+   ],
+   "note": "This calculates fiscal 2026 net cash provided by operating activities as a percentage of fiscal 2026 revenue."
+  },
+  "debt": {
+   "name": "debt",
+   "area": "debt",
+   "kind": "money",
+   "value": null,
+   "shown": "",
+   "why": "f1 = 0 is not printed on page 3",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Infosys-169",
+    "Infosys-224",
+    "Infosys-84",
+    "Infosys-192"
+   ]
+  },
+  "debt_to_equity": {
+   "name": "debt_to_equity",
+   "area": "debt",
+   "kind": "times",
+   "value": null,
+   "shown": "",
+   "why": "f1 = 0 is not printed on page 2",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Infosys-169",
+    "Infosys-192",
+    "Infosys-183",
+    "Infosys-202",
+    "Infosys-201"
+   ]
+  },
+  "interest_cover": {
+   "name": "interest_cover",
+   "area": "debt",
+   "kind": "times",
+   "value": 86.91489361702128,
+   "shown": "86.91 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys fiscal 2026 reported operating profit (operating income), in millions of dollars.",
+     "value": 4085.0,
+     "page": 1,
+     "quote": "Reported Operating profit | 4,085 | 4,071 | 14"
+    },
+    {
+     "name": "f2",
+     "meaning": "Infosys fiscal 2026 finance cost (interest expense), in millions of dollars.",
+     "value": 47.0,
+     "page": 3,
+     "quote": "Finance cost |  | 47 | 49 | 56"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Infosys-77",
+    "Infosys-79",
+    "Infosys-173"
+   ],
+   "note": "Fiscal 2026 operating income divided by finance cost is expressed as a ratio in times."
+  },
+  "current_ratio": {
+   "name": "current_ratio",
+   "area": "risk",
+   "kind": "times",
+   "value": 1.9782451051486585,
+   "shown": "1.98 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys total current assets at the end of fiscal 2026, in millions of dollars.",
+     "value": 10912.0,
+     "page": 2,
+     "quote": "| Total current assets |  | 10,912 | 11,359 |"
+    },
+    {
+     "name": "f2",
+     "meaning": "Infosys total current liabilities at the end of fiscal 2026, in millions of dollars.",
+     "value": 5516.0,
+     "page": 2,
+     "quote": "| Total current liabilities |  | 5,516 | 5,012 |"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Infosys-241",
+    "Infosys-169",
+    "Infosys-194"
+   ],
+   "note": "Dividing Infosys's fiscal 2026 total current assets by total current liabilities gives the requested ratio."
+  },
+  "america_share": {
+   "name": "america_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 56.076991765056064,
+   "shown": "56.1%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys revenue from North America in fiscal 2026, in millions of dollars.",
+     "value": 11304.0,
+     "page": 3,
+     "quote": "North America | 11,304 | 11,166 | 11,163"
+    },
+    {
+     "name": "f2",
+     "meaning": "Infosys total revenue from operations in fiscal 2026, in millions of dollars.",
+     "value": 20158.0,
+     "page": 3,
+     "quote": "Total Revenue from Operations | 20,158 | 19,277 | 18,562"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Infosys-8",
+    "Infosys-73",
+    "Infosys-214"
+   ],
+   "note": "This calculates North America's share of Infosys's total revenue in fiscal 2026."
+  },
+  "top_ten": {
+   "name": "top_ten",
+   "area": "risk",
+   "kind": "percent",
+   "value": 20.5,
+   "shown": "20.5%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys fiscal 2026 total revenue contributed by its ten largest clients",
+     "value": 20.5,
+     "page": 3,
+     "quote": "our ten largest clients together accounted for approximately 20.5% of our total revenues"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Infosys-61",
+    "Infosys-73",
+    "Infosys-9"
+   ],
+   "note": "Infosys\u2019s ten largest clients accounted for approximately 20.5% of total revenue in fiscal 2026."
+  },
+  "attrition": {
+   "name": "attrition",
+   "area": "risk",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The provided pages do not report Infosys\u2019s voluntary employee attrition rate for fiscal 2026.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Infosys-220",
+    "Infosys-77",
+    "Infosys-82",
+    "Infosys-17"
+   ]
+  },
+  "goodwill_share": {
+   "name": "goodwill_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 7.770886537759941,
+   "shown": "7.8%",
+   "why": "",
+   "warnings": [
+    "needed 3 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Infosys goodwill at the end of fiscal 2026 (March 31, 2026), in dollars in millions.",
+     "value": 1278.0,
+     "page": 1,
+     "quote": "Goodwill | 2.9 | 1,278 | 1,182"
+    },
+    {
+     "name": "f2",
+     "meaning": "Infosys total assets at the end of fiscal 2026 (March 31, 2026), in dollars in millions.",
+     "value": 16446.0,
+     "page": 1,
+     "quote": "Total assets |  | 16,446 | 17,419"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Infosys-169",
+    "Infosys-203",
+    "Infosys-204",
+    "Infosys-200"
+   ],
+   "note": "Goodwill of $1,278 million divided by total assets of $16,446 million gives goodwill as a percentage of total assets."
+  }
+ },
+ "card": {
+  "growth": [
+   "watch",
+   "decided by revenue growth, latest year"
+  ],
+  "profitability": [
+   "strong",
+   "decided by operating margin, latest year"
+  ],
+  "debt": [
+   "strong",
+   "decided by operating income divided by interest expense; missing: debt divided by equity"
+  ],
+  "risk": [
+   "strong",
+   "decided by current assets divided by current liabilities"
+  ]
+ },
+ "advice": "Go ahead",
+ "risks": [],
+ "risks_dropped": [
+  {
+   "title": "Client data exposure",
+   "statement": "A breach involving client information could disrupt services and expose Infosys to claims that its contracts may not cap.",
+   "quote": "Security breaches, employee misappropriation, unauthorized access, human or technological error could lead, and in some cases has led, to unauthorized disclosure of sensitive data. Many of our client agreements do not limit our potential liability for breaches of confidentiality.",
+   "page": 10,
+   "page_id": "Infosys-23",
+   "why": "the quote is not on the page word for word"
+  },
+  {
+   "title": "TriZetto trade secret lawsuit",
+   "statement": "A lawsuit accusing Infosys of misusing software trade secrets could lead to an injunction that affects its services or products.",
+   "quote": "For example, on August 23, 2024, Cognizant TriZetto Software Group, Inc. (\u201cTriZetto\u201d) filed a lawsuit against us in the United States District Court for the Northern District of Texas. The lawsuit asserts claims for misappropriation of TriZetto trade secrets relating to its Facets and QNXT software products, breach of contract, and unfair competition.",
+   "page": 8,
+   "page_id": "Infosys-31",
+   "why": "The quote confirms the trade secret allegations but does not mention a possible injunction or any effect on Infosys\u2019s services or products."
+  },
+  {
+   "title": "Visa classification investigation",
+   "statement": "A U.S. Justice Department investigation into how Infosys classified some visa employees creates uncertainty about its legal and business exposure.",
+   "quote": "The U.S. Department of Justice (\u201cDOJ\u201d) is conducting an investigation regarding how the Company classified certain H-1B visa-recipient employees in immigration documents filed with certain U.S. government authorities. The Company is engaged in discussions with the DOJ regarding its ongoing investigation and continues its own inquiry regarding the matter.",
+   "page": 7,
+   "page_id": "Infosys-63",
+   "why": "The quote confirms the ongoing investigation into the classification of certain H-1B employees but does not describe uncertainty about Infosys\u2019s legal or business exposure."
+  }
+ ],
+ "writing": [
+  {
+   "words": {
+    "summary": "Go ahead with the Infosys outsourcing contract. Profitability is strong even though the operating margin fell. The debt rating is strong because operating income comfortably covered interest expense. The risk rating is strong because short-term assets exceeded short-term liabilities. Growth remains on watch despite picking up in the latest year. Check the missing debt and staff departure figures before signing.",
+    "growth": "Growth is on watch because revenue grew by {growth_now} in the latest year. That was faster than the {growth_before} recorded the year before. Revenue reached {revenue} in the latest year. The pickup shows that sales grew faster, but the rating rests on the latest growth rate.",
+    "profitability": "Profitability is strong. The operating margin, or the share of revenue left after operating costs, was {op_margin_now} in the latest year, down from {op_margin_before} the year before. After all expenses, profit was {net_margin} of revenue. Cash generated by normal business operations was {cash_margin} of revenue.",
+    "debt": "The debt rating is strong because operating income was {interest_cover} the interest expense. That shows how comfortably earnings from normal operations covered interest payments. Total debt excluding leases and debt compared with the owners\u2019 stake in the company could not be confirmed. Look up both figures before signing.",
+    "risk": "The risk rating is strong because assets available in the short term were {current_ratio} short-term obligations. The reported Americas revenue share was {america_share}, but the exact region was not specified. The largest clients as a group accounted for {top_ten} of revenue. Goodwill, the extra value recorded when buying businesses, was {goodwill_share} of assets. The voluntary staff departure rate could not be confirmed; look it up.",
+    "conditions": [
+     "Check total debt excluding leases and how it compares with the owners\u2019 stake in the company.",
+     "Look up the share of staff who chose to leave.",
+     "Confirm which region the reported Americas revenue share covers."
+    ]
+   },
+   "problem": ""
+  }
+ ],
+ "pages": 255,
+ "seconds": {
+  "indexing": 19.49217987060547,
+  "questions": 29.37813973426819,
+  "risks and writing": 22.723684310913086
+ },
+ "usd": {
+  "questions": 0.14616515,
+  "risks": 0.0038737999999999997,
+  "writing": 0.011002
+ }
+}

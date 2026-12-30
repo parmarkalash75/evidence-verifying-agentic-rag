@@ -1,0 +1,11 @@
+version,page,questions,wrong,wrong_pct
+basic,page available,785,44,5.6
+labels,page available,785,39,5.0
+rerank,page available,785,37,4.7
+two_way,page available,785,36,4.6
+agent3,page available,785,20,2.5
+rerank,page taken out,196,20,10.2
+two_way,page taken out,196,19,9.7
+labels,page taken out,196,17,8.7
+basic,page taken out,196,16,8.2
+agent3,page taken out,196,14,7.1

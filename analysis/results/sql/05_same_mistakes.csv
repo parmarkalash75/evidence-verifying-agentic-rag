@@ -1,0 +1,10 @@
+two_way_result,agent3_result,questions
+refused,refused,168
+refused,right,28
+refused,wrong,2
+right,right,685
+right,refused,40
+right,wrong,3
+wrong,wrong,29
+wrong,refused,15
+wrong,right,11

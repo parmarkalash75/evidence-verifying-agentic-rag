@@ -1,0 +1,22 @@
+version,source_of_the_wrong_answer,wrong,pct_of_wrong
+agent3,"1 right page, misread",8,24.0
+agent3,"2 same company and year, another page",7,21.0
+agent3,"3 same company, another year",14,41.0
+agent3,4 another company,5,15.0
+basic,"1 right page, misread",10,17.0
+basic,"2 same company and year, another page",5,8.0
+basic,"3 same company, another year",27,45.0
+basic,4 another company,18,30.0
+labels,"1 right page, misread",16,29.0
+labels,"2 same company and year, another page",12,21.0
+labels,"3 same company, another year",21,38.0
+labels,4 another company,6,11.0
+labels,5 no page cited,1,2.0
+rerank,"1 right page, misread",13,23.0
+rerank,"2 same company and year, another page",19,33.0
+rerank,"3 same company, another year",18,32.0
+rerank,4 another company,7,12.0
+two_way,"1 right page, misread",13,24.0
+two_way,"2 same company and year, another page",14,25.0
+two_way,"3 same company, another year",21,38.0
+two_way,4 another company,7,13.0

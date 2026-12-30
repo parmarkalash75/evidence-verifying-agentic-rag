@@ -1,0 +1,2391 @@
+{
+ "company": "Accenture",
+ "questions": {
+  "growth_now": "By what percentage did Accenture's total revenue change from fiscal 2024 to fiscal 2025?",
+  "growth_before": "By what percentage did Accenture's total revenue change from fiscal 2023 to fiscal 2024?",
+  "revenue": "What was Accenture's total revenue in fiscal 2025, in millions of US dollars?",
+  "op_margin_now": "What was Accenture's operating income as a percentage of total revenue in fiscal 2025?",
+  "op_margin_before": "What was Accenture's operating income as a percentage of total revenue in fiscal 2024?",
+  "net_margin": "What was Accenture's net income as a percentage of total revenue in fiscal 2025?",
+  "cash_margin": "What was Accenture's net cash from operating activities as a percentage of total revenue in fiscal 2025?",
+  "debt": "What was Accenture's total debt at the end of fiscal 2025, short-term plus long-term borrowings without lease liabilities, in millions of US dollars?",
+  "debt_to_equity": "What was Accenture's total debt (short-term plus long-term borrowings, without lease liabilities) divided by its total equity at the end of fiscal 2025?",
+  "interest_cover": "What was Accenture's operating income divided by its interest expense (finance cost) in fiscal 2025?",
+  "current_ratio": "What were Accenture's total current assets divided by its total current liabilities at the end of fiscal 2025?",
+  "america_share": "What percentage of Accenture's total revenue in fiscal 2025 came from North America (or the Americas or the United States, whichever the report gives)?",
+  "top_ten": "What percentage of Accenture's total revenue in fiscal 2025 came from its ten largest clients?",
+  "attrition": "What was Accenture's voluntary employee attrition rate in fiscal 2025?",
+  "goodwill_share": "What was Accenture's goodwill as a percentage of total assets at the end of fiscal 2025?"
+ },
+ "answers": {
+  "growth_now": {
+   "answer": "7.3610%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-39"
+   ],
+   "pages": [
+    "Accenture-40",
+    "Accenture-35",
+    "Accenture-39"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-40",
+      "Accenture-35",
+      "Accenture-39"
+     ],
+     "answer": "7.3610%",
+     "problem": "",
+     "usd": 0.0006421749999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture total revenue in fiscal 2025, in millions of U.S. dollars.",
+        "value": 69673.0,
+        "page": 3,
+        "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture total revenue in fiscal 2024, in millions of U.S. dollars.",
+        "value": 64896.0,
+        "page": 3,
+        "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+       }
+      ],
+      "formula": "(f1 - f2) / f2 * 100",
+      "unit": "percent",
+      "note": "Accenture's total revenue increased from fiscal 2024 to fiscal 2025 by the percentage calculated from the reported totals.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-40",
+      "Accenture-35",
+      "Accenture-39"
+     ],
+     "answer": "7.3610%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-40",
+      "Accenture-35",
+      "Accenture-39"
+     ],
+     "answer": "7.3610%",
+     "problem": "",
+     "usd": 0.0005817999999999999,
+     "form": {
+      "own_working": "Accenture\u2019s total revenue rose from $64,896 million in fiscal 2024 to $69,673 million in fiscal 2025. That is an increase of about 7.36% (approximately 7.4%).",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-40",
+      "Accenture-35",
+      "Accenture-39"
+     ],
+     "answer": "7.3610%",
+     "problem": "",
+     "usd": 0.011656,
+     "form": {
+      "own_working": "Accenture\u2019s total revenue increased from $64,896 million in fiscal 2024 to $69,673 million in fiscal 2025. The percentage increase was (69,673 \u2212 64,896) \u00f7 64,896 \u00d7 100 = 7.3610%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.012879975,
+   "seconds": 6.732212543487549
+  },
+  "growth_before": {
+   "answer": "1.2240%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-101"
+   ],
+   "pages": [
+    "Accenture-40",
+    "Accenture-74",
+    "Accenture-101",
+    "Accenture-8"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-40",
+      "Accenture-35",
+      "Accenture-39"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not include Accenture\u2019s fiscal 2023 total revenue, which is needed to calculate the percentage change to fiscal 2024.",
+     "usd": 0.0005866749999999999,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not include Accenture\u2019s fiscal 2023 total revenue, which is needed to calculate the percentage change to fiscal 2024.",
+      "search": "Accenture annual report fiscal 2023 total revenues and fiscal 2024 total revenues"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-40",
+      "Accenture-74",
+      "Accenture-101",
+      "Accenture-8"
+     ],
+     "answer": "1.2240%",
+     "problem": "",
+     "usd": 0.00063705,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture total revenue for fiscal 2024, in thousands of U.S. dollars.",
+        "value": 64896464.0,
+        "page": 3,
+        "quote": "Total | $69,672,977 | $64,896,464 | $64,111,745"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture total revenue for fiscal 2023, in thousands of U.S. dollars.",
+        "value": 64111745.0,
+        "page": 3,
+        "quote": "Total | $69,672,977 | $64,896,464 | $64,111,745"
+       }
+      ],
+      "formula": "(f1 - f2) / f2 * 100",
+      "unit": "percent",
+      "note": "The fiscal 2024 and fiscal 2023 total revenue figures give the percentage change from fiscal 2023 to fiscal 2024.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-40",
+      "Accenture-74",
+      "Accenture-101",
+      "Accenture-8"
+     ],
+     "answer": "1.2240%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-40",
+      "Accenture-74",
+      "Accenture-101",
+      "Accenture-8"
+     ],
+     "answer": "1.2240%",
+     "problem": "",
+     "usd": 0.0006358,
+     "form": {
+      "own_working": "Accenture\u2019s total revenue increased from $64,111,745 thousand in fiscal 2023 to $64,896,464 thousand in fiscal 2024. The percentage change is (64,896,464 \u2212 64,111,745) \u00f7 64,111,745 \u00d7 100 \u2248 1.224%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-40",
+      "Accenture-74",
+      "Accenture-101",
+      "Accenture-8"
+     ],
+     "answer": "1.2240%",
+     "problem": "",
+     "usd": 0.010736,
+     "form": {
+      "own_working": "Accenture\u2019s total revenue increased by 1.2240% from fiscal 2023 to fiscal 2024: ($64,896,464 \u2212 $64,111,745) \u00f7 $64,111,745 \u00d7 100, using the figures in thousands of U.S. dollars on page 3.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.012595525,
+   "seconds": 10.097189664840698
+  },
+  "revenue": {
+   "answer": "$69,673 million",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-39"
+   ],
+   "pages": [
+    "Accenture-35",
+    "Accenture-36",
+    "Accenture-39"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-35",
+      "Accenture-36",
+      "Accenture-39"
+     ],
+     "answer": "$69,673 million",
+     "problem": "",
+     "usd": 0.0005636749999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture total revenue in fiscal 2025",
+        "value": 69673.0,
+        "page": 3,
+        "quote": "Total Revenues | $69,673 | $64,896"
+       }
+      ],
+      "formula": "f1",
+      "unit": "million dollars",
+      "note": "Accenture's total revenue in fiscal 2025 was $69,673 million.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-35",
+      "Accenture-36",
+      "Accenture-39"
+     ],
+     "answer": "$69,673 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-35",
+      "Accenture-36",
+      "Accenture-39"
+     ],
+     "answer": "$69,673 million",
+     "problem": "",
+     "usd": 0.000526425,
+     "form": {
+      "own_working": "Accenture reported total revenues of $69,673 million for fiscal 2025 on page 3. The draft gives the correct figure and units.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-35",
+      "Accenture-36",
+      "Accenture-39"
+     ],
+     "answer": "$69,673 million",
+     "problem": "",
+     "usd": 0.0104285,
+     "form": {
+      "own_working": "The Total Revenues row on page 3 reports Accenture\u2019s fiscal 2025 revenue as $69,673 million.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0115186,
+   "seconds": 4.624408006668091
+  },
+  "op_margin_now": {
+   "answer": "14.6771%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-39",
+    "Accenture-40"
+   ],
+   "pages": [
+    "Accenture-41",
+    "Accenture-40",
+    "Accenture-39"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.6771%",
+     "problem": "",
+     "usd": 0.00066705,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture fiscal 2025 total operating income (GAAP), in millions of U.S. dollars.",
+        "value": 10226.0,
+        "page": 2,
+        "quote": "Total | $10,226 | 14.7%"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture fiscal 2025 total revenue, in millions of U.S. dollars.",
+        "value": 69673.0,
+        "page": 3,
+        "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Fiscal 2025 operating income divided by total revenue gives operating income as a percentage of revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.6771%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.6771%",
+     "problem": "",
+     "usd": 0.000549425,
+     "form": {
+      "own_working": "Accenture's fiscal 2025 operating income was $10,226 million and total revenue was $69,673 million. Operating income as a percentage of revenue was $10,226 \u00f7 $69,673 \u00d7 100 = 14.7%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.6771%",
+     "problem": "",
+     "usd": 0.0102985,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2025 operating income was $10,226 million on total revenue of $69,673 million. Dividing operating income by revenue and multiplying by 100 gives 14.7%, matching the reported operating margin.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011514975,
+   "seconds": 6.870816946029663
+  },
+  "op_margin_before": {
+   "answer": "14.7867%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-39",
+    "Accenture-40"
+   ],
+   "pages": [
+    "Accenture-41",
+    "Accenture-40",
+    "Accenture-39"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.7867%",
+     "problem": "",
+     "usd": 0.00064755,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture fiscal 2024 operating income, in millions of U.S. dollars.",
+        "value": 9596.0,
+        "page": 2,
+        "quote": "Total | $10,226 | 14.7% | $9,596 | 14.8% | $630"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture fiscal 2024 total revenues, in millions of U.S. dollars.",
+        "value": 64896.0,
+        "page": 3,
+        "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Fiscal 2024 operating income was approximately 14.8% of total revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.7867%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.7867%",
+     "problem": "",
+     "usd": 0.000557425,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2024 operating income was $9,596 million and total revenue was $64,896 million. $9,596 \u00f7 $64,896 \u00d7 100 = 14.7867%, or approximately 14.8%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-41",
+      "Accenture-40",
+      "Accenture-39"
+     ],
+     "answer": "14.7867%",
+     "problem": "",
+     "usd": 0.0103285,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2024 operating income was $9,596 million and total revenue was $64,896 million. Dividing operating income by total revenue and multiplying by 100 gives 14.8%, matching the reported operating margin.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011533475,
+   "seconds": 6.973013639450073
+  },
+  "net_margin": {
+   "answer": "11.2417%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-62"
+   ],
+   "pages": [
+    "Accenture-41",
+    "Accenture-63",
+    "Accenture-62",
+    "Accenture-67"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-41",
+      "Accenture-35",
+      "Accenture-40"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages show fiscal 2025 total revenue but do not state net income, so the percentage cannot be determined from them.",
+     "usd": 0.000670425,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages show fiscal 2025 total revenue but do not state net income, so the percentage cannot be determined from them.",
+      "search": "Accenture 2025 annual report Consolidated Statements of Income fiscal 2025 net income"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-41",
+      "Accenture-63",
+      "Accenture-62",
+      "Accenture-67"
+     ],
+     "answer": "11.2417%",
+     "problem": "",
+     "usd": 0.0006368,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture fiscal 2025 net income, in thousands of U.S. dollars.",
+        "value": 7832400.0,
+        "page": 3,
+        "quote": "NET INCOME | 7,832,400"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture fiscal 2025 total revenue, in thousands of U.S. dollars.",
+        "value": 69672977.0,
+        "page": 3,
+        "quote": "Revenues | $69,672,977"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Accenture's fiscal 2025 net income was about 11.2% of its revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-41",
+      "Accenture-63",
+      "Accenture-62",
+      "Accenture-67"
+     ],
+     "answer": "11.2417%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-41",
+      "Accenture-63",
+      "Accenture-62",
+      "Accenture-67"
+     ],
+     "answer": "11.2417%",
+     "problem": "",
+     "usd": 0.0005760499999999999,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2025 net income was $7,832,400 thousand and revenue was $69,672,977 thousand. Net income was about 11.24% of revenue.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-41",
+      "Accenture-63",
+      "Accenture-62",
+      "Accenture-67"
+     ],
+     "answer": "11.2417%",
+     "problem": "",
+     "usd": 0.010711,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2025 net income was 11.24% of total revenue: $7,832,400 thousand \u00f7 $69,672,977 thousand \u00d7 100.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.012594275,
+   "seconds": 8.869100570678711
+  },
+  "cash_margin": {
+   "answer": "16.4684%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-39",
+    "Accenture-43"
+   ],
+   "pages": [
+    "Accenture-43",
+    "Accenture-41",
+    "Accenture-39"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-43",
+      "Accenture-41",
+      "Accenture-39"
+     ],
+     "answer": "16.4684%",
+     "problem": "",
+     "usd": 0.000562675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture's net cash provided by operating activities in fiscal 2025, in millions of U.S. dollars.",
+        "value": 11474.0,
+        "page": 1,
+        "quote": "Operating activities | $11,474"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture's total revenue in fiscal 2025, in millions of U.S. dollars.",
+        "value": 69673.0,
+        "page": 3,
+        "quote": "Total Revenues | $69,673"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "This calculates fiscal 2025 net cash from operating activities as a percentage of total revenue.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-43",
+      "Accenture-41",
+      "Accenture-39"
+     ],
+     "answer": "16.4684%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-43",
+      "Accenture-41",
+      "Accenture-39"
+     ],
+     "answer": "16.4684%",
+     "problem": "",
+     "usd": 0.000528175,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2025 net cash from operating activities was $11,474 million, and total revenue was $69,673 million. The calculation $11,474 \u00f7 $69,673 \u00d7 100 gives approximately 16.47%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-43",
+      "Accenture-41",
+      "Accenture-39"
+     ],
+     "answer": "16.4684%",
+     "problem": "",
+     "usd": 0.0108635,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2025 net cash provided by operating activities was $11,474 million (page 1), and total revenue was $69,673 million (page 3). Dividing $11,474 million by $69,673 million and multiplying by 100 gives 16.4684%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011954349999999999,
+   "seconds": 8.765270948410034
+  },
+  "debt": {
+   "answer": "$5,148.6530 million",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-61"
+   ],
+   "pages": [
+    "Accenture-61",
+    "Accenture-80",
+    "Accenture-74",
+    "Accenture-22"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-83",
+      "Accenture-84",
+      "Accenture-43"
+     ],
+     "answer": "",
+     "problem": "the formula could not be worked out: not allowed in a formula: (f1 / 1, 0)",
+     "usd": 0.0010798,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture's total outstanding debt excluding finance leases, as of August 31, 2025, in thousands of U.S. dollars.",
+        "value": 5100000.0,
+        "page": 1,
+        "quote": "Total | $5,100,000"
+       }
+      ],
+      "formula": "f1 / 1,000",
+      "unit": "million dollars",
+      "note": "The report gives total outstanding debt excluding finance leases as $5,100,000 thousand, which is $5,100 million.",
+      "search": ""
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-83",
+      "Accenture-61",
+      "Accenture-92",
+      "Accenture-79"
+     ],
+     "answer": "$5,148.6530 million",
+     "problem": "",
+     "usd": 0.00102305,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture's current portion of long-term debt and bank borrowings at August 31, 2025, in thousands of U.S. dollars.",
+        "value": 114484.0,
+        "page": 2,
+        "quote": "Current portion of long-term debt and bank borrowings | $114,484 | $946,229"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture's long-term debt at August 31, 2025, in thousands of U.S. dollars.",
+        "value": 5034169.0,
+        "page": 2,
+        "quote": "Long-term debt | 5,034,169 | 78,628"
+       }
+      ],
+      "formula": "(f1 + f2) / 1000",
+      "unit": "million dollars",
+      "note": "Adds Accenture's current and long-term debt at fiscal 2025 year-end and converts the reported thousands of U.S. dollars to millions, without adding separately reported lease liabilities.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-83",
+      "Accenture-61",
+      "Accenture-92",
+      "Accenture-79"
+     ],
+     "answer": "$5,148.6530 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-83",
+      "Accenture-61",
+      "Accenture-92",
+      "Accenture-79"
+     ],
+     "answer": "$5,148.6530 million",
+     "problem": "item, formula, on_page: The figures sum correctly, but the reported debt totals include \u201cOther\u201d amounts that primarily include finance lease liabilities, and the pages do not isolate the amount to exclude.",
+     "usd": 0.0011918,
+     "form": {
+      "own_working": "The page reports $114.484 million of current debt and $5,034.169 million of long-term debt, totaling $5,148.653 million. However, the debt note says the \u201cOther\u201d amounts primarily include finance lease liabilities and does not give their separate amount, so the total excluding lease liabilities cannot be determined from these pages.",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": false,
+      "on_page": false,
+      "problem": "The figures sum correctly, but the reported debt totals include \u201cOther\u201d amounts that primarily include finance lease liabilities, and the pages do not isolate the amount to exclude.",
+      "search": "Accenture fiscal 2025 finance lease liabilities breakdown included in other current and long-term debt"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-61",
+      "Accenture-80",
+      "Accenture-74",
+      "Accenture-22"
+     ],
+     "answer": "$5,148.6530 million",
+     "problem": "",
+     "usd": 0.0007636749999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture's current portion of long-term debt and bank borrowings at August 31, 2025.",
+        "value": 114484.0,
+        "page": 1,
+        "quote": "Current portion of long-term debt and bank borrowings | $114,484"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture's long-term debt at August 31, 2025.",
+        "value": 5034169.0,
+        "page": 1,
+        "quote": "Long-term debt | 5,034,169"
+       }
+      ],
+      "formula": "(f1 + f2) / 1000",
+      "unit": "million dollars",
+      "note": "The balance sheet lists short-term borrowings and long-term debt separately from lease liabilities, so their sum gives total debt excluding leases in millions of U.S. dollars.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-61",
+      "Accenture-80",
+      "Accenture-74",
+      "Accenture-22"
+     ],
+     "answer": "$5,148.6530 million",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-61",
+      "Accenture-80",
+      "Accenture-74",
+      "Accenture-22"
+     ],
+     "answer": "$5,148.6530 million",
+     "problem": "",
+     "usd": 0.0007943,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2025 short-term borrowings were $114,484 thousand and long-term debt was $5,034,169 thousand. Their sum is $5,148.653 million, excluding lease liabilities.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-61",
+      "Accenture-80",
+      "Accenture-74",
+      "Accenture-22"
+     ],
+     "answer": "$5,148.6530 million",
+     "problem": "",
+     "usd": 0.011486,
+     "form": {
+      "own_working": "Accenture\u2019s total debt excluding lease liabilities at August 31, 2025 was US$5,148.653 million: ($114,484 thousand in current borrowings + $5,034,169 thousand in long-term debt) \u00f7 1,000.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.016338625,
+   "seconds": 38.12637782096863
+  },
+  "debt_to_equity": {
+   "answer": "I don't know",
+   "handed_over_because": "item: The reported debt totals include finance lease liabilities; use the commercial paper and senior notes carrying amounts and add any non-lease portion of \u201cOther\u201d only if it can be verified.",
+   "cited": [],
+   "pages": [
+    "Accenture-83",
+    "Accenture-66",
+    "Accenture-84",
+    "Accenture-61",
+    "Accenture-79"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-83",
+      "Accenture-92",
+      "Accenture-43"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state total equity, and they do not separately identify any non-lease amounts included in \u201cOther\u201d borrowings, so the requested ratio cannot be determined.",
+     "usd": 0.000652425,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "times",
+      "note": "The provided pages do not state total equity, and they do not separately identify any non-lease amounts included in \u201cOther\u201d borrowings, so the requested ratio cannot be determined.",
+      "search": "Accenture 2025 annual report consolidated balance sheets total shareholders\u2019 equity and Note 10 breakdown of non-lease \u201cOther\u201d borrowings."
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-83",
+      "Accenture-64",
+      "Accenture-65",
+      "Accenture-66"
+     ],
+     "answer": "0.158184x",
+     "problem": "",
+     "usd": 0.0011179249999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture's total outstanding debt principal, excluding finance leases, at August 31, 2025.",
+        "value": 5100000.0,
+        "page": 1,
+        "quote": "Total | $5,100,000"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture's total shareholders\u2019 equity at August 31, 2025.",
+        "value": 32240967.0,
+        "page": 4,
+        "quote": "Total Shareholders\u2019 Equity $32,240,967"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "Accenture's debt excluding finance leases divided by total shareholders\u2019 equity is expressed as a ratio in times.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-83",
+      "Accenture-64",
+      "Accenture-65",
+      "Accenture-66"
+     ],
+     "answer": "0.158184x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-83",
+      "Accenture-64",
+      "Accenture-65",
+      "Accenture-66"
+     ],
+     "answer": "0.158184x",
+     "problem": "item: The $5,100,000 figure is scheduled principal payments, not the carrying amount of short- and long-term borrowings excluding lease liabilities.",
+     "usd": 0.00094455,
+     "form": {
+      "own_working": "Excluding finance lease liabilities, debt at August 31, 2025 was $99,963 of commercial paper plus $4,967,226 of long-term notes, or $5,067,189. Dividing by total shareholders\u2019 equity of $32,240,967 gives approximately 0.157x (15.7%).",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": true,
+      "on_page": true,
+      "problem": "The $5,100,000 figure is scheduled principal payments, not the carrying amount of short- and long-term borrowings excluding lease liabilities.",
+      "search": ""
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-83",
+      "Accenture-66",
+      "Accenture-84",
+      "Accenture-61",
+      "Accenture-79"
+     ],
+     "answer": "0.159693x",
+     "problem": "",
+     "usd": 0.0013254249999999999,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture plc's current portion of long-term debt and bank borrowings at the end of fiscal 2025, in thousands of U.S. dollars.",
+        "value": 114484.0,
+        "page": 4,
+        "quote": "Current portion of long-term debt and bank borrowings | $114,484"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture plc's long-term debt at the end of fiscal 2025, in thousands of U.S. dollars.",
+        "value": 5034169.0,
+        "page": 4,
+        "quote": "Long-term debt | 5,034,169"
+       },
+       {
+        "name": "f3",
+        "meaning": "Accenture plc's total shareholders\u2019 equity at the end of fiscal 2025, in thousands of U.S. dollars.",
+        "value": 32240967.0,
+        "page": 4,
+        "quote": "Total shareholders\u2019 equity | 32,240,967"
+       }
+      ],
+      "formula": "(f1 + f2) / f3",
+      "unit": "times",
+      "note": "This divides reported short-term and long-term debt by total shareholders\u2019 equity, excluding the separately listed lease liabilities.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-83",
+      "Accenture-66",
+      "Accenture-84",
+      "Accenture-61",
+      "Accenture-79"
+     ],
+     "answer": "0.159693x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-83",
+      "Accenture-66",
+      "Accenture-84",
+      "Accenture-61",
+      "Accenture-79"
+     ],
+     "answer": "0.159693x",
+     "problem": "",
+     "usd": 0.000795925,
+     "form": {
+      "own_working": "Accenture\u2019s short-term and long-term borrowings, excluding lease liabilities, were $114,484 thousand + $5,034,169 thousand = $5,148,653 thousand. Dividing by total shareholders\u2019 equity of $32,240,967 thousand gives 0.159693\u00d7 (about 16.0%).",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-83",
+      "Accenture-66",
+      "Accenture-84",
+      "Accenture-61",
+      "Accenture-79"
+     ],
+     "answer": "0.159693x",
+     "problem": "item: The reported debt totals include finance lease liabilities; use the commercial paper and senior notes carrying amounts and add any non-lease portion of \u201cOther\u201d only if it can be verified.",
+     "usd": 0.0153785,
+     "form": {
+      "own_working": "Accenture\u2019s separately identified non-lease borrowings had a carrying value of $5,067,189 thousand ($99,963 thousand in commercial paper plus $4,967,226 thousand in senior notes), or 0.15717\u00d7 total equity of $32,240,967 thousand. The debt note describes the remaining debt as primarily finance leases, so the exact lease-excluded carrying-value ratio cannot be determined from these pages.",
+      "company": true,
+      "period": true,
+      "item": false,
+      "formula": true,
+      "on_page": true,
+      "problem": "The reported debt totals include finance lease liabilities; use the commercial paper and senior notes carrying amounts and add any non-lease portion of \u201cOther\u201d only if it can be verified.",
+      "search": "Accenture 2025 Form 10-K August 31 2025 borrowings and indebtedness Other debt finance lease liabilities current and noncurrent carrying amounts breakdown"
+     }
+    }
+   ],
+   "usd": 0.02021475,
+   "seconds": 38.77133893966675
+  },
+  "interest_cover": {
+   "answer": "44.6550x",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-41"
+   ],
+   "pages": [
+    "Accenture-41",
+    "Accenture-89",
+    "Accenture-79"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-41",
+      "Accenture-89",
+      "Accenture-79"
+     ],
+     "answer": "44.6550x",
+     "problem": "",
+     "usd": 0.00061455,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture fiscal 2025 total operating income (GAAP), in millions of U.S. dollars.",
+        "value": 10226.0,
+        "page": 1,
+        "quote": "Total | $10,226 | $615"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture fiscal 2025 interest expense, in millions of U.S. dollars.",
+        "value": 229.0,
+        "page": 1,
+        "quote": "Interest expense for fiscal 2025 was $229 million"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "Fiscal 2025 GAAP operating income divided by fiscal 2025 interest expense.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-41",
+      "Accenture-89",
+      "Accenture-79"
+     ],
+     "answer": "44.6550x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-41",
+      "Accenture-89",
+      "Accenture-79"
+     ],
+     "answer": "44.6550x",
+     "problem": "",
+     "usd": 0.000584675,
+     "form": {
+      "own_working": "Accenture\u2019s fiscal 2025 GAAP operating income was $10,226 million and its interest expense was $229 million. Dividing operating income by interest expense gives approximately 44.66\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-41",
+      "Accenture-89",
+      "Accenture-79"
+     ],
+     "answer": "44.6550x",
+     "problem": "",
+     "usd": 0.0104535,
+     "form": {
+      "own_working": "Accenture's fiscal 2025 GAAP operating income was $10,226 million and its interest expense was $229 million. Dividing $10,226 million by $229 million gives approximately 44.66 times.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.011652725,
+   "seconds": 7.224982500076294
+  },
+  "current_ratio": {
+   "answer": "1.4200x",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-61"
+   ],
+   "pages": [
+    "Accenture-61",
+    "Accenture-82",
+    "Accenture-92"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-61",
+      "Accenture-82",
+      "Accenture-92"
+     ],
+     "answer": "1.4200x",
+     "problem": "",
+     "usd": 0.000552675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture total current assets at August 31, 2025, in thousands of U.S. dollars.",
+        "value": 28900689.0,
+        "page": 1,
+        "quote": "Total current assets | 28,900,689"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture total current liabilities at August 31, 2025, in thousands of U.S. dollars.",
+        "value": 20352097.0,
+        "page": 1,
+        "quote": "Total current liabilities | 20,352,097"
+       }
+      ],
+      "formula": "f1 / f2",
+      "unit": "times",
+      "note": "The formula divides Accenture\u2019s total current assets by its total current liabilities at the end of fiscal 2025.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-61",
+      "Accenture-82",
+      "Accenture-92"
+     ],
+     "answer": "1.4200x",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-61",
+      "Accenture-82",
+      "Accenture-92"
+     ],
+     "answer": "1.4200x",
+     "problem": "",
+     "usd": 0.000505675,
+     "form": {
+      "own_working": "Accenture reported total current assets of $28,900,689 thousand and total current liabilities of $20,352,097 thousand at August 31, 2025. Dividing current assets by current liabilities gives approximately 1.4200\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-61",
+      "Accenture-82",
+      "Accenture-92"
+     ],
+     "answer": "1.4200x",
+     "problem": "",
+     "usd": 0.0098335,
+     "form": {
+      "own_working": "At August 31, 2025, Accenture\u2019s total current assets of $28,900,689 thousand divided by its total current liabilities of $20,352,097 thousand yielded a current ratio of 1.4200\u00d7.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.01089185,
+   "seconds": 5.836274862289429
+  },
+  "america_share": {
+   "answer": "50.3165%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-39"
+   ],
+   "pages": [
+    "Accenture-35",
+    "Accenture-39",
+    "Accenture-40"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-35",
+      "Accenture-39",
+      "Accenture-40"
+     ],
+     "answer": "50.3165%",
+     "problem": "",
+     "usd": 0.000639925,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture fiscal 2025 Americas revenue, representing North America under the report\u2019s market presentation.",
+        "value": 35057.0,
+        "page": 2,
+        "quote": "Americas (1) | $35,057"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture fiscal 2025 total revenue.",
+        "value": 69673.0,
+        "page": 2,
+        "quote": "Total Revenues | $69,673"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "The fiscal 2025 Americas share of total revenue answers the question using the report\u2019s North America/Americas market presentation.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-35",
+      "Accenture-39",
+      "Accenture-40"
+     ],
+     "answer": "50.3165%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-35",
+      "Accenture-39",
+      "Accenture-40"
+     ],
+     "answer": "50.3165%",
+     "problem": "",
+     "usd": 0.000601925,
+     "form": {
+      "own_working": "Accenture reported fiscal 2025 Americas revenue of $35,057 million and total revenue of $69,673 million. The Americas share was $35,057 \u00f7 $69,673 \u00d7 100 \u2248 50.3%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-35",
+      "Accenture-39",
+      "Accenture-40"
+     ],
+     "answer": "50.3165%",
+     "problem": "",
+     "usd": 0.0112685,
+     "form": {
+      "own_working": "Accenture\u2019s Americas market accounted for about 50.3% of fiscal 2025 revenue ($35,057 million \u00f7 $69,673 million \u00d7 100). The report rounds that share to 50%.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.01251035,
+   "seconds": 7.468544006347656
+  },
+  "top_ten": {
+   "answer": "I don't know",
+   "handed_over_because": "not found: The provided pages do not state what percentage of Accenture's fiscal 2025 total revenue came from its ten largest clients.",
+   "cited": [],
+   "pages": [
+    "Accenture-40",
+    "Accenture-41",
+    "Accenture-39",
+    "Accenture-36"
+   ],
+   "searches": 3,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-40",
+      "Accenture-35",
+      "Accenture-5"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state what percentage of Accenture\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+     "usd": 0.000532175,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not state what percentage of Accenture\u2019s fiscal 2025 total revenue came from its ten largest clients.",
+      "search": "Accenture 2025 annual report fiscal 2025 percentage of revenues from ten largest clients"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-40",
+      "Accenture-8",
+      "Accenture-74",
+      "Accenture-101"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state the share of fiscal 2025 total revenue attributable to Accenture\u2019s ten largest clients.",
+     "usd": 0.0005562999999999999,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "plain number",
+      "note": "The provided pages do not state the share of fiscal 2025 total revenue attributable to Accenture\u2019s ten largest clients.",
+      "search": "Accenture 2025 annual report percentage of fiscal 2025 revenue from ten largest clients"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-40",
+      "Accenture-41",
+      "Accenture-39",
+      "Accenture-36"
+     ],
+     "answer": "",
+     "problem": "not found: The provided pages do not state what percentage of Accenture's fiscal 2025 total revenue came from its ten largest clients.",
+     "usd": 0.0006576749999999999,
+     "form": {
+      "found": false,
+      "figures": [],
+      "formula": "",
+      "unit": "percent",
+      "note": "The provided pages do not state what percentage of Accenture's fiscal 2025 total revenue came from its ten largest clients.",
+      "search": "Accenture 2025 annual report ten largest clients percentage of total revenues"
+     }
+    }
+   ],
+   "usd": 0.0017461499999999997,
+   "seconds": 5.6114466190338135
+  },
+  "attrition": {
+   "answer": "14%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-36"
+   ],
+   "pages": [
+    "Accenture-36",
+    "Accenture-10",
+    "Accenture-40"
+   ],
+   "searches": 1,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-36",
+      "Accenture-10",
+      "Accenture-40"
+     ],
+     "answer": "14%",
+     "problem": "",
+     "usd": 0.000552675,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture's voluntary employee attrition rate in fiscal 2025.",
+        "value": 14.0,
+        "page": 1,
+        "quote": "For fiscal 2025, attrition, excluding involuntary terminations, was 14%"
+       }
+      ],
+      "formula": "f1",
+      "unit": "percent",
+      "note": "Accenture's fiscal 2025 attrition rate excluding involuntary terminations was 14%.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-36",
+      "Accenture-10",
+      "Accenture-40"
+     ],
+     "answer": "14%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-36",
+      "Accenture-10",
+      "Accenture-40"
+     ],
+     "answer": "14%",
+     "problem": "",
+     "usd": 0.000520925,
+     "form": {
+      "own_working": "Accenture reported a fiscal 2025 voluntary attrition rate of 14%. The report describes this as attrition excluding involuntary terminations.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-36",
+      "Accenture-10",
+      "Accenture-40"
+     ],
+     "answer": "14%",
+     "problem": "",
+     "usd": 0.0097585,
+     "form": {
+      "own_working": "Accenture\u2019s voluntary employee attrition rate was 14% in fiscal 2025, as reported on page 1.",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.0108321,
+   "seconds": 6.070293664932251
+  },
+  "goodwill_share": {
+   "answer": "34.4620%",
+   "handed_over_because": "",
+   "cited": [
+    "Accenture-61"
+   ],
+   "pages": [
+    "Accenture-78",
+    "Accenture-61",
+    "Accenture-57",
+    "Accenture-58"
+   ],
+   "searches": 2,
+   "tries": [
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-77",
+      "Accenture-78",
+      "Accenture-71"
+     ],
+     "answer": "",
+     "problem": "not found: The report page gives Accenture's fiscal 2025 year-end goodwill, but not total assets, which is needed to calculate goodwill as a percentage of total assets.",
+     "usd": 0.00051205,
+     "form": {
+      "found": false,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture total goodwill at August 31, 2025, fiscal 2025 year-end (in thousands of U.S. dollars).",
+        "value": 22536416.0,
+        "page": 2,
+        "quote": "Total | $15,573,003 | $5,349,600 | $197,576 | $21,120,179 | $1,111,934 | $304,303 | $22,536,416"
+       }
+      ],
+      "formula": "",
+      "unit": "percent",
+      "note": "The report page gives Accenture's fiscal 2025 year-end goodwill, but not total assets, which is needed to calculate goodwill as a percentage of total assets.",
+      "search": "Accenture 2025 annual report consolidated balance sheets total assets August 31, 2025"
+     }
+    },
+    {
+     "step": "draft",
+     "pages": [
+      "Accenture-78",
+      "Accenture-61",
+      "Accenture-57",
+      "Accenture-58"
+     ],
+     "answer": "34.4620%",
+     "problem": "",
+     "usd": 0.000626175,
+     "form": {
+      "found": true,
+      "figures": [
+       {
+        "name": "f1",
+        "meaning": "Accenture goodwill at August 31, 2025, fiscal year-end.",
+        "value": 22536416.0,
+        "page": 2,
+        "quote": "Goodwill | 22,536,416 | 21,120,179"
+       },
+       {
+        "name": "f2",
+        "meaning": "Accenture total assets at August 31, 2025, fiscal year-end.",
+        "value": 65394897.0,
+        "page": 2,
+        "quote": "TOTAL ASSETS | $65,394,897 | $55,932,363"
+       }
+      ],
+      "formula": "f1 / f2 * 100",
+      "unit": "percent",
+      "note": "Accenture\u2019s fiscal 2025 goodwill as a percentage of total assets is calculated using the August 31, 2025 balance sheet figures.",
+      "search": ""
+     }
+    },
+    {
+     "step": "figures",
+     "pages": [
+      "Accenture-78",
+      "Accenture-61",
+      "Accenture-57",
+      "Accenture-58"
+     ],
+     "answer": "34.4620%",
+     "problem": "",
+     "usd": 0.0,
+     "form": null
+    },
+    {
+     "step": "evidence",
+     "pages": [
+      "Accenture-78",
+      "Accenture-61",
+      "Accenture-57",
+      "Accenture-58"
+     ],
+     "answer": "34.4620%",
+     "problem": "",
+     "usd": 0.0005677999999999999,
+     "form": {
+      "own_working": "At August 31, 2025, Accenture reported goodwill of $22,536,416 thousand and total assets of $65,394,897 thousand. Goodwill was 34.462% of total assets (about 34.46%).",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    },
+    {
+     "step": "again",
+     "pages": [
+      "Accenture-78",
+      "Accenture-61",
+      "Accenture-57",
+      "Accenture-58"
+     ],
+     "answer": "34.4620%",
+     "problem": "",
+     "usd": 0.010826,
+     "form": {
+      "own_working": "At August 31, 2025, Accenture\u2019s goodwill was 34.46% of total assets ($22,536,416 thousand \u00f7 $65,394,897 thousand \u00d7 100).",
+      "company": true,
+      "period": true,
+      "item": true,
+      "formula": true,
+      "on_page": true,
+      "problem": "",
+      "search": ""
+     }
+    }
+   ],
+   "usd": 0.012532025,
+   "seconds": 9.69793176651001
+  }
+ },
+ "facts": {
+  "growth_now": {
+   "name": "growth_now",
+   "area": "growth",
+   "kind": "percent",
+   "value": 7.361008382642999,
+   "shown": "7.4%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture total revenue in fiscal 2025, in millions of U.S. dollars.",
+     "value": 69673.0,
+     "page": 3,
+     "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture total revenue in fiscal 2024, in millions of U.S. dollars.",
+     "value": 64896.0,
+     "page": 3,
+     "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+    }
+   ],
+   "formula": "(f1 - f2) / f2 * 100",
+   "pages": [
+    "Accenture-40",
+    "Accenture-35",
+    "Accenture-39"
+   ],
+   "note": "Accenture's total revenue increased from fiscal 2024 to fiscal 2025 by the percentage calculated from the reported totals."
+  },
+  "growth_before": {
+   "name": "growth_before",
+   "area": "growth",
+   "kind": "percent",
+   "value": 1.2239863382286662,
+   "shown": "1.2%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture total revenue for fiscal 2024, in thousands of U.S. dollars.",
+     "value": 64896464.0,
+     "page": 3,
+     "quote": "Total | $69,672,977 | $64,896,464 | $64,111,745"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture total revenue for fiscal 2023, in thousands of U.S. dollars.",
+     "value": 64111745.0,
+     "page": 3,
+     "quote": "Total | $69,672,977 | $64,896,464 | $64,111,745"
+    }
+   ],
+   "formula": "(f1 - f2) / f2 * 100",
+   "pages": [
+    "Accenture-40",
+    "Accenture-74",
+    "Accenture-101",
+    "Accenture-8"
+   ],
+   "note": "The fiscal 2024 and fiscal 2023 total revenue figures give the percentage change from fiscal 2023 to fiscal 2024."
+  },
+  "revenue": {
+   "name": "revenue",
+   "area": "growth",
+   "kind": "money",
+   "value": 69673.0,
+   "shown": "USD 69,673 million",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture total revenue in fiscal 2025",
+     "value": 69673.0,
+     "page": 3,
+     "quote": "Total Revenues | $69,673 | $64,896"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Accenture-35",
+    "Accenture-36",
+    "Accenture-39"
+   ],
+   "note": "Accenture's total revenue in fiscal 2025 was $69,673 million."
+  },
+  "op_margin_now": {
+   "name": "op_margin_now",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 14.677134614556572,
+   "shown": "14.7%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture fiscal 2025 total operating income (GAAP), in millions of U.S. dollars.",
+     "value": 10226.0,
+     "page": 2,
+     "quote": "Total | $10,226 | 14.7%"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture fiscal 2025 total revenue, in millions of U.S. dollars.",
+     "value": 69673.0,
+     "page": 3,
+     "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Accenture-41",
+    "Accenture-40",
+    "Accenture-39"
+   ],
+   "note": "Fiscal 2025 operating income divided by total revenue gives operating income as a percentage of revenue."
+  },
+  "op_margin_before": {
+   "name": "op_margin_before",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 14.78673570019724,
+   "shown": "14.8%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture fiscal 2024 operating income, in millions of U.S. dollars.",
+     "value": 9596.0,
+     "page": 2,
+     "quote": "Total | $10,226 | 14.7% | $9,596 | 14.8% | $630"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture fiscal 2024 total revenues, in millions of U.S. dollars.",
+     "value": 64896.0,
+     "page": 3,
+     "quote": "Total Revenues | $69,673 | $64,896 | 7% | 7%"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Accenture-41",
+    "Accenture-40",
+    "Accenture-39"
+   ],
+   "note": "Fiscal 2024 operating income was approximately 14.8% of total revenue."
+  },
+  "net_margin": {
+   "name": "net_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 11.241661168002052,
+   "shown": "11.2%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture fiscal 2025 net income, in thousands of U.S. dollars.",
+     "value": 7832400.0,
+     "page": 3,
+     "quote": "NET INCOME | 7,832,400"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture fiscal 2025 total revenue, in thousands of U.S. dollars.",
+     "value": 69672977.0,
+     "page": 3,
+     "quote": "Revenues | $69,672,977"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Accenture-41",
+    "Accenture-63",
+    "Accenture-62",
+    "Accenture-67"
+   ],
+   "note": "Accenture's fiscal 2025 net income was about 11.2% of its revenue."
+  },
+  "cash_margin": {
+   "name": "cash_margin",
+   "area": "profitability",
+   "kind": "percent",
+   "value": 16.468359335754165,
+   "shown": "16.5%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture's net cash provided by operating activities in fiscal 2025, in millions of U.S. dollars.",
+     "value": 11474.0,
+     "page": 1,
+     "quote": "Operating activities | $11,474"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture's total revenue in fiscal 2025, in millions of U.S. dollars.",
+     "value": 69673.0,
+     "page": 3,
+     "quote": "Total Revenues | $69,673"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Accenture-43",
+    "Accenture-41",
+    "Accenture-39"
+   ],
+   "note": "This calculates fiscal 2025 net cash from operating activities as a percentage of total revenue."
+  },
+  "debt": {
+   "name": "debt",
+   "area": "debt",
+   "kind": "money",
+   "value": 5148.653,
+   "shown": "USD 5,149 million",
+   "why": "",
+   "warnings": [
+    "needed 3 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture's current portion of long-term debt and bank borrowings at August 31, 2025.",
+     "value": 114484.0,
+     "page": 1,
+     "quote": "Current portion of long-term debt and bank borrowings | $114,484"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture's long-term debt at August 31, 2025.",
+     "value": 5034169.0,
+     "page": 1,
+     "quote": "Long-term debt | 5,034,169"
+    }
+   ],
+   "formula": "(f1 + f2) / 1000",
+   "pages": [
+    "Accenture-61",
+    "Accenture-80",
+    "Accenture-74",
+    "Accenture-22"
+   ],
+   "note": "The balance sheet lists short-term borrowings and long-term debt separately from lease liabilities, so their sum gives total debt excluding leases in millions of U.S. dollars."
+  },
+  "debt_to_equity": {
+   "name": "debt_to_equity",
+   "area": "debt",
+   "kind": "times",
+   "value": null,
+   "shown": "",
+   "why": "item: The reported debt totals include finance lease liabilities; use the commercial paper and senior notes carrying amounts and add any non-lease portion of \u201cOther\u201d only if it can be verified.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Accenture-83",
+    "Accenture-66",
+    "Accenture-84",
+    "Accenture-61",
+    "Accenture-79"
+   ]
+  },
+  "interest_cover": {
+   "name": "interest_cover",
+   "area": "debt",
+   "kind": "times",
+   "value": 44.65502183406114,
+   "shown": "44.66 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture fiscal 2025 total operating income (GAAP), in millions of U.S. dollars.",
+     "value": 10226.0,
+     "page": 1,
+     "quote": "Total | $10,226 | $615"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture fiscal 2025 interest expense, in millions of U.S. dollars.",
+     "value": 229.0,
+     "page": 1,
+     "quote": "Interest expense for fiscal 2025 was $229 million"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Accenture-41",
+    "Accenture-89",
+    "Accenture-79"
+   ],
+   "note": "Fiscal 2025 GAAP operating income divided by fiscal 2025 interest expense."
+  },
+  "current_ratio": {
+   "name": "current_ratio",
+   "area": "risk",
+   "kind": "times",
+   "value": 1.4200349477501015,
+   "shown": "1.42 times",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture total current assets at August 31, 2025, in thousands of U.S. dollars.",
+     "value": 28900689.0,
+     "page": 1,
+     "quote": "Total current assets | 28,900,689"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture total current liabilities at August 31, 2025, in thousands of U.S. dollars.",
+     "value": 20352097.0,
+     "page": 1,
+     "quote": "Total current liabilities | 20,352,097"
+    }
+   ],
+   "formula": "f1 / f2",
+   "pages": [
+    "Accenture-61",
+    "Accenture-82",
+    "Accenture-92"
+   ],
+   "note": "The formula divides Accenture\u2019s total current assets by its total current liabilities at the end of fiscal 2025."
+  },
+  "america_share": {
+   "name": "america_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 50.31647840626928,
+   "shown": "50.3%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture fiscal 2025 Americas revenue, representing North America under the report\u2019s market presentation.",
+     "value": 35057.0,
+     "page": 2,
+     "quote": "Americas (1) | $35,057"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture fiscal 2025 total revenue.",
+     "value": 69673.0,
+     "page": 2,
+     "quote": "Total Revenues | $69,673"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Accenture-35",
+    "Accenture-39",
+    "Accenture-40"
+   ],
+   "note": "The fiscal 2025 Americas share of total revenue answers the question using the report\u2019s North America/Americas market presentation."
+  },
+  "top_ten": {
+   "name": "top_ten",
+   "area": "risk",
+   "kind": "percent",
+   "value": null,
+   "shown": "",
+   "why": "not found: The provided pages do not state what percentage of Accenture's fiscal 2025 total revenue came from its ten largest clients.",
+   "warnings": [],
+   "figures": [],
+   "formula": "",
+   "pages": [
+    "Accenture-40",
+    "Accenture-41",
+    "Accenture-39",
+    "Accenture-36"
+   ]
+  },
+  "attrition": {
+   "name": "attrition",
+   "area": "risk",
+   "kind": "percent",
+   "value": 14.0,
+   "shown": "14.0%",
+   "why": "",
+   "warnings": [],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture's voluntary employee attrition rate in fiscal 2025.",
+     "value": 14.0,
+     "page": 1,
+     "quote": "For fiscal 2025, attrition, excluding involuntary terminations, was 14%"
+    }
+   ],
+   "formula": "f1",
+   "pages": [
+    "Accenture-36",
+    "Accenture-10",
+    "Accenture-40"
+   ],
+   "note": "Accenture's fiscal 2025 attrition rate excluding involuntary terminations was 14%."
+  },
+  "goodwill_share": {
+   "name": "goodwill_share",
+   "area": "risk",
+   "kind": "percent",
+   "value": 34.46204066962595,
+   "shown": "34.5%",
+   "why": "",
+   "warnings": [
+    "needed 2 searches"
+   ],
+   "figures": [
+    {
+     "name": "f1",
+     "meaning": "Accenture goodwill at August 31, 2025, fiscal year-end.",
+     "value": 22536416.0,
+     "page": 2,
+     "quote": "Goodwill | 22,536,416 | 21,120,179"
+    },
+    {
+     "name": "f2",
+     "meaning": "Accenture total assets at August 31, 2025, fiscal year-end.",
+     "value": 65394897.0,
+     "page": 2,
+     "quote": "TOTAL ASSETS | $65,394,897 | $55,932,363"
+    }
+   ],
+   "formula": "f1 / f2 * 100",
+   "pages": [
+    "Accenture-78",
+    "Accenture-61",
+    "Accenture-57",
+    "Accenture-58"
+   ],
+   "note": "Accenture\u2019s fiscal 2025 goodwill as a percentage of total assets is calculated using the August 31, 2025 balance sheet figures."
+  }
+ },
+ "card": {
+  "growth": [
+   "strong",
+   "decided by revenue growth, latest year"
+  ],
+  "profitability": [
+   "watch",
+   "decided by operating margin, latest year"
+  ],
+  "debt": [
+   "strong",
+   "decided by operating income divided by interest expense; missing: debt divided by equity"
+  ],
+  "risk": [
+   "watch",
+   "decided by current assets divided by current liabilities"
+  ]
+ },
+ "advice": "Go ahead with conditions",
+ "risks": [
+  {
+   "title": "Client Data Security",
+   "statement": "Security incidents could disrupt Accenture\u2019s and its clients\u2019 systems or expose sensitive information, including personal data and proprietary business information.",
+   "quote": "Such incidents could lead to shutdowns or disruptions of or damage to our systems and those of our clients, ecosystem partners and vendors, and unauthorized disclosure of sensitive or confidential information, including personal data and proprietary business information.",
+   "page": 8,
+   "page_id": "Accenture-17",
+   "why": ""
+  },
+  {
+   "title": "Contract Performance Requirements",
+   "statement": "If Accenture fails to meet contract measures, its fees could fall or disappear, its costs could rise, payments could be delayed, or it could face damage claims.",
+   "quote": "If we fail to satisfy these measures, it could significantly reduce or eliminate our fees under the contracts, increase the cost to us of meeting performance standards or milestones, delay expected payments or subject us to potential damage claims under the contract terms, any of which could significantly affect our profitability.",
+   "page": 3,
+   "page_id": "Accenture-20",
+   "why": ""
+  },
+  {
+   "title": "Concentrated Delivery Locations",
+   "statement": "Accenture\u2019s delivery capability relies heavily on centers in India and the Philippines.",
+   "quote": "Our business model is dependent on our global delivery capability. While our delivery centers are located throughout the world, we have based large portions of our delivery capability in India and the Philippines, where we have the largest and second largest number of our people located, respectively.",
+   "page": 9,
+   "page_id": "Accenture-22",
+   "why": ""
+  }
+ ],
+ "risks_dropped": [
+  {
+   "title": "Third Party Delivery Reliance",
+   "statement": "Accenture\u2019s project profitability depends on subcontractors and vendors delivering on time, at the anticipated cost, and according to project requirements.",
+   "quote": "Our profitability depends on the ability of these subcontractors, vendors and service providers to deliver their products and services in a timely manner, at the anticipated cost, and in accordance with the project requirements, as well as on our effective oversight of their performance.",
+   "page": 3,
+   "page_id": "Accenture-20",
+   "why": "The quote refers to Accenture\u2019s overall profitability, not specifically to the profitability of its projects."
+  }
+ ],
+ "writing": [
+  {
+   "words": {
+    "summary": "Go ahead with conditions. Accenture\u2019s revenue growth is strong, and operating income covers interest expense by a wide margin. Profitability is on watch because the operating margin edged down. Short-term finances are also on watch: assets due within the short term exceed bills due, but the cushion is limited. Before signing, agree on safeguards for client data, service performance, and continuity if delivery centers are disrupted.",
+    "growth": "Growth is strong based on the latest year\u2019s revenue growth of {growth_now}, up from {growth_before} the year before. Revenue reached {revenue} in the latest year. The increase in the growth rate shows that sales rose faster in the latest year than they did the year before.",
+    "profitability": "Profitability is on watch. Operating profit was {op_margin_now} of revenue in the latest year, slightly below {op_margin_before} the year before. After all expenses and taxes, Accenture kept {net_margin} of revenue as profit in the latest year. Cash generated by operations was {cash_margin} of revenue.",
+    "debt": "Debt is rated strong because operating income was {interest_cover} interest expense, showing a wide cushion for interest payments. Total debt excluding leases was {debt}. Debt divided by equity, which compares borrowing with the owners\u2019 stake in the company, could not be confirmed. The contract team should look it up before signing.",
+    "risk": "Risk is on watch because short-term assets were {current_ratio} short-term obligations, leaving a limited cushion. The Americas accounted for {america_share} of revenue. Voluntary staff departures were {attrition}. Goodwill, an accounting asset from acquisitions, was {goodwill_share} of total assets. The revenue share of the ten largest clients could not be confirmed, and the contract team should look it up.",
+    "conditions": [
+     "Agree on how Accenture will protect client data, report security incidents, and restore affected services.",
+     "Agree on measurable service targets, how to verify performance, and what remedies apply if Accenture misses those targets.",
+     "Check how Accenture would keep services running if delivery centers in India or the Philippines were disrupted."
+    ]
+   },
+   "problem": "\u201cProfitability is on watch because the operating margin edged down.\u201d The rating is based on the latest operating margin of 14.7%, not on its decline from 14.8%."
+  },
+  {
+   "words": {
+    "summary": "Go ahead with conditions. Accenture\u2019s revenue growth is strong, and its operating profit covers its interest costs by a wide margin. Profitability and the ability to cover near-term bills are both on watch. Before signing, agree on how Accenture will protect client data, what happens if it misses service targets, and how it will keep services running if delivery centers are disrupted.",
+    "growth": "Growth is strong based on revenue growth of {growth_now} in the latest year. Revenue grew by {growth_before} in the year before, so it grew faster in the latest year. Total revenue reached {revenue} in the latest year.",
+    "profitability": "Profitability is on watch because the operating margin was {op_margin_now} in the latest year. This is the share of revenue left after operating costs. It was {op_margin_before} the year before. In the latest year, the share left after all expenses was {net_margin}, and cash from operations was {cash_margin} of revenue.",
+    "debt": "Debt is rated strong because operating profit covered interest expense {interest_cover}. Total debt excluding leases was {debt}. Debt divided by equity, which compares borrowing with the owners\u2019 stake, could not be confirmed. Ask someone to look it up before signing.",
+    "risk": "Risk is on watch because assets available in the near term were {current_ratio} short-term obligations. The Americas accounted for {america_share} of revenue. Voluntary staff departures were {attrition}. Goodwill, the extra value recorded in acquisitions, was {goodwill_share} of total assets. The revenue share from the ten largest clients could not be confirmed; ask someone to look it up.",
+    "conditions": [
+     "Agree on how Accenture will protect sensitive client data and notify you if a security incident occurs.",
+     "Agree on measurable service targets and what happens to fees and payments if Accenture misses them.",
+     "Check how Accenture would keep services running if its delivery centers in India or the Philippines were disrupted."
+    ]
+   },
+   "problem": ""
+  }
+ ],
+ "pages": 102,
+ "seconds": {
+  "indexing": 8.652111053466797,
+  "questions": 38.788318395614624,
+  "risks and writing": 40.99483299255371
+ },
+ "usd": {
+  "questions": 0.18130975,
+  "risks": 0.0066813,
+  "writing": 0.0206685
+ }
+}

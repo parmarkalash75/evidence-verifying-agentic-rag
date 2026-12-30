@@ -1,0 +1,75 @@
+order,action,code,kind,value,scale,either_sign,note
+1,correct,,bps,360,,,Asks for basis points: 11.4% - 7.8% = 360
+3,correct,,percent,15.789474,,,Q1 dividend rose from 0.95 to 1.10; the dataset compared shares of the yearly total
+12,correct,,number,4926000,1,,Scale: the figure is already in dollars
+19,correct,,number,3441.4,1000,,"Average of 4935, 3144, 3160, 3200, 2768; dataset arithmetic slip"
+21,correct,,percent,26.666667,,,Type set to percent
+22,remove,B,,,,,"Two unlabelled ""2008 annual average"" columns give 64% or 29%"
+27,remove,B,,,,,"""Return for 10 years"" can be simple, compound, or the final balance"
+30,correct,,number,1473945025,,,Dataset's typed answer has an extra digit
+32,correct,,percent,151.111111,,,Service cost 136 over interest cost 90; dataset used another pair
+35,correct,,percent,-68.041667,,,"A loss, so the sign matters"
+36,correct,,percent,-64.285714,,,5.6 to 2.0; dataset arithmetic slip
+37,remove,B,,,,,"""Same trend"" can mean the same amount or the same percentage"
+39,correct,,number,243573.96,1,,"47,022 shares at $5.18; the program field is wrong"
+40,remove,A,,,,,The page gives no revenue-per-car growth for agricultural products
+42,correct,,percent,1.748375,,,Sign flag cleared
+51,correct,,number,16750000,1,,Scale: the figure is already in dollars; typed answer is one payment only
+52,correct,,number,6885.666667,1000000,,Scale: page is in millions
+53,correct,,percent,3.8,,1,A difference with no direction given
+55,correct,,number,1259383,1000,,"Asks for 2006 to 2008: 1,736,298 - 476,915; dataset used 2007"
+57,remove,B,,,,,"Plain division gives 90, but the page rounds to the nearest 50 shares (100)"
+63,correct,,percent,-6.576232,,,2018 to 2019 is a fall; dataset divided the wrong way round
+64,correct,,number,708716.666667,1,,Average of the three share counts; dataset arithmetic slip
+66,correct,,number,7,1000000,1,"Scale: page is in millions; a benefit, so either sign is accepted"
+71,correct,,number,43.521739,1000000,,A fall of 13 that is 23% means 56.5 before and 43.5 after; dataset added instead
+74,correct,,number,-121.5,1000000,,Scale: page is in millions
+78,remove,B,,,,,"Two columns both labelled ""2008 trading assets"" (6,501 and 899)"
+79,remove,D,,,,,Same page and answer as an earlier question
+81,correct,,percent,9.561535,,,"2.1 billion over 21,963 million; dataset mixed the units"
+85,remove,B,,,,,Total commitments can mean 2008 only (93%) or all years (39%)
+87,correct,,number,4575515,1000,,Scale: page is in thousands
+88,correct,,percent,82.880301,,,"16.77 billion over 20,234 million; dataset subtracted"
+93,correct,,percent,0.6,,1,A difference with no direction given
+96,correct,,number,1875,1000000,,Asks for the 2005 to 2006 rise (221); dataset used the next year's
+112,correct,,percent,13.9,,,First named minus second; sign made strict after the hand check
+114,correct,,number,-0.6,1000000000,,Scale: page is in billions
+120,correct,,percent,27.9,,,Type set to percent
+121,remove,E,,,,,"Asks for two answers, a percentage and an amount"
+124,remove,C,,,,,"The question states 1.401 million barrels a day, the page 1.425 million"
+127,correct,,percent,19.495009,,1,Typed answer (25%) is wrong
+130,remove,C,,,,,"The page gives what was still owed, not what was paid off"
+131,correct,,percent,14.391731,,,"7,546 to 8,632; the program field holds a raw balance"
+134,correct,,number,3628,1000,,"Start of 2017 (19,634) to end of 2018 (23,262); dataset used end of 2017"
+141,remove,B,,,,,"""Increase ... considering the amortization"" can mean 11.8 or all three items"
+143,remove,D,,,,,Same page and answer as an earlier question
+149,correct,,number,117,1000000,,Scale: page is in millions
+153,correct,,number,1899,1000000,,"Average of 1,923, 2,040, 1,734; dataset arithmetic slip"
+155,correct,,percent,-37.4,,1,A difference with no direction given
+158,correct,,number,215.333333,1000000,,"Average of 231, 205, 210; dataset arithmetic slip"
+159,remove,C,,,,,"The question says 26% of sales, the page 25%"
+162,correct,,number,-0.2,1000000000,1,"A fall, but the years are asked in reverse order"
+166,correct,,number,148.4,1000000,,Scale: page is in millions
+167,correct,,percent,73.690078,,,66.1 of 89.7; dataset multiplied
+168,remove,A,,,,,"The page shows revenue and net income, not operating expenses"
+169,correct,,exact,5,1,,A count of people
+171,remove,D,,,,,Same page and answer as an earlier question
+172,correct,,number,1058.666667,1000000,,"Average of 1,083, 1,063, 1,030; dataset arithmetic slip"
+174,remove,A,,,,,The page gives shares outstanding for February 2008 only
+175,correct,,percent,145.29,,,First named minus second; sign made strict after the hand check
+176,remove,C,,,,,The page's maturities exclude lease obligations
+177,correct,,percent,12.94964,,,"Rise of 5.4 to 47.1, so the base is 41.7"
+182,remove,B,,,,,"Two $375 million notes (5.0% swapped to variable, and 3%); no company named"
+183,correct,,number,-454.2,1000000,,Scale: page is in millions
+186,remove,D,,,,,Same page and answer as an earlier question
+187,correct,,number,2800,1,,"A count of people, not millions"
+192,correct,,percent,10.041578,,,"Share of freight revenues (20,684); dataset used operating revenues"
+194,correct,,number,6.932,1000000000,,6.0 billion plus the 932 million fall
+195,correct,,number,-1226,1000000,1,-554 against 672; direction not clear from the wording
+199,correct,,number,68.4,1000000,1,Typed answer (78.4) is wrong
+203,correct,,percent,-41.581721,,,2004 to 2005 is a fall; the rewritten question swapped the years
+206,correct,,number,2.8,1000000,,Scale: page is in millions
+209,correct,,number,9.7,1,,"$50 million over 5,154,639 shares; dataset mixed the units"
+216,correct,,percent,94.078986,,,Rewritten question asks a different thing from the original
+218,correct,,number,3.789080,1,,"Weighted by shares, as the question says; dataset took a plain average"
+219,correct,,ratio,5.195283,,,"Both subsidiaries combined, as the question says; dataset used one"
