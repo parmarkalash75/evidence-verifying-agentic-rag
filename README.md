@@ -1,8 +1,10 @@
-# Self-Checking RAG
+# Evidence-Verifying Agentic RAG
 
 **An AI system that answers questions from company annual reports, checks its own evidence, and passes weak answers to a person instead of guessing.**
 
 A normal RAG system (one that searches documents and lets an AI answer from what it finds) can sound just as sure when it used the wrong page. The question behind this project: which AI answers can a company trust, and which should a person check?
+
+"Verifying" is what it does, not a guarantee: 1 in 22 of its answers in the final test was still wrong. The documents call it the *self-checking agent*.
 
 ## Result
 

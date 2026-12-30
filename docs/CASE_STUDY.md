@@ -1,4 +1,4 @@
-# Case study: when should an AI say "I don't know"?
+# Evidence-Verifying Agentic RAG: when should an AI say "I don't know"?
 
 ## The problem
 
