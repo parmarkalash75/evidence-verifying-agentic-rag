@@ -47,6 +47,7 @@ def prepare() -> None:
         unfinished = DATABASE.with_suffix(".part")
         build(with_final=True, path=unfinished)
         unfinished.replace(DATABASE)
+    st.cache_data.clear()  # nothing read before this moment is reused
 
 
 prepare()
@@ -60,6 +61,7 @@ def ask(name: str) -> pd.DataFrame:
 
 @st.cache_resource
 def plans() -> dict:
+    """Every way of working whose cost is compared, with the answers each one uses."""
     return policies("final")
 
 
