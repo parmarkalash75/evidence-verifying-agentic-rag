@@ -31,3 +31,26 @@ def test_saved_answers_can_be_looked_through():
         for n in range(3):
             app.selectbox(key="question").select_index(n).run()
             assert not app.exception
+
+
+def test_the_game_can_be_played_to_the_end():
+    app = AppTest.from_file(str(Path(__file__).parent.parent / "dashboard.py"), default_timeout=60)
+    app.run()
+    right = [False, True, False, True, False, True]  # as in final_test_verdicts.csv
+    for trust in right:
+        app.button(key="trust" if trust else "check").click().run()
+        assert not app.exception
+        app.button(key="next").click().run()
+        assert not app.exception
+    assert any("You called 6 of 6 correctly" in h.proto.body for h in app.get("html"))
+    app.button(key="again").click().run()
+    assert app.button(key="trust")
+
+
+def test_the_wall_shows_every_question():
+    app = AppTest.from_file(str(Path(__file__).parent.parent / "dashboard.py"), default_timeout=60)
+    app.run()
+    for version, says in {"basic": "492 right, 60 wrong, 429 passed",
+                          "agent3": "724 right, 34 wrong, 223 passed"}.items():  # fmt: skip
+        app.segmented_control(key="wall").set_value(version).run()
+        assert any(says in h.proto.body for h in app.get("html"))
