@@ -1,8 +1,12 @@
 """Open the dashboard without a browser, move a slider and check that the numbers follow."""
 
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import streamlit as st
 from streamlit.testing.v1 import AppTest
+
+import build_database
 
 
 def test_dashboard_opens_and_reacts():
@@ -54,3 +58,18 @@ def test_the_wall_shows_every_question():
                           "agent3": "724 right, 34 wrong, 223 passed"}.items():  # fmt: skip
         app.segmented_control(key="wall").set_value(version).run()
         assert any(says in h.proto.body for h in app.get("html"))
+
+
+def test_two_visitors_at_once_on_a_cold_start_both_see_every_answer(tmp_path, monkeypatch):
+    database = tmp_path / "decisions.db"
+    monkeypatch.setattr(build_database, "DATABASE", database)
+    st.cache_data.clear()
+    st.cache_resource.clear()
+    file = str(Path(__file__).parent.parent / "dashboard.py")
+    visits = [AppTest.from_file(file, default_timeout=60) for _ in range(2)]
+    with ThreadPoolExecutor(2) as pool:
+        list(pool.map(lambda app: app.run(), visits))
+    assert database.exists()
+    for app in visits:
+        assert not app.exception
+        assert any("724 right, 34 wrong" in h.proto.body for h in app.get("html"))

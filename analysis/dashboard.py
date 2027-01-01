@@ -38,8 +38,18 @@ SHORT = {"basic": "Basic", "labels": "+ Labels", "two_way": "+ Two-way search",
 SCORES = {"agent3": "Self-checking agent", "two_way": "Plus two-way search"}
 
 st.set_page_config(page_title="Which AI answers can be trusted?", layout="wide")
-if not DATABASE.exists():
-    build(with_final=True)
+
+
+@st.cache_resource(show_spinner="Waking up: loading 4,905 saved answers")
+def prepare() -> None:
+    """Build the database once. Visitors who arrive meanwhile wait, and never see half of it."""
+    if not DATABASE.exists():
+        unfinished = DATABASE.with_suffix(".part")
+        build(with_final=True, path=unfinished)
+        unfinished.replace(DATABASE)
+
+
+prepare()
 
 
 @st.cache_data
@@ -85,6 +95,8 @@ def every_square(version: str) -> list[tuple[str, str]]:
         t = pd.read_sql("SELECT id, company, released, wrong FROM decisions JOIN questions "
                         "USING (set_name, id) WHERE set_name = 'final' AND version = ? "
                         "ORDER BY id", db, params=[version])  # fmt: skip
+    if len(t) != 981:  # an error is not cached, so the next visit tries again
+        raise RuntimeError(f"{len(t)} of 981 saved answers were loaded")
     kinds = ["p" if not r.released else "w" if r.wrong else "r" for r in t.itertuples()]
     words = {"p": "passed to a person", "w": "wrong", "r": "right"}
     return [(k, f"{c}: {words[k]}") for k, c in zip(kinds, t.company)]
